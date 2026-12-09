@@ -182,3 +182,19 @@ Full-page screenshots of staging.bakerhealth.com (new baker-health-2026 theme) t
 - `34-subservice-annual-physical-exam-staging-390.jpg` — subservice-annual-physical-exam, staging, 390px
 - `35-blog-post-staging-1440.jpg` — blog-post, staging, 1440px
 - `35-blog-post-staging-390.jpg` — blog-post, staging, 390px
+
+## Pixel pass (latest shots)
+
+All design and staging shots above were retaken after the pixel pass, with both pages frozen in the same state, so they can be compared pixel for pixel:
+
+- The homepage hero is stopped on "24/7 doctor chat" and the chat section on the first conversation with the typing dots showing (the state of the earlier design shots). The Membership app feed is stopped with "Longevity Medicine" on top.
+- After that, all timers are stopped and CSS animations are finished (looping ones are put back to their start), on the design and on staging alike. The earlier design shots caught some animations halfway (faded chat bubbles, cards still sliding in); the design renders are from the same `design/*.dc.html` files at the same widths.
+- `diff/NN-page-W.jpg`: the staging shot faded to grey, with every pixel that differs from the design render marked red. The site header bar is the same on every page (the design shows it as an overlay) and the round accessibility button at the left edge is a site plugin that the design does not have; both show up as small red marks.
+
+What still differs, and why:
+
+| Page | Difference | Why |
+|---|---|---|
+| 04 Williamsburg | Dr. Toya George is listed under Pediatric Care (the design lists her under Adult Care), so the doctor columns and everything below them move. | Kept on purpose, as decided earlier. |
+| 26–29 form pages | The reCAPTCHA checkbox adds about 94px under the message field; everything below it moves down by that much. | The design has no visible captcha. The current site key does not allow the invisible type; new keys are needed. |
+| Location pages | The live clock in the hours card ("Open now · 4:32 PM") shows the time of the shot. | It is the visitor's current time in the design too. |
