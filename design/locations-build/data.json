@@ -1,0 +1,1370 @@
+{
+ "F": {
+  "holidays": [
+   "Are you open on holidays on weekends?",
+   "Your health is our top priority every day of the week. Our commitment to accessibility means you can avoid the ER and urgent care, as we're here for you 365 days a year, both in person and virtually."
+  ],
+  "specialist": [
+   "What do I do if I need to see a specialist?",
+   "Whether its a dermatologist, cardiologist, or gastroenterologist, The Baker Health network of specialists is composed of high quality, in network, experts we know and trust with immediate access."
+  ],
+  "same": [
+   "Do I always see the same doctor?",
+   "Our approach is centered on fostering consistent, ongoing relationships that collaborate with you on your health and wellness journey. You can always choose to see the same doctor."
+  ],
+  "emergency": [
+   "What do I do if there is an emergency after hours?",
+   "Baker Health has no after-hours—we're available year-round, 7 days a week, with in-person visits and 24/7 virtual care. No matter the time of day, whether you're abroad or on vacation, you'll have direct access to your Doctor and care team for guidance in any emergency."
+  ],
+  "member": [
+   "Do I have to be a Member to join Baker Health?",
+   "Yes. After a free 1-month trial that enables you to make sure we are the right home for you and/or your family, you become a Member of Baker Health and are privy to all the differentiated features that solve the broken aspects of the present healthcare experience."
+  ],
+  "app": [
+   "Do I have to be a Member to use the Baker Health App?",
+   "Yes. The Baker Health app is a comprehensive healthcare platform that includes fitness, medication, yoga content, seamless scheduling, and, most importantly, provides direct 24/7 access to your doctor, helping to alleviate anxiety. As a result, the app is exclusively available to Members."
+  ]
+ },
+ "loc": {
+  "Manhattan": {
+   "url": "https://www.bakerhealth.com/locations/manhattan/",
+   "h1": [
+    "Upper West Side,",
+    "New York"
+   ],
+   "title": "Baker Health | Manhattan, New York",
+   "intro": "Located on West End Avenue, just two blocks from Columbus Circle, our flagship Manhattan office is easy to reach and simple to access. We provide primary and pediatric care for individuals and families across NYC. Our team delivers personalized adult and pediatric care built on clear communication and trusted relationships.",
+   "addr": [
+    "21 West End Avenue,",
+    "Manhattan, NY 10023"
+   ],
+   "phone": "(212) 315-8233",
+   "maps": "https://maps.app.goo.gl/1sF3cbMghFL2T8ty8",
+   "hours": [
+    [
+     "Mon-Fri:",
+     "8AM - 8PM"
+    ],
+    [
+     "Sat:",
+     "8AM - 2PM"
+    ],
+    [
+     "Sun:",
+     "8AM - 12PM"
+    ]
+   ],
+   "close": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    14,
+    12
+   ],
+   "primary": [
+    [
+     "General Health Assessments",
+     "Comprehensive wellness evaluations and annual physicals to monitor your overall health and prevent potential issues early."
+    ],
+    [
+     "Acute Illness Treatment",
+     "Prompt care for sudden illnesses and minor injuries to help you recover quickly and safely."
+    ],
+    [
+     "Women’s Health Services",
+     "Personalized care focused on women’s unique needs, including screenings, reproductive health, and wellness."
+    ],
+    [
+     "Pediatric Care",
+     "Complete care for infants, children, and adolescents, supporting growth, development, and preventive health."
+    ],
+    [
+     "Geriatric Care",
+     "Specialized medical care for older adults to promote independence, comfort, and quality of life."
+    ],
+    [
+     "Patient Education",
+     "Guidance and resources that empower patients to understand and manage their own health effectively."
+    ],
+    [
+     "Chronic Disease Management",
+     "Ongoing monitoring and treatment plans for conditions like diabetes, hypertension, and heart disease."
+    ],
+    [
+     "Preventive Care",
+     "Health screenings, vaccines, and proactive wellness strategies to help you stay healthy and avoid illness."
+    ],
+    [
+     "Men’s Health Services",
+     "Focused care for men’s health needs, including heart health, prostate screening, and lifestyle support."
+    ],
+    [
+     "Mental Health Services",
+     "Assessment, counseling, and support for emotional and psychological well-being."
+    ],
+    [
+     "Diagnostic Services",
+     "Accurate testing, lab work, and diagnostic evaluations to guide personalized treatment plans."
+    ],
+    [
+     "Coordination of Care",
+     "Streamlined communication among healthcare providers to ensure complete, connected, and effective care."
+    ]
+   ],
+   "peds": [
+    "Well-Child Visits",
+    "Newborn Care",
+    "Developmental Screenings",
+    "Acute Illness Care",
+    "Chronic Disease Management",
+    "Behavioral and Mental Health Services",
+    "Nutritional Counseling",
+    "Preventive Care",
+    "Sports Physicals",
+    "Adolescent Care",
+    "Special Needs Care",
+    "Vaccinations"
+   ],
+   "adults": [
+    [
+     "Dr. Auda Auda",
+     "For Dr. Auda, caring for others is not just a profession; it's a calling."
+    ],
+    [
+     "Dr. Ashraf Mahmood",
+     "Having grown up in New York, Dr. Mahmood could not be more happy to care for the community that helped raise him."
+    ],
+    [
+     "Dr. Navneet Bracamonte",
+     "Dr. Bracamonte is a board-certified family medicine physician who believes great care starts with truly getting to know your patients through a comprehensive understanding of their bodies, their minds, and the lives they're trying to build."
+    ]
+   ],
+   "kids": [
+    [
+     "Dr. Zeyad Baker",
+     "Hailing from a family of physicians, Dr. Baker has spent a lifetime immersed in clinical medicine."
+    ],
+    [
+     "Dr. Alina Leshchiner",
+     "Dr. Leshchiner is a board-certified pediatrician with expertise in newborn care, pediatric primary care, and adolescent medicine."
+    ],
+    [
+     "Dr. Rebecca Kow",
+     "Dr. Rebecca Kow is a board-eligible pediatrician with strong interests in integrative approaches, preventive medicine, mental health, and partnering with families to promote lifelong wellness."
+    ]
+   ],
+   "reviews": [
+    [
+     "I highly recommend Baker Health to anyone looking for Primary Care in NYC. The team is friendly and professional, the facility is clean and comfortable, and the quality of care is outstanding!",
+     "Sara Diras"
+    ],
+    [
+     "Excellent service. Easy to schedule appointments and no wait time. Highly recommended.",
+     "Chris Rosenkranz"
+    ],
+    [
+     "The UWS location is really great. They are quick to respond yo questions and very helpful when booking appointments and follow-up tests. I had such a good experience that I moved my kids to their UWS pediatric service.",
+     "Annie Hogan"
+    ]
+   ],
+   "where": "Our Manhattan location is conveniently located on West End Avenue, adjacent to the Waterline and just two blocks from Columbus Circle, making it easily accessible for all Members in Manhattan.",
+   "hoods": [
+    "Upper West Side",
+    "Lincoln Square",
+    "Central Park West",
+    "Columbus Circle",
+    "Theater District",
+    "Midtown West"
+   ],
+   "faqs": [
+    [
+     "Where is your Manhattan location situated?",
+     "Our Manhattan location is conveniently located on West End Avenue, adjacent to the Waterline and just two blocks from Columbus Circle, making it easily accessible for all Members in Manhattan."
+    ],
+    [
+     "How can I commute to the Manhattan location?",
+     "The Manhattan location is easily accessible via public transportation, with nearby Citi Bike stations and several parking garages, ensuring a convenient commute for Members in Manhattan."
+    ],
+    [
+     "What services are offered at the Manhattan location?",
+     "The Manhattan facility provides a comprehensive range of services, including primary and pediatric care, making it an essential resource for families and individuals in Manhattan."
+    ],
+    "holidays",
+    "specialist",
+    "same",
+    "emergency",
+    "member"
+   ],
+   "slug": "manhattan",
+   "docHead": [
+    "Manhattan,",
+    "New York"
+   ]
+  },
+  "Williamsburg": {
+   "url": "https://www.bakerhealth.com/locations/williamsburg/",
+   "slug": "williamsburg",
+   "h1": [
+    "Williamsburg,",
+    "New York"
+   ],
+   "title": "Baker Health | Williamsburg, New York",
+   "intro": "Located just one block off Bedford Avenue and steps from McCarren Park, our Williamsburg location provides convenient access to pediatric and primary care. Reflecting the vibrant, diverse spirit of the community, it offers compassionate, personalized care in a warm and welcoming environment. We support your health and wellness every day of the year, helping you feel your best—inside and out.",
+   "addr": [
+    "510 Driggs Avenue",
+    "Brooklyn, NY 11211"
+   ],
+   "phone": "(551)-355-1200",
+   "maps": "https://maps.app.goo.gl/DFx6m9gijG1HhvKT9",
+   "hours": [
+    [
+     "Mon-Fri:",
+     "8AM - 8PM"
+    ],
+    [
+     "Sat:",
+     "8AM - 2PM"
+    ],
+    [
+     "Sun:",
+     "8AM - 12PM"
+    ]
+   ],
+   "close": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    14,
+    12
+   ],
+   "primary": [
+    [
+     "General Health Assessments",
+     "Comprehensive wellness evaluations and annual physicals to monitor your overall health and prevent potential issues early."
+    ],
+    [
+     "Acute Illness Treatment",
+     "Prompt care for sudden illnesses and minor injuries to help you recover quickly and safely."
+    ],
+    [
+     "Women’s Health Services",
+     "Personalized care focused on women’s unique needs, including screenings, reproductive health, and wellness."
+    ],
+    [
+     "Pediatric Care",
+     "Complete care for infants, children, and adolescents, supporting growth, development, and preventive health."
+    ],
+    [
+     "Geriatric Care",
+     "Specialized medical care for older adults to promote independence, comfort, and quality of life."
+    ],
+    [
+     "Patient Education",
+     "Guidance and resources that empower patients to understand and manage their own health effectively."
+    ],
+    [
+     "Chronic Disease Management",
+     "Ongoing monitoring and treatment plans for conditions like diabetes, hypertension, and heart disease."
+    ],
+    [
+     "Preventive Care",
+     "Health screenings, vaccines, and proactive wellness strategies to help you stay healthy and avoid illness."
+    ],
+    [
+     "Men’s Health Services",
+     "Focused care for men’s health needs, including heart health, prostate screening, and lifestyle support."
+    ],
+    [
+     "Mental Health Services",
+     "Assessment, counseling, and support for emotional and psychological well-being."
+    ],
+    [
+     "Diagnostic Services",
+     "Accurate testing, lab work, and diagnostic evaluations to guide personalized treatment plans."
+    ],
+    [
+     "Coordination of Care",
+     "Streamlined communication among healthcare providers to ensure complete, connected, and effective care."
+    ]
+   ],
+   "peds": [
+    "Well-Child Visits",
+    "Newborn Care",
+    "Developmental Screenings",
+    "Acute Illness Care",
+    "Chronic Disease Management",
+    "Behavioral and Mental Health Services",
+    "Nutritional Counseling",
+    "Preventive Care",
+    "Sports Physicals",
+    "Adolescent Care",
+    "Special Needs Care",
+    "Vaccinations"
+   ],
+   "adults": [
+    [
+     "Dr. Alexandria Lee Ang",
+     "With her extensive international experience, including medical training in Asia and Hawaii, Dr. Alex Ang brings together the best of Eastern and Western medicine."
+    ],
+    [
+     "Dr. Iyad Baker",
+     "Folks are often surprised to learn that the program director at one of the most prestigious Family Medicine residency programs in the country and someone who has taught hundreds of medical students and residents in primary care settings, is also passionate about training in boxing and training for marathons."
+    ]
+   ],
+   "kids": [
+    [
+     "Dr. Toya George",
+     "A native of Louisiana, Dr. Toya George proudly embraces her southern roots."
+    ],
+    [
+     "Dr. Yuliana Noah",
+     "Yuliana Noah, M.D., is a board-certified pediatrician and Integrative Medicine Fellow at the Chung Institute of Integrative Medicine."
+    ]
+   ],
+   "revEyebrow": "Excellence Made Personal",
+   "reviews": [
+    [
+     "Located just one block off Bedford Avenue and steps from McCarren Park, our Williamsburg location provides convenient access to pediatric and primary care.",
+     "Baker Health | Williamsburg, New York"
+    ],
+    [
+     "Reflecting the vibrant, diverse spirit of the community, it offers compassionate, personalized care in a warm and welcoming environment.",
+     "Baker Health | Williamsburg, New York"
+    ],
+    [
+     "We support your health and wellness every day of the year, helping you feel your best—inside and out.",
+     "Baker Health | Williamsburg, New York"
+    ]
+   ],
+   "where": "Our Williamsburg location is conveniently situated in the vibrant neighborhood of Williamsburg, making it easily accessible for residents and visitors in Williamsburg and surrounding areas.",
+   "hoods": [
+    "East Williamsburg",
+    "South Williamsburg",
+    "Greenpoint",
+    "Bushwick",
+    "Clinton Hill",
+    "Fort Greene"
+   ],
+   "docHead": [
+    "Williamsburg,",
+    "New York"
+   ],
+   "faqs": [
+    [
+     "Where is your Williamsburg location located?",
+     "Our Williamsburg location is conveniently situated in the vibrant neighborhood of Williamsburg, making it easily accessible for residents and visitors in Williamsburg and surrounding areas."
+    ],
+    [
+     "How can I get to the Williamsburg location?",
+     "The Williamsburg location provides easy access via public transportation and has nearby parking options, ensuring that Members can conveniently reach us for their healthcare needs in Williamsburg."
+    ],
+    [
+     "What services are available at the Williamsburg location?",
+     "The Williamsburg facility offers a comprehensive range of services, including primary care, wellness programs, and specialized treatments, catering to the diverse healthcare needs of the Williamsburg community."
+    ],
+    "holidays",
+    "specialist",
+    "same",
+    "emergency",
+    "member"
+   ]
+  },
+  "Brighton Beach": {
+   "url": "https://www.bakerhealth.com/locations/brighton-beach/",
+   "slug": "brighton",
+   "h1": [
+    "Brighton Beach,",
+    "New York"
+   ],
+   "title": "Baker Health | Brighton Beach, New York",
+   "intro": "Just off Ocean Parkway, our Brighton Beach clinic delivers modern, integrative care with a focus on nutrition, weight management, functional medicine, and same-day support.  Led by Dr. Palanker, a proud local, this location brings modern wellness and comprehensive support to the heart of Brighton Beach.",
+   "addr": [
+    "70 West Brighton Avenue,",
+    "Brooklyn, NY 11224"
+   ],
+   "phone": "(347)-333-7008",
+   "maps": "https://maps.app.goo.gl/t212jCx3bttpZd7B6",
+   "hours": [
+    [
+     "Mon-Fri:",
+     "8AM - 7PM"
+    ],
+    [
+     "Sat:",
+     "8AM - 2PM"
+    ],
+    [
+     "Sun:",
+     "8AM - 12PM"
+    ]
+   ],
+   "close": [
+    19,
+    19,
+    19,
+    19,
+    19,
+    14,
+    12
+   ],
+   "primary": [
+    [
+     "General Health Assessments",
+     "Comprehensive wellness evaluations and annual physicals to monitor your overall health and prevent potential issues early."
+    ],
+    [
+     "Acute Illness Treatment",
+     "Prompt care for sudden illnesses and minor injuries to help you recover quickly and safely."
+    ],
+    [
+     "Women’s Health Services",
+     "Personalized care focused on women’s unique needs, including screenings, reproductive health, and wellness."
+    ],
+    [
+     "Pediatric Care",
+     "Complete care for infants, children, and adolescents, supporting growth, development, and preventive health."
+    ],
+    [
+     "Geriatric Care",
+     "Specialized medical care for older adults to promote independence, comfort, and quality of life."
+    ],
+    [
+     "Patient Education",
+     "Guidance and resources that empower patients to understand and manage their own health effectively."
+    ],
+    [
+     "Chronic Disease Management",
+     "Ongoing monitoring and treatment plans for conditions like diabetes, hypertension, and heart disease."
+    ],
+    [
+     "Preventive Care",
+     "Health screenings, vaccines, and proactive wellness strategies to help you stay healthy and avoid illness."
+    ],
+    [
+     "Men’s Health Services",
+     "Focused care for men’s health needs, including heart health, prostate screening, and lifestyle support."
+    ],
+    [
+     "Mental Health Services",
+     "Assessment, counseling, and support for emotional and psychological well-being."
+    ],
+    [
+     "Diagnostic Services",
+     "Accurate testing, lab work, and diagnostic evaluations to guide personalized treatment plans."
+    ],
+    [
+     "Coordination of Care",
+     "Streamlined communication among healthcare providers to ensure complete, connected, and effective care."
+    ]
+   ],
+   "peds": [
+    "Coming soon"
+   ],
+   "adults": [
+    [
+     "Dr. Diana Palanker",
+     "Dr. Palanker is able to live out her dream in serving the Brighton Beach, Brooklyn community she grew up in and is now raising her family in."
+    ],
+    [
+     "Dr. Ashraf Mahmood",
+     "Having grown up in New York, Dr. Mahmood could not be more happy to care for the community that helped raise him."
+    ]
+   ],
+   "kids": [],
+   "reviews": [
+    [
+     "Great place everything was clean and staff was very friendly the dr.diana was also very helpful would recommend",
+     "Marcos Aguilar"
+    ],
+    [
+     "The best primary doctor I’ve had in such a long time! I was greeted immediately, offered water and met the most kindest staff. Definitely will be coming back!",
+     "Dominique Yeampierre"
+    ],
+    [
+     "Super nice service and a beautiful interior. The doctor was super helpful and everyone worked together to make the experience very smooth. Feels more like a spa than a doctor office!",
+     "Chad Boodoo"
+    ]
+   ],
+   "where": "Our Brighton Beach facility is conveniently situated just off Ocean Parkway in Brooklyn, making it easily accessible for local residents and visitors.",
+   "hoods": [
+    "Coney Island",
+    "Manhattan Beach",
+    "Sheepshead Bay",
+    "Gravesend",
+    "Homecrest",
+    "Midwood"
+   ],
+   "docHead": [
+    "Brighton Beach,",
+    "New York"
+   ],
+   "faqs": [
+    [
+     "Where is your Brighton Beach location located?",
+     "Our Brighton Beach facility is conveniently situated just off Ocean Parkway in Brooklyn, making it easily accessible for local residents and visitors."
+    ],
+    [
+     "Is the Brighton Beach facility accessible to non-English speakers?",
+     "Yes! Our Brighton Beach location in Brooklyn features multilingual team members fluent in Russian, Hebrew, Urdu, and English, ensuring that all members of the Brighton Beach community can access quality healthcare."
+    ],
+    [
+     "What services does the Brighton Beach location offer?",
+     "The Brighton Beach location in Brooklyn offers a comprehensive range of services, including routine check-ups, specialized care, and urgent consultations tailored to meet the diverse needs of the Brighton Beach community."
+    ],
+    "holidays",
+    "specialist",
+    "same",
+    "emergency",
+    "member"
+   ]
+  },
+  "Clifton": {
+   "url": "https://www.bakerhealth.com/locations/clifton/",
+   "slug": "clifton",
+   "h1": [
+    "Clifton,",
+    "New Jersey"
+   ],
+   "title": "Baker Health | Clifton, New Jersey",
+   "intro": "Baker Health’s Clifton location brings modern, integrative care to one of North Jersey’s most accessible and connected hubs. With free parking and easy access, Members can get the support they need without the stress. Led by Dr. Tayyab Malik, our team delivers personalized, holistic services designed to elevate every stage of your wellness journey.",
+   "addr": [
+    "855 Valley Road,",
+    "Clifton, NJ Suite 112"
+   ],
+   "phone": "(201) 296-3330",
+   "maps": "https://maps.app.goo.gl/xppkXahf8etAJdF36",
+   "hours": [
+    [
+     "Mon-Fri:",
+     "8AM - 7PM"
+    ],
+    [
+     "Sat:",
+     "8AM - 12PM"
+    ],
+    [
+     "Sun:",
+     "CLOSED"
+    ]
+   ],
+   "close": [
+    19,
+    19,
+    19,
+    19,
+    19,
+    12,
+    8
+   ],
+   "primary": [
+    [
+     "General Health Assessments",
+     "Comprehensive wellness evaluations and annual physicals to monitor your overall health and prevent potential issues early."
+    ],
+    [
+     "Acute Illness Treatment",
+     "Prompt care for sudden illnesses and minor injuries to help you recover quickly and safely."
+    ],
+    [
+     "Women’s Health Services",
+     "Personalized care focused on women’s unique needs, including screenings, reproductive health, and wellness."
+    ],
+    [
+     "Pediatric Care",
+     "Complete care for infants, children, and adolescents, supporting growth, development, and preventive health."
+    ],
+    [
+     "Geriatric Care",
+     "Specialized medical care for older adults to promote independence, comfort, and quality of life."
+    ],
+    [
+     "Patient Education",
+     "Guidance and resources that empower patients to understand and manage their own health effectively."
+    ],
+    [
+     "Chronic Disease Management",
+     "Ongoing monitoring and treatment plans for conditions like diabetes, hypertension, and heart disease."
+    ],
+    [
+     "Preventive Care",
+     "Health screenings, vaccines, and proactive wellness strategies to help you stay healthy and avoid illness."
+    ],
+    [
+     "Men’s Health Services",
+     "Focused care for men’s health needs, including heart health, prostate screening, and lifestyle support."
+    ],
+    [
+     "Mental Health Services",
+     "Assessment, counseling, and support for emotional and psychological well-being."
+    ],
+    [
+     "Diagnostic Services",
+     "Accurate testing, lab work, and diagnostic evaluations to guide personalized treatment plans."
+    ],
+    [
+     "Coordination of Care",
+     "Streamlined communication among healthcare providers to ensure complete, connected, and effective care."
+    ]
+   ],
+   "peds": [
+    "Coming soon"
+   ],
+   "adults": [
+    [
+     "Dr. Tayyab Malik",
+     "Dr. Malik joined Baker Health during its inception and has since become an invaluable resource for the organization, inspiring the earliest Members in developing what is now Baker Health's distinctive approach to care."
+    ],
+    [
+     "Dr. Amira Moussa",
+     "Dr. Amira Moussa is a dedicated family medicine physician with a passion for delivering holistic, patient-centered care."
+    ]
+   ],
+   "kids": [],
+   "reviews": [
+    [
+     "Amazing office! The facilities are clean, modern and supported by a super friendly and helpful team. It’s such a pleasure to have the ability to schedule immediate appointments and not having to wait several weeks. Highly recommended !",
+     "EVELYN TIRADO"
+    ],
+    [
+     "I was seen very quickly and the doctor took the time to understand my concerns",
+     "Kevin D"
+    ],
+    [
+     "Love this office! The staff is super friendly and always takes care of anything I need. Dr. Malik is friendly knowledgeable, and a very capable doctor. My whole family goes here!",
+     "Joseph Jones"
+    ]
+   ],
+   "where": "Our Clifton location is conveniently located off Route 3, serving the greater area, including North Paramus and surrounding neighborhoods such as Wayne, Totowa, Little Falls, and Montclair.",
+   "hoods": [
+    "Clifton",
+    "North Paramus",
+    "Wayne",
+    "Totowa",
+    "Little Falls",
+    "Montclair"
+   ],
+   "docHead": [
+    "Clifton,",
+    "New Jersey"
+   ],
+   "faqs": [
+    [
+     "Where is your Clifton location situated?",
+     "Our Clifton location is conveniently located off Route 3, serving the greater area, including North Paramus and surrounding neighborhoods such as Wayne, Totowa, Little Falls, and Montclair."
+    ],
+    [
+     "How can I access the Clifton location?",
+     "The Clifton location is easily accessible via Route 3 and offers free parking, making it convenient for members from both Clifton and North Paramus to receive the care they need."
+    ],
+    [
+     "What types of services are available at the Clifton location?",
+     "The Clifton facility offers a comprehensive range of services focused on holistic wellness, specifically designed to meet the diverse needs of families in Clifton and North Paramus."
+    ],
+    "holidays",
+    "specialist",
+    "same",
+    "emergency",
+    "member"
+   ],
+   "photos": {
+    "1": "clifton-3",
+    "2": "clifton-2"
+   }
+  },
+  "Edgewater": {
+   "url": "https://www.bakerhealth.com/locations/edgewater/",
+   "slug": "edgewater",
+   "h1": [
+    "Edgewater,",
+    "New Jersey"
+   ],
+   "title": "Baker Health | Edgewater, New Jersey",
+   "intro": "Our Edgewater location provides easy access, free parking, and a full range of wellness services for individuals and families. With compassionate, multilingual team and our in-network specialty network, we make care simple and supportive. Equipped with cutting-edge technology, we create an environment where every member feels empowered and supported on their wellness journey.",
+   "addr": [
+    "34 The Promenade",
+    "Edgewater NJ 07020"
+   ],
+   "phone": "(551) 355-1200",
+   "maps": "https://maps.app.goo.gl/1vmPhgkCXJ1iPM7g6",
+   "hours": [
+    [
+     "Mon-Fri:",
+     "8AM - 8PM"
+    ],
+    [
+     "Sat:",
+     "8AM - 2PM"
+    ],
+    [
+     "Sun:",
+     "8AM - 12PM"
+    ]
+   ],
+   "close": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    14,
+    12
+   ],
+   "primary": [
+    [
+     "General Health Assessments",
+     "Comprehensive wellness evaluations and annual physicals to monitor your overall health and prevent potential issues early."
+    ],
+    [
+     "Acute Illness Treatment",
+     "Prompt care for sudden illnesses and minor injuries to help you recover quickly and safely."
+    ],
+    [
+     "Women’s Health Services",
+     "Personalized care focused on women’s unique needs, including screenings, reproductive health, and wellness."
+    ],
+    [
+     "Pediatric Care",
+     "Complete care for infants, children, and adolescents, supporting growth, development, and preventive health."
+    ],
+    [
+     "Geriatric Care",
+     "Specialized medical care for older adults to promote independence, comfort, and quality of life."
+    ],
+    [
+     "Patient Education",
+     "Guidance and resources that empower patients to understand and manage their own health effectively."
+    ],
+    [
+     "Chronic Disease Management",
+     "Ongoing monitoring and treatment plans for conditions like diabetes, hypertension, and heart disease."
+    ],
+    [
+     "Preventive Care",
+     "Health screenings, vaccines, and proactive wellness strategies to help you stay healthy and avoid illness."
+    ],
+    [
+     "Men’s Health Services",
+     "Focused care for men’s health needs, including heart health, prostate screening, and lifestyle support."
+    ],
+    [
+     "Mental Health Services",
+     "Assessment, counseling, and support for emotional and psychological well-being."
+    ],
+    [
+     "Diagnostic Services",
+     "Accurate testing, lab work, and diagnostic evaluations to guide personalized treatment plans."
+    ],
+    [
+     "Coordination of Care",
+     "Streamlined communication among healthcare providers to ensure complete, connected, and effective care."
+    ]
+   ],
+   "peds": [
+    "Well-Child Visits",
+    "Newborn Care",
+    "Developmental Screenings",
+    "Acute Illness Care",
+    "Chronic Disease Management",
+    "Behavioral and Mental Health Services",
+    "Nutritional Counseling",
+    "Preventive Care",
+    "Sports Physicals",
+    "Adolescent Care",
+    "Special Needs Care",
+    "Vaccinations"
+   ],
+   "adults": [
+    [
+     "Dr. Michael Tsadyk",
+     "Having grown up and completed his medical training in New York, Dr. Tsyadyck is proud to serve Baker Health members in Northern New Jersey."
+    ],
+    [
+     "Dr. Sara Baker",
+     "It’s not unusual for Dr. Sara Baker to encounter one of her members at the local gym, where she is an avid fitness enthusiast, or at the park with her two children."
+    ],
+    [
+     "Dr. Mohammad Jurri",
+     "Few physicians are as highly regarded as Dr. Jurri by both members and colleagues."
+    ]
+   ],
+   "kids": [
+    [
+     "Dr. Cindy Tung",
+     "With over 25 years of clinical pediatric experience, Dr. Cindy Tung is among the most respected pediatricians in New Jersey."
+    ],
+    [
+     "Dr. Zeyad Baker",
+     "Hailing from a family of physicians, Dr. Baker has spent a lifetime immersed in clinical medicine."
+    ],
+    [
+     "Dr. Digna Rosario",
+     "Dr. Rosario is one of the most dedicated and dynamic pediatricians in her field, known for delivering the highest level of compassionate, culturally attuned care."
+    ]
+   ],
+   "reviews": [
+    [
+     "When having small babies, Doc Baker is a must. Always available no matter the time and always giving us the comfort parents need.",
+     "Jhelsy Paula"
+    ],
+    [
+     "Great doctors and revolutionary approach to health visits. In and out in no time. No fluff. Quick and easy remote access.",
+     "Carlos Herrera"
+    ],
+    [
+     "Best doctors office ever. The service and medical care for adults and children is excellent!",
+     "Lesley Bruno"
+    ]
+   ],
+   "where": "Our Edgewater location is conveniently situated along the Hudson River, serving the greater Bergen and Hudson County areas, including residents from North Paramus and surrounding towns.",
+   "hoods": [
+    "Edgewater",
+    "Bergen",
+    "Hudson County",
+    "North Paramus",
+    "Hudson River",
+    "nearby towns"
+   ],
+   "docHead": [
+    "Edgewater,",
+    "New Jersey"
+   ],
+   "faqs": [
+    [
+     "Where is your Edgewater location located?",
+     "Our Edgewater location is conveniently situated along the Hudson River, serving the greater Bergen and Hudson County areas, including residents from North Paramus and surrounding towns."
+    ],
+    [
+     "How can I access the Edgewater location?",
+     "The Edgewater location provides easy access and free parking, ensuring that members from both Edgewater can receive the care they need without any inconvenience."
+    ],
+    [
+     "What types of services are available at the Edgewater location?",
+     "The Edgewater facility offers a comprehensive range of services, including primary and pediatric care, making it an essential resource for individuals and families in Edgewater as well as those in nearby towns."
+    ],
+    "holidays",
+    "specialist",
+    "same",
+    "emergency",
+    "member"
+   ]
+  },
+  "Moonachie": {
+   "url": "https://www.bakerhealth.com/locations/moonachie/",
+   "slug": "moonachie",
+   "h1": [
+    "Moonachie,",
+    "New Jersey"
+   ],
+   "title": "Baker Health | Moonachie, New Jersey",
+   "intro": "Conveniently located behind MetLife Stadium, our first Baker Health location offers easy access and free parking. We provide comprehensive primary care for individuals and families, supported by Baker Studio to promote both physical and mental well-being. Led by Dr. Iyad Baker, our team delivers attentive, personalized care with a strong commitment to Member experience. Equipped with cutting-edge technology, we create an environment where every Member feels empowered and supported on their wellness journey.",
+   "addr": [
+    "250 Moonachie Road,",
+    "Moonachie NJ 07074 Suite 100"
+   ],
+   "phone": "(201) 596-6262",
+   "maps": "https://maps.app.goo.gl/qmi3UbdmewwV4VJ48",
+   "hours": [
+    [
+     "Mon-Fri:",
+     "8AM - 7PM"
+    ],
+    [
+     "Sat:",
+     "8AM - 2PM"
+    ],
+    [
+     "Sun:",
+     "CLOSED"
+    ]
+   ],
+   "close": [
+    19,
+    19,
+    19,
+    19,
+    19,
+    14,
+    8
+   ],
+   "primary": [
+    [
+     "General Health Assessments",
+     "Comprehensive wellness evaluations and annual physicals to monitor your overall health and prevent potential issues early."
+    ],
+    [
+     "Acute Illness Treatment",
+     "Prompt care for sudden illnesses and minor injuries to help you recover quickly and safely."
+    ],
+    [
+     "Women’s Health Services",
+     "Personalized care focused on women’s unique needs, including screenings, reproductive health, and wellness."
+    ],
+    [
+     "Pediatric Care",
+     "Complete care for infants, children, and adolescents, supporting growth, development, and preventive health."
+    ],
+    [
+     "Geriatric Care",
+     "Specialized medical care for older adults to promote independence, comfort, and quality of life."
+    ],
+    [
+     "Patient Education",
+     "Guidance and resources that empower patients to understand and manage their own health effectively."
+    ],
+    [
+     "Chronic Disease Management",
+     "Ongoing monitoring and treatment plans for conditions like diabetes, hypertension, and heart disease."
+    ],
+    [
+     "Preventive Care",
+     "Health screenings, vaccines, and proactive wellness strategies to help you stay healthy and avoid illness."
+    ],
+    [
+     "Men’s Health Services",
+     "Focused care for men’s health needs, including heart health, prostate screening, and lifestyle support."
+    ],
+    [
+     "Mental Health Services",
+     "Assessment, counseling, and support for emotional and psychological well-being."
+    ],
+    [
+     "Diagnostic Services",
+     "Accurate testing, lab work, and diagnostic evaluations to guide personalized treatment plans."
+    ],
+    [
+     "Coordination of Care",
+     "Streamlined communication among healthcare providers to ensure complete, connected, and effective care."
+    ]
+   ],
+   "peds": [
+    "Coming soon"
+   ],
+   "adults": [
+    [
+     "Dr. Iyad Baker",
+     "It is this unique blend of making wellness an enjoyable and regular part of life combined with a firm grasp of academic excellence that makes Dr. Iyad Baker among one the nations most sought after names in healthcare."
+    ],
+    [
+     "Dr. Mohammad Jurri",
+     "Few physicians are as highly regarded as Dr. Jurri by both members and colleagues."
+    ],
+    [
+     "Dr. Brittany Martinez",
+     "Dr. Brittany Martinez is a New Jersey–born physician and proud Latina dedicated to providing compassionate, patient-centered care with a strong focus on community health and advocacy."
+    ]
+   ],
+   "kids": [],
+   "reviews": [
+    [
+     "Love Dr. Baker and his staff. They are friendly, knowledgeable. Facility is clean. No long waits. Would highly recommend!",
+     "Kathy Imperial"
+    ],
+    [
+     "Knowledgeable, fast, attentive, and personal. These are the perfect qualities that you need in a doctor and their staff and this is what you will find at Baker health.",
+     "Giovanni Luciano"
+    ],
+    [
+     "Baker Health in Moonachie is the most thorough, welcoming place to seek medical care. The team treats my family like their own family. I recommend this location to anyone seeking a PCP.",
+     "Kathy Butler"
+    ]
+   ],
+   "where": "Our Moonachie location is conveniently situated to serve the surrounding communities, making it easily accessible for all residents of Moonachie and nearby areas.",
+   "hoods": [
+    "Moonachie",
+    "MetLife Stadium",
+    "free parking",
+    "major roadways",
+    "Baker Studio",
+    "nearby areas"
+   ],
+   "docHead": [
+    "Moonachie,",
+    "New Jersey"
+   ],
+   "faqs": [
+    [
+     "Where is your Moonachie location located?",
+     "Our Moonachie location is conveniently situated to serve the surrounding communities, making it easily accessible for all residents of Moonachie and nearby areas."
+    ],
+    [
+     "How can I get to the Moonachie location?",
+     "The Moonachie location is easily accessible via major roadways, ensuring that members can conveniently reach us for their healthcare needs without any hassle."
+    ],
+    [
+     "What services does the Moonachie location offer?",
+     "The Moonachie facility provides a comprehensive range of services, including primary and pediatric care, tailored to meet the diverse needs of families and individuals in Moonachie."
+    ],
+    "holidays",
+    "specialist",
+    "same",
+    "emergency",
+    "member"
+   ],
+   "photos": {
+    "1": "moonachie-1",
+    "2": "manhattan-2"
+   }
+  },
+  "Paramus": {
+   "url": "https://www.bakerhealth.com/locations/paramus/",
+   "slug": "paramus",
+   "h1": [
+    "Paramus,",
+    "New Jersey"
+   ],
+   "title": "Baker Health | Paramus, New Jersey",
+   "intro": "Located in the heart of Bergen County, our Paramus location provides convenient access for families and individuals. We offer comprehensive primary and pediatric care in a welcoming environment, with free parking for Members. Our team is dedicated to delivering high-quality, personalized healthcare to support every Member’s wellness journey.",
+   "addr": [
+    "142 Route 17 North",
+    "Paramus, NJ 07020 Floor 2"
+   ],
+   "phone": "(551) 355-1220",
+   "maps": "https://maps.app.goo.gl/vhEK9i1QN4Cr59C58",
+   "hours": [
+    [
+     "Mon-Fri:",
+     "8AM - 8PM"
+    ],
+    [
+     "Sat:",
+     "8AM - 2PM"
+    ],
+    [
+     "Sun:",
+     "8AM - 12PM"
+    ]
+   ],
+   "close": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    14,
+    12
+   ],
+   "primary": [
+    [
+     "General Health Assessments",
+     "Comprehensive wellness evaluations and annual physicals to monitor your overall health and prevent potential issues early."
+    ],
+    [
+     "Chronic Disease Management",
+     "Prompt care for sudden illnesses and minor injuries to help you recover quickly and safely."
+    ],
+    [
+     "Acute Illness Treatment",
+     "Personalized care focused on women’s unique needs, including screenings, reproductive health, and wellness."
+    ],
+    [
+     "Pediatric Care",
+     "Complete care for infants, children, and adolescents, supporting growth, development, and preventive health."
+    ],
+    [
+     "Geriatric Care",
+     "Specialized medical care for older adults to promote independence, comfort, and quality of life."
+    ],
+    [
+     "Patient Education",
+     "Guidance and resources that empower patients to understand and manage their own health effectively."
+    ],
+    [
+     "Chronic Disease Management",
+     "Ongoing monitoring and treatment plans for conditions like diabetes, hypertension, and heart disease."
+    ],
+    [
+     "Preventive Care",
+     "Health screenings, vaccines, and proactive wellness strategies to help you stay healthy and avoid illness."
+    ],
+    [
+     "Men’s Health Services",
+     "Focused care for men’s health needs, including heart health, prostate screening, and lifestyle support."
+    ],
+    [
+     "Mental Health Services",
+     "Assessment, counseling, and support for emotional and psychological well-being."
+    ],
+    [
+     "Diagnostic Services",
+     "Accurate testing, lab work, and diagnostic evaluations to guide personalized treatment plans."
+    ],
+    [
+     "Coordination of Care",
+     "Streamlined communication among healthcare providers to ensure complete, connected, and effective care."
+    ]
+   ],
+   "peds": [
+    "Well-Child Visits",
+    "Newborn Care",
+    "Developmental Screenings",
+    "Acute Illness Care",
+    "Chronic Disease Management",
+    "Behavioral and Mental Health Services",
+    "Nutritional Counseling",
+    "Preventive Care",
+    "Sports Physicals",
+    "Adolescent Care",
+    "Special Needs Care",
+    "Vaccinations"
+   ],
+   "adults": [
+    [
+     "Dr. Marina Salib",
+     "Dr. Marina Salib is a compassionate PCP specializing in internal medicine with over twelve years of experience."
+    ],
+    [
+     "Dr. Basel Baghal",
+     "Dr. Basel Baghal is a board-certified internal medicine physician dedicated to delivering comprehensive, patient-centered care."
+    ]
+   ],
+   "kids": [
+    [
+     "Dr. Zobida Aligour",
+     "For Dr. Zobida, caring for children is a calling rather than just a job."
+    ],
+    [
+     "Dr. Clara Lee",
+     "With a niche in pediatric mental health development, Dr. Clara Lee understands the vital link between mental and physical well-being in children."
+    ],
+    [
+     "Dr. Zeyad Baker",
+     "Hailing from a family of physicians, Dr. Baker has spent a lifetime immersed in clinical medicine."
+    ]
+   ],
+   "reviews": [
+    [
+     "Dr Baker is an excellent pediatrician. Clean office and friendly staff. Overall very attentive and caring. Highly recommend",
+     "Marina B"
+    ],
+    [
+     "Great staff and management. You get seen right away. No long waits in the waiting room.",
+     "Lawrence Ho"
+    ],
+    [
+     "Absolutely love Baker Health in Paramus! 10/10 wonderful experience. I would highly recommend to family and friends. Best doctors and staff!",
+     "Janet Solis"
+    ]
+   ],
+   "where": "Our Paramus location is conveniently located at the intersection of Route 17 and Route 4, serving the community and surrounding areas from Saddle River and Ramsey to Hackensack and Maywood.",
+   "hoods": [
+    "Paramus",
+    "Bergen County",
+    "Saddle River",
+    "Ramsey",
+    "Hackensack",
+    "Maywood"
+   ],
+   "docHead": [
+    "Paramus,",
+    "New Jersey"
+   ],
+   "faqs": [
+    [
+     "Where is your Paramus location situated?",
+     "Our Paramus location is conveniently located at the intersection of Route 17 and Route 4, serving the community and surrounding areas from Saddle River and Ramsey to Hackensack and Maywood."
+    ],
+    [
+     "How can I access the Paramus location?",
+     "The Paramus location offers easy access and free parking, ensuring that Members can conveniently reach us for their healthcare needs without any hassle."
+    ],
+    [
+     "What services are offered at the Paramus location?",
+     "The Paramus facility provides a comprehensive range of services, including primary and pediatric care, designed to meet the diverse healthcare needs of families and individuals in Paramus and nearby towns."
+    ],
+    "holidays",
+    "specialist",
+    "same",
+    "emergency",
+    "member"
+   ]
+  },
+  "Hoboken": {
+   "url": "https://www.bakerhealth.com/locations/hoboken/",
+   "slug": "hoboken",
+   "h1": [
+    "Hoboken,",
+    "New Jersey"
+   ],
+   "title": "Baker Health | Hoboken, NJ",
+   "intro": "Our Hoboken location offers convenient, personalized care for individuals and families in a welcoming, modern setting. With a compassionate multilingual team, access to trusted in-network specialists, and advanced healthcare technology, Baker Health makes it easier to stay connected to your care and confident in your health journey.",
+   "addr": [
+    "1450 Garden St,",
+    "Hoboken, NJ 07030"
+   ],
+   "phone": "(551) 212-4150",
+   "maps": "https://maps.app.goo.gl/GKKurGnXhiARnWKo9",
+   "hours": [
+    [
+     "Mon-Fri:",
+     "8AM - 8PM"
+    ],
+    [
+     "Sat:",
+     "8AM - 2PM"
+    ],
+    [
+     "Sun:",
+     "8AM - 12PM"
+    ]
+   ],
+   "close": [
+    20,
+    20,
+    20,
+    20,
+    20,
+    14,
+    12
+   ],
+   "primary": [
+    [
+     "General Health Assessments",
+     "Stay ahead of your health with routine checkups and comprehensive evaluations designed to identify concerns early and support your long-term well-being."
+    ],
+    [
+     "Acute Illness Treatment",
+     "When an unexpected illness or minor injury disrupts your day, our Hoboken care team provides timely evaluation and treatment to help you feel better and get back to your routine."
+    ],
+    [
+     "Women’s Health Services",
+     "Individualized healthcare for women at every stage of life, with preventive screenings, reproductive care, and guidance tailored to your personal health needs."
+    ],
+    [
+     "Pediatric Care",
+     "Thoughtful healthcare for babies, children, and teens, with an emphasis on healthy development, preventive medicine, and supporting families through every stage of childhood."
+    ],
+    [
+     "Geriatric Care",
+     "Personalized care for older adults focused on maintaining health, mobility, independence, and quality of life as medical needs evolve with age."
+    ],
+    [
+     "Patient Education",
+     "Clear, practical information that helps you better understand your health, treatment options, medications, and the everyday choices that can support your well-being."
+    ],
+    [
+     "Chronic Disease Management",
+     "Personalized, ongoing support for chronic conditions such as high blood pressure, diabetes, and heart disease, with regular monitoring and care plans tailored to your needs."
+    ],
+    [
+     "Preventive Care",
+     "Take a proactive approach to your health with appropriate screenings, immunizations, routine evaluations, and personalized recommendations designed to reduce future health risks."
+    ],
+    [
+     "Men’s Health Services",
+     "Preventive and ongoing healthcare addressing men's specific needs, from cardiovascular wellness and routine screenings to prostate health and healthy lifestyle planning."
+    ],
+    [
+     "Mental Health Services",
+     "Compassionate support for emotional and behavioral health concerns, with evaluation and guidance designed to promote mental well-being alongside physical health."
+    ],
+    [
+     "Diagnostic Services",
+     "Convenient testing and diagnostic evaluation to help your care team better understand symptoms, identify potential health concerns, and determine the appropriate next steps."
+    ],
+    [
+     "Coordination of Care",
+     "When your healthcare involves specialists, testing, or additional treatment, our team helps connect the pieces so your providers can work together toward a more coordinated care experience."
+    ]
+   ],
+   "peds": [
+    "Well-Child Visits",
+    "Newborn Care",
+    "Developmental Screenings",
+    "Acute Illness Care",
+    "Chronic Disease Management",
+    "Behavioral and Mental Health Services",
+    "Nutritional Counseling",
+    "Preventive Care",
+    "Sports Physicals",
+    "Adolescent Care",
+    "Special Needs Care",
+    "Vaccinations"
+   ],
+   "adults": [
+    [
+     "Dr. Gaurang Brahmbhatt",
+     "Dr. Gaurang Brahmbhatt is a board certified family medicine doctor and the Medical Director of Baker Health's Hoboken Location."
+    ],
+    [
+     "Dr. Rami Atoot",
+     "A New Jersey native, Dr. Rami Atoot trained in the Garden State and built his career here, and he is committed to caring for the community that raised him."
+    ]
+   ],
+   "kids": [
+    [
+     "Dr. Wilson Delgado",
+     "Dr. Wilson Delgado is a board-certified pediatrician who has spent more than a decade caring for children and the families who love them."
+    ],
+    [
+     "Dr. Nick Tsouklidis",
+     "Dr. Nick Tsouklidis is a general pediatrician who cares for children from newborns through their teen years."
+    ]
+   ],
+   "reviews": [
+    [
+     "Great doctors and revolutionary approach to health visits. In and out in no time. No fluff. Quick and easy remote access.",
+     "Carlos Herrera"
+    ],
+    [
+     "Best doctors office ever. The service and medical care for adults and children is excellent!",
+     "Lesley Bruno"
+    ],
+    [
+     "My family loves this place! The whole team is super friendly and the Doctors are amazing! Highly recommend to everyone!",
+     "K"
+    ]
+   ],
+   "where": "Our Hoboken office is conveniently located on Garden Street and is accessible from neighborhoods throughout the city.",
+   "hoods": [
+    "Hoboken",
+    "Hudson County",
+    "Garden Street",
+    "1450 Garden St",
+    "Hoboken, NJ 07030",
+    "nearby Hudson County communities"
+   ],
+   "docHead": [
+    "Hoboken,",
+    "New Jersey"
+   ],
+   "faqs": [
+    [
+     "Where is the Baker Health Hoboken location?",
+     "Baker Health Hoboken is located at 1450 Garden St, Hoboken, NJ 07030. Our office provides a convenient healthcare option for individuals and families who live, work, or attend school in Hoboken and nearby Hudson County communities."
+    ],
+    [
+     "How do I get to the Hoboken office?",
+     "Our Hoboken office is conveniently located on Garden Street and is accessible from neighborhoods throughout the city. Use the Get Directions button on this page for turn-by-turn directions from your current location."
+    ],
+    [
+     "What services are offered at the Hoboken location?",
+     "Our Hoboken location provides healthcare for both adults and children, including primary care and pediatric care. Services range from preventive checkups and routine health assessments to sick visits, chronic condition management, screenings, and ongoing wellness support for individuals and families."
+    ],
+    [
+     "Is Baker Health available on weekends and holidays?",
+     "Yes. Baker Health is committed to making care accessible throughout the year. Members have access to in-person care seven days a week as well as virtual care, helping you connect with your care team when you need medical guidance."
+    ],
+    [
+     "What happens if I need to see a specialist?",
+     "Your Baker Health doctor can help determine when specialty care is appropriate and guide you through the referral process. Our network includes trusted, in-network specialists across multiple areas of medicine, helping make the transition from primary care to specialized treatment more coordinated."
+    ],
+    [
+     "Can I continue seeing the same doctor?",
+     "Yes. Building a lasting relationship with your physician is an important part of the Baker Health experience. You can choose to see the same doctor over time, allowing your provider to become familiar with your health history, concerns, and long-term wellness goals."
+    ],
+    [
+     "What should I do if I need medical help outside regular office hours?",
+     "Baker Health Members have access to their care team beyond traditional office hours through 24/7 virtual care. Whether you're at home, traveling, or away on vacation, you can connect with your doctor for guidance. For a life-threatening emergency, call 911 or seek emergency medical care immediately."
+    ],
+    [
+     "Is Baker Health a membership-based practice?",
+     "Yes. New patients can begin with a complimentary one-month trial to experience Baker Health before becoming Members. Membership provides access to Baker Health's expanded care experience and Member benefits, including enhanced access to your care team and digital health resources."
+    ]
+   ]
+  }
+ }
+}

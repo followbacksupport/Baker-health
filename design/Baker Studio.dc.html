@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Baker Studio · Baker Health</title>
+<meta name="description" content="Your first 30 days are on us, including a personal welcome call with our wellness team to build your plan.">
+<meta property="og:title" content="Baker Health · Excellence made personal">
+<meta property="og:description" content="Concierge primary and pediatric care for under $17 a month, at 8 locations across New York and New Jersey.">
+<meta property="og:image" content="photos/unified/manhattan-1.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="f/91c0d8f3e1.css" rel="stylesheet">
+<style>
+  html, body { margin:0; padding:0; background:#000000; }
+  * { box-sizing:border-box; }
+  a { color:inherit; text-decoration:none; }
+  a:hover { color:inherit; }
+  ::selection { background:#697368; color:#FFFFFF; }
+  @keyframes bh-pan { from { transform:scale(1.04) translate(1.5%, 0); } to { transform:scale(1.12) translate(-1.5%, -2%); } }
+  @keyframes bh-kb { from { transform:scale(1.02); } to { transform:scale(1.12) translate(-2%, -1%); } }
+  @keyframes bh-breathe { 0%, 100% { transform:scale(0.82); opacity:0.35; } 50% { transform:scale(1); opacity:0.9; } }
+  @keyframes bh-draw { from { stroke-dashoffset:1200; } to { stroke-dashoffset:0; } }
+  @keyframes bh-drop { 0% { transform:translateY(0); opacity:0; } 15% { opacity:1; } 85% { opacity:1; } 100% { transform:translateY(70px); opacity:0; } }
+  @keyframes bh-glow { 0%, 100% { opacity:0.45; transform:translate(-50%, -50%) scale(0.92); } 50% { opacity:0.85; transform:translate(-50%, -50%) scale(1.05); } }
+  @keyframes bh-marquee { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+  @keyframes bh-in { 0%, 6% { opacity:0; transform:translateY(10px); } 16%, 92% { opacity:1; transform:translateY(0); } 100% { opacity:0; transform:translateY(-6px); } }
+  @keyframes bh-typing { 0%, 100% { opacity:0.25; transform:translateY(0); } 50% { opacity:1; transform:translateY(-2px); } }
+  @keyframes bh-grow { 0% { transform:scaleY(0.06); } 55%, 100% { transform:scaleY(1); } }
+  @keyframes bh-ring { 0% { stroke-dashoffset:151; } 60%, 100% { stroke-dashoffset:41; } }
+  @keyframes bh-sweep { 0% { transform:translateY(-100%); } 100% { transform:translateY(320%); } }
+  @keyframes bh-pulse { 0%, 100% { opacity:0.45; } 50% { opacity:1; } }
+  @keyframes bh-strip { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+  @keyframes bh-dot { 0%, 80%, 100% { opacity:0.3; transform:translateY(0); } 40% { opacity:1; transform:translateY(-3px); } }
+  @keyframes bh-drift { 0% { transform:translate3d(0,0,0); } 50% { transform:translate3d(-14px,-10px,0); } 100% { transform:translate3d(0,0,0); } }
+  @keyframes bh-fill { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+  @keyframes bh-up { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes bh-dropin { from { opacity:0; transform:translateY(-22px) scale(0.5); } to { opacity:1; transform:translateY(0) scale(1); } }
+  @keyframes bh-spin { from { opacity:0; transform:rotate(-10deg) scale(0.8); } to { opacity:1; transform:rotate(0) scale(1); } }
+  @keyframes bh-slide-l { from { opacity:0; transform:translateX(-36px); } to { opacity:1; transform:translateX(0); } }
+  @keyframes bh-slide-r { from { opacity:0; transform:translateX(36px); } to { opacity:1; transform:translateX(0); } }
+  @keyframes bh-pop { 0% { opacity:0; transform:scale(0.6); } 70% { opacity:1; transform:scale(1.06); } 100% { opacity:1; transform:scale(1); } }
+  @keyframes bh-roll { from { transform:translateY(0); } to { transform:translateY(-10em); } }
+  @keyframes bh-rise { from { transform:translateY(0); } to { transform:translateY(-50%); } }
+  @keyframes bh-rotate { to { transform:rotate(360deg); } }
+  @keyframes bh-ecg { 0% { stroke-dashoffset:420; opacity:1; } 55% { stroke-dashoffset:0; opacity:1; } 85% { stroke-dashoffset:0; opacity:1; } 100% { stroke-dashoffset:0; opacity:0; } }
+  @keyframes bh-beat { 0%, 50% { opacity:0; transform:scale(0.4); } 58% { opacity:1; transform:scale(1.4); } 70%, 85% { opacity:1; transform:scale(1); } 100% { opacity:0; transform:scale(1); } }
+  @keyframes bh-check { 0%, 45% { stroke-dashoffset:40; } 65%, 100% { stroke-dashoffset:0; } }
+  @keyframes bh-today { 0%, 30% { stroke:#333333; } 45%, 100% { stroke:#906F54; } }
+  @media (prefers-reduced-motion: reduce) { .bh-motion, .bh-motion * { animation:none !important; stroke-dashoffset:0 !important; opacity:1 !important; } }
+  :root {
+    --bh-bg:#F4F3F1; --bh-surface:#FFFFFF; --bh-panel:#000000;
+    --bh-ink:#000000; --bh-ink-mid:#4A4A4A; --bh-ink-soft:#6B6B6B; --bh-ink-faint:#8B8B8B;
+    --bh-line:#D8D6D2; --bh-ph-a:#E2E0DC; --bh-ph-b:#ECEAE6;
+    --bh-hover-bg:#000000; --bh-hover-ink:#FFFFFF;
+    --bh-hero-bg:var(--bh-bg); --bh-hero-ink:#000000; --bh-hero-sub:#4A4A4A; --bh-hero-muted:#8B8B8B; --bh-hero-line:rgba(0,0,0,0.12); --bh-hero-border:rgba(0,0,0,0.25); --bh-hero-hover-bg:#000000; --bh-hero-hover-ink:#FFFFFF;
+    --bh-logo-ink:block; --bh-logo-pale:none;
+  }
+  [data-bh-theme="dark"] {
+    --bh-bg:#0F100F; --bh-surface:#191B19; --bh-panel:#050605;
+    --bh-ink:#EFEEEA; --bh-ink-mid:#B8B8B2; --bh-ink-soft:#A5A5A0; --bh-ink-faint:#8A8A85;
+    --bh-line:#2C2E2C; --bh-ph-a:#202220; --bh-ph-b:#191B19;
+    --bh-hover-bg:#F4F3F1; --bh-hover-ink:#0F100F;
+    --bh-hero-bg:#0B0B0B; --bh-hero-ink:#FFFFFF; --bh-hero-sub:#DCDCDA; --bh-hero-muted:#8B8B8B; --bh-hero-line:rgba(255,255,255,0.14); --bh-hero-border:rgba(255,255,255,0.3); --bh-hero-hover-bg:#FFFFFF; --bh-hero-hover-ink:#000000;
+    --bh-logo-ink:none; --bh-logo-pale:block;
+  }
+  html, [data-bh-theme] { color-scheme:light dark; }
+
+  @keyframes bhm-draw { 0% { stroke-dashoffset:100; opacity:1; } 55%, 88% { stroke-dashoffset:0; opacity:1; } 100% { stroke-dashoffset:0; opacity:0; } }
+  @keyframes bhm-beat { 0%, 50% { opacity:0; transform:scale(0.4); } 58% { opacity:1; transform:scale(1.4); } 70%, 88% { opacity:1; transform:scale(1); } 100% { opacity:0; transform:scale(1); } }
+  @keyframes bhm-pop { 0%, 6% { opacity:0; transform:scale(0.5); } 18%, 88% { opacity:1; transform:scale(1); } 100% { opacity:0; transform:scale(1); } }
+  @keyframes bhm-late { 0%, 38% { opacity:0; transform:scale(0.6); } 48%, 88% { opacity:1; transform:scale(1); } 100% { opacity:0; transform:scale(1); } }
+  @keyframes bhm-dot { 0%, 80%, 100% { opacity:0.3; transform:translateY(0); } 40% { opacity:1; transform:translateY(-3px); } }
+  @keyframes bhm-bar { 0% { transform:scaleY(0.12); } 40%, 85% { transform:scaleY(1); } 100% { transform:scaleY(0.12); } }
+  @keyframes bhm-spin { 0% { transform:rotate(-300deg); } 55%, 100% { transform:rotate(0deg); } }
+  @keyframes bhm-breathe { 0%, 100% { transform:scale(0.72); opacity:0.3; } 50% { transform:scale(1); opacity:1; } }
+  @keyframes bhm-pin { 0%, 50% { transform:translateY(-14px); opacity:0; } 64%, 88% { transform:translateY(0); opacity:1; } 100% { opacity:0; } }
+  @keyframes bhm-fall { 0% { transform:translateY(-12px); opacity:0; } 20% { opacity:1; } 80% { transform:translateY(24px); opacity:1; } 100% { transform:translateY(28px); opacity:0; } }
+  @keyframes bhm-line { 0% { transform:scaleX(0); } 40%, 85% { transform:scaleX(1); } 100% { transform:scaleX(0); } }
+  @media (prefers-reduced-motion: reduce) { .bh-motion, .bh-motion * { animation:none !important; stroke-dashoffset:0 !important; opacity:1 !important; transform:none !important; } }
+</style>
+</helmet>
+<div style="background:var(--bh-bg); color:var(--bh-ink); font-family:'Instrument Sans', Helvetica, Arial, sans-serif; -webkit-font-smoothing:antialiased; overflow-x:clip;">
+  <dc-import name="SiteNav" active="services" current="Baker Studio.dc.html" style="position:sticky; top:0; z-index:60;" hint-size="100%,64px"></dc-import>
+
+    <section id="top" data-screen-label="1 Hero" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(24px, 5vw, 80px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px); display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap:clamp(28px, 4vw, 64px); align-items:stretch;">
+      <div style="display:flex; flex-direction:column; justify-content:center; gap:clamp(16px, 2vw, 24px); padding:clamp(4px, 2vw, 32px) 0;">
+        <span style="display:flex; align-items:center; gap:12px; font-size:12px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:var(--bh-ink-soft);"><span style="width:34px; height:1px; background:#906F54; display:block;"></span>Baker Studio</span>
+        <h1 style="font-size:clamp(44px, 7vw, 116px); font-weight:600; letter-spacing:-0.055em; line-height:0.9; margin:0; text-wrap:balance;">The Only Doctor’s Office That Doubles <em style="font-style:italic; font-weight:400; color:#906F54;">as a Wellness Studio</em></h1>
+        <p style="font-size:clamp(17px, 1.4vw, 20px); line-height:1.5; color:var(--bh-ink-soft); margin:0; max-width:46ch; text-wrap:pretty;">Your first 30 days are on us, including a personal welcome call with our wellness team to build your plan.</p>
+        <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:4px;">
+          <a href="https://reservations.bakerhealth.com/studio?source=studio-home-hero&amp;studio=unselected" style="display:inline-flex; align-items:center; gap:10px; height:54px; padding:0 26px; border-radius:999px; background:#000000; color:#FFFFFF; font-size:15px; font-weight:600;" style-hover="background:#906F54; color:#FFFFFF;">Book a Class<span>→</span></a>
+          <a href="[sign-up-form-URL]?source=studio-home-hero&amp;studio=unselected" style="display:inline-flex; align-items:center; height:54px; padding:0 26px; border-radius:999px; border:1px solid var(--bh-line); background:var(--bh-surface); color:var(--bh-ink); font-size:15px; font-weight:600;" style-hover="border-color:var(--bh-ink);">Begin Your Free Month</a>
+        </div>
+      </div>
+      <div style="position:relative; min-height:clamp(320px, 44vw, 640px); border-radius:26px; overflow:hidden; background-color:#E7E4DF;">
+        <span style="position:absolute; inset:-6%; background-image:url('photos/unified/hoboken-2.png'); background-size:cover; background-position:center; display:block; animation:bh-pan 22s ease-in-out infinite alternate;"></span>
+      </div>
+    </div>
+  </section>
+  <section id="classes" data-screen-label="2 Classes" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--bh-line); padding-bottom:20px;"><h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; text-wrap:balance; flex:1;">Balance Your Body, <em style="font-style:italic; font-weight:400; color:#906F54;">Strengthen &amp; Calm Your Mind</em></h2><span style="font-size:14px; font-weight:500; color:var(--bh-ink-soft); white-space:nowrap;">Six ways to train</span></div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 320px), 1fr)); gap:0 clamp(24px, 3vw, 48px); margin-top:8px;">
+        <div style="display:grid; grid-template-columns:36px minmax(0, 1fr); gap:0 12px; align-items:baseline; padding:20px 0; border-bottom:1px solid var(--bh-line); color:var(--bh-ink); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">01</span><span style="display:flex; flex-direction:column; gap:6px;"><span style="font-size:clamp(20px, 1.8vw, 24px); font-weight:600; letter-spacing:-0.02em; line-height:1.15;">Yoga</span><span style="font-size:15.5px; line-height:1.5; color:var(--bh-ink-soft);">Mindful movement to build strength, flexibility, and inner awareness.</span></span></div>
+        <div style="display:grid; grid-template-columns:36px minmax(0, 1fr); gap:0 12px; align-items:baseline; padding:20px 0; border-bottom:1px solid var(--bh-line); color:var(--bh-ink); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">02</span><span style="display:flex; flex-direction:column; gap:6px;"><span style="font-size:clamp(20px, 1.8vw, 24px); font-weight:600; letter-spacing:-0.02em; line-height:1.15;">Pilates</span><span style="font-size:15.5px; line-height:1.5; color:var(--bh-ink-soft);">Core-focused training for stability, posture, and controlled movement.</span></span></div>
+        <div style="display:grid; grid-template-columns:36px minmax(0, 1fr); gap:0 12px; align-items:baseline; padding:20px 0; border-bottom:1px solid var(--bh-line); color:var(--bh-ink); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">03</span><span style="display:flex; flex-direction:column; gap:6px;"><span style="font-size:clamp(20px, 1.8vw, 24px); font-weight:600; letter-spacing:-0.02em; line-height:1.15;">Full Body Workout</span><span style="font-size:15.5px; line-height:1.5; color:var(--bh-ink-soft);">High-energy sessions designed to build strength and endurance.</span></span></div>
+        <div style="display:grid; grid-template-columns:36px minmax(0, 1fr); gap:0 12px; align-items:baseline; padding:20px 0; border-bottom:1px solid var(--bh-line); color:var(--bh-ink); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">04</span><span style="display:flex; flex-direction:column; gap:6px;"><span style="font-size:clamp(20px, 1.8vw, 24px); font-weight:600; letter-spacing:-0.02em; line-height:1.15;">Meditation</span><span style="font-size:15.5px; line-height:1.5; color:var(--bh-ink-soft);">Guided practice to cultivate presence, calm, and mental clarity.</span></span></div>
+        <div style="display:grid; grid-template-columns:36px minmax(0, 1fr); gap:0 12px; align-items:baseline; padding:20px 0; border-bottom:1px solid var(--bh-line); color:var(--bh-ink); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">05</span><span style="display:flex; flex-direction:column; gap:6px;"><span style="font-size:clamp(20px, 1.8vw, 24px); font-weight:600; letter-spacing:-0.02em; line-height:1.15;">Brazilian Jiu-Jitsu</span><span style="font-size:15.5px; line-height:1.5; color:var(--bh-ink-soft);">Ground-based martial art focusing on technique, leverage, and strategy.</span></span></div>
+        <a href="#virtual-classes" style-hover="color:#906F54;" style="display:grid; grid-template-columns:36px minmax(0, 1fr); gap:0 12px; align-items:baseline; padding:20px 0; border-bottom:1px solid var(--bh-line); color:var(--bh-ink); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">06</span><span style="display:flex; flex-direction:column; gap:6px;"><span style="font-size:clamp(20px, 1.8vw, 24px); font-weight:600; letter-spacing:-0.02em; line-height:1.15;">Virtual Classes</span><span style="font-size:15.5px; line-height:1.5; color:var(--bh-ink-soft);">Live-streamed sessions you can join from anywhere, anytime.</span><span style="font-size:14px; font-weight:600; color:#906F54;">See virtual classes ↓</span></span></a>
+        
+      </div>
+
+      <div id="virtual-classes" style="scroll-margin-top:104px; margin-top:clamp(48px, 6vw, 88px);">
+        <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; padding-bottom:16px;">
+          <h3 style="font-size:clamp(28px, 3.4vw, 48px); font-weight:600; letter-spacing:-0.04em; line-height:1; margin:0; flex:1;">Virtual Classes · Wellness Without <em style="font-style:italic; font-weight:400; color:#906F54;">Walls</em></h3>
+        </div>
+        <p style="margin:0; max-width:62ch; font-size:17px; line-height:1.55; color:var(--bh-ink-soft);">Join us live or on your schedule. Our virtual classes bring expert instruction directly to you—whether you're at home, traveling, or fitting wellness into a busy day.</p>
+        <div style="display:grid; grid-template-columns:{{ bandCols }}; gap:14px; margin-top:clamp(24px, 3vw, 36px);">
+        <div style="grid-column:{{ band0 }}; position:relative; min-height:clamp(280px, 30vw, 440px); border-radius:22px; overflow:hidden; background:#906F54; color:#FFFFFF; padding:clamp(22px, 2.4vw, 32px); display:flex; flex-direction:column; justify-content:space-between; gap:24px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <span style="position:absolute; inset:-4%; background-image:url('photos/graded/visit-physical.png'); background-size:cover; background-position:center; display:block; animation:bh-kb 20s ease-in-out infinite alternate;"></span>
+          <span style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(144,111,84,0.22) 0%, rgba(144,111,84,0.5) 50%, rgba(144,111,84,0.9) 100%); display:block;"></span>
+          <span class="bh-motion" aria-hidden="true" style="position:relative; display:flex; align-self:flex-start;"><svg width="220" height="48" viewBox="0 0 240 48" fill="none" style="display:block; overflow:visible;"><path d="M0 24 H78 L86 24 L94 10 L102 40 L110 4 L118 32 L124 24 H170 L178 24 L184 16 L190 30 L196 24 H232" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100" style="animation:bhm-draw 3.4s ease-in-out infinite;"></path><circle cx="232" cy="24" r="5" fill="#FFFFFF" style="transform-box:fill-box; transform-origin:center; animation:bhm-beat 3.4s ease-in-out infinite;"></circle></svg></span>
+          <span style="position:relative; display:flex; flex-direction:column; gap:4px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:rgba(255,255,255,0.7);">01</span><span style="font-size:clamp(26px, 2.6vw, 40px); font-weight:600; letter-spacing:-0.035em; line-height:1.02;">Live &amp; Interactive Classes</span><span style="font-size:15px; line-height:1.5; color:rgba(255,255,255,0.86);">Join real-time sessions with our instructors and community</span></span>
+        </div>
+        <div style="grid-column:{{ band1 }}; position:relative; min-height:clamp(280px, 30vw, 440px); border-radius:22px; overflow:hidden; background:#000000; color:#FFFFFF; padding:clamp(22px, 2.4vw, 32px); display:flex; flex-direction:column; justify-content:space-between; gap:24px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <span style="position:absolute; inset:-4%; background-image:url('photos/graded/visit-conversation.png'); background-size:cover; background-position:center; display:block; animation:bh-kb 20s ease-in-out infinite alternate;"></span>
+          <span style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0.22) 0%, rgba(0,0,0,0.5) 50%, rgba(0,0,0,0.92) 100%); display:block;"></span>
+          <span class="bh-motion" aria-hidden="true" style="position:relative; display:flex; align-self:flex-start;"><svg width="200" height="48" viewBox="0 0 240 48" fill="none" style="display:block; overflow:visible;"><rect x="1" y="2" width="100" height="30" rx="15" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></rect><path d="M18 32 L12 42 L30 32" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path><circle cx="34" cy="17" r="3.5" fill="#FFFFFF" style="transform-box:fill-box; transform-origin:center; animation:bhm-dot 1.2s ease-in-out 0.00s infinite;"></circle><circle cx="51" cy="17" r="3.5" fill="#FFFFFF" style="transform-box:fill-box; transform-origin:center; animation:bhm-dot 1.2s ease-in-out 0.15s infinite;"></circle><circle cx="68" cy="17" r="3.5" fill="#FFFFFF" style="transform-box:fill-box; transform-origin:center; animation:bhm-dot 1.2s ease-in-out 0.30s infinite;"></circle><rect x="120" y="14" width="118" height="30" rx="15" fill="#FFFFFF" style="transform-box:fill-box; transform-origin:center; animation:bhm-late 4s ease-out infinite;"></rect></svg></span>
+          <span style="position:relative; display:flex; flex-direction:column; gap:4px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">02</span><span style="font-size:clamp(26px, 2.6vw, 40px); font-weight:600; letter-spacing:-0.035em; line-height:1.02;">On-Demand Library</span><span style="font-size:15px; line-height:1.5; color:rgba(255,255,255,0.86);">Access 4,000+ recorded classes anytime, anywhere</span></span>
+        </div>
+        <div style="grid-column:{{ band2 }}; position:relative; min-height:clamp(280px, 30vw, 440px); border-radius:22px; overflow:hidden; background:#697368; color:#FFFFFF; padding:clamp(22px, 2.4vw, 32px); display:flex; flex-direction:column; justify-content:space-between; gap:24px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <span style="position:absolute; inset:-4%; background-image:url('photos/graded/visit-sameday.png'); background-size:cover; background-position:center; display:block; animation:bh-kb 20s ease-in-out infinite alternate;"></span>
+          <span style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(105,115,104,0.22) 0%, rgba(105,115,104,0.5) 50%, rgba(105,115,104,0.9) 100%); display:block;"></span>
+          <span class="bh-motion" aria-hidden="true" style="position:relative; display:flex; align-self:flex-start;"><svg width="190" height="48" viewBox="0 0 272 76" fill="none" style="display:block; overflow:visible;"><rect x="0" y="12" width="32" height="56" rx="10" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" style="transform-box:fill-box; transform-origin:center; animation:bhm-pop 4.2s ease-out 0.00s infinite;"></rect><rect x="40" y="12" width="32" height="56" rx="10" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" style="transform-box:fill-box; transform-origin:center; animation:bhm-pop 4.2s ease-out 0.08s infinite;"></rect><rect x="80" y="12" width="32" height="56" rx="10" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" style="transform-box:fill-box; transform-origin:center; animation:bhm-pop 4.2s ease-out 0.16s infinite;"></rect><rect x="120" y="12" width="32" height="56" rx="10" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" style="transform-box:fill-box; transform-origin:center; animation:bhm-pop 4.2s ease-out 0.24s infinite;"></rect><rect x="160" y="12" width="32" height="56" rx="10" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" style="transform-box:fill-box; transform-origin:center; animation:bhm-pop 4.2s ease-out 0.32s infinite;"></rect><rect x="200" y="12" width="32" height="56" rx="10" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" style="transform-box:fill-box; transform-origin:center; animation:bhm-pop 4.2s ease-out 0.40s infinite;"></rect><rect x="240" y="12" width="32" height="56" rx="10" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" style="transform-box:fill-box; transform-origin:center; animation:bhm-pop 4.2s ease-out 0.48s infinite;"></rect><path d="M127 40 L134 47 L145 33" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100" style="animation:bhm-draw 4.2s ease-in-out 0.6s infinite;"></path></svg></span>
+          <span style="position:relative; display:flex; flex-direction:column; gap:4px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:rgba(255,255,255,0.7);">03</span><span style="font-size:clamp(26px, 2.6vw, 40px); font-weight:600; letter-spacing:-0.035em; line-height:1.02;">Workout Anywhere</span><span style="font-size:15px; line-height:1.5; color:rgba(255,255,255,0.86);">Desktop, tablet, or phone—your practice travels with you</span></span>
+        </div>
+        <figure style="grid-column:{{ band3 }}; position:relative; margin:0; min-height:clamp(280px, 30vw, 440px); border-radius:22px; overflow:hidden; background:#E7E4DF; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <span style="position:absolute; inset:-4%; background-image:url('photos/unified/manhattan-1.png'); background-size:cover; background-position:center; display:block; animation:bh-kb 25s ease-in-out infinite alternate;"></span>
+          <span style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,0.62) 100%); display:block;"></span>
+          <figcaption style="position:absolute; left:clamp(18px, 2vw, 26px); right:clamp(18px, 2vw, 26px); bottom:clamp(18px, 2vw, 24px); display:flex; flex-direction:column; gap:4px; color:#FFFFFF;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em;">04</span><span style="font-size:clamp(26px, 2.6vw, 40px); font-weight:600; letter-spacing:-0.035em; line-height:1.02;">Flexible Scheduling</span><span style="font-size:15px; line-height:1.5; color:rgba(255,255,255,0.86);">Early morning, lunch break, or late night—you choose when</span></figcaption>
+        </figure>
+      </div>
+      </div>
+    </div>
+  </section>
+  <section id="studios" data-screen-label="3 Find Your Studio" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--bh-line); padding-bottom:20px;"><h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; text-wrap:balance; flex:1;">Find Your <em style="font-style:italic; font-weight:400; color:#906F54;">Studio</em></h2><span style="font-size:14px; font-weight:500; color:var(--bh-ink-soft); white-space:nowrap;">New York &amp; New Jersey</span></div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 380px), 1fr)); gap:14px; margin-top:clamp(24px, 3vw, 36px);">
+        <div style="display:flex; flex-direction:column; gap:18px; padding:clamp(22px, 2.2vw, 30px); border-radius:22px; background:var(--bh-surface); border:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <span style="width:44px; height:44px; border-radius:50%; background:#697368; display:flex; align-items:center; justify-content:center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg></span>
+          <span style="font-size:clamp(24px, 2.2vw, 32px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">Edgewater</span>
+          <span style="display:flex; flex-direction:column; gap:6px; font-size:15.5px; line-height:1.5; color:var(--bh-ink-soft);"><span>34 The Promenade, Edgewater NJ 07020</span><span style="font-weight:600;"><a href="tel:+15513551200" style="color:var(--bh-ink);" style-hover="color:#906F54;">(551) 355-1200</a></span></span>
+          <a href="Baker Studio Edgewater.dc.html" style="margin-top:auto; display:inline-flex; align-items:center; gap:8px; font-size:15px; font-weight:600; color:var(--bh-ink); padding-top:16px; border-top:1px solid var(--bh-line);" style-hover="color:#906F54;">View Studio<span>→</span></a>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:18px; padding:clamp(22px, 2.2vw, 30px); border-radius:22px; background:var(--bh-surface); border:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <span style="width:44px; height:44px; border-radius:50%; background:#697368; display:flex; align-items:center; justify-content:center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg></span>
+          <span style="font-size:clamp(24px, 2.2vw, 32px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">Paramus</span>
+          <span style="display:flex; flex-direction:column; gap:6px; font-size:15.5px; line-height:1.5; color:var(--bh-ink-soft);"><span>142 Route 17 North, Paramus, NJ 07020</span><span style="font-weight:600;"><a href="tel:+15513551220" style="color:var(--bh-ink);" style-hover="color:#906F54;">(551) 355-1220</a></span></span>
+          <a href="Paramus.dc.html" style="margin-top:auto; display:inline-flex; align-items:center; gap:8px; font-size:15px; font-weight:600; color:var(--bh-ink); padding-top:16px; border-top:1px solid var(--bh-line);" style-hover="color:#906F54;">View Studio<span>→</span></a>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:18px; padding:clamp(22px, 2.2vw, 30px); border-radius:22px; background:var(--bh-surface); border:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <span style="width:44px; height:44px; border-radius:50%; background:#697368; display:flex; align-items:center; justify-content:center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg></span>
+          <span style="font-size:clamp(24px, 2.2vw, 32px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">Moonachie</span>
+          <span style="display:flex; flex-direction:column; gap:6px; font-size:15.5px; line-height:1.5; color:var(--bh-ink-soft);"><span>250 Moonachie Road, Moonachie NJ 07074</span><span style="font-weight:600;"><a href="tel:+12015966262" style="color:var(--bh-ink);" style-hover="color:#906F54;">(201) 596-6262</a></span></span>
+          <a href="Moonachie.dc.html" style="margin-top:auto; display:inline-flex; align-items:center; gap:8px; font-size:15px; font-weight:600; color:var(--bh-ink); padding-top:16px; border-top:1px solid var(--bh-line);" style-hover="color:#906F54;">View Studio<span>→</span></a>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:18px; padding:clamp(22px, 2.2vw, 30px); border-radius:22px; background:var(--bh-surface); border:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <span style="width:44px; height:44px; border-radius:50%; background:#697368; display:flex; align-items:center; justify-content:center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg></span>
+          <span style="font-size:clamp(24px, 2.2vw, 32px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">Williamsburg</span>
+          <span style="display:flex; flex-direction:column; gap:6px; font-size:15.5px; line-height:1.5; color:var(--bh-ink-soft);"><span>510 Driggs Avenue, Brooklyn, NY 11211</span><span style="font-weight:600;"><a href="tel:+15513551200" style="color:var(--bh-ink);" style-hover="color:#906F54;">(551) 355-1200</a></span></span>
+          <a href="Williamsburg.dc.html" style="margin-top:auto; display:inline-flex; align-items:center; gap:8px; font-size:15px; font-weight:600; color:var(--bh-ink); padding-top:16px; border-top:1px solid var(--bh-line);" style-hover="color:#906F54;">View Studio<span>→</span></a>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:18px; padding:clamp(22px, 2.2vw, 30px); border-radius:22px; background:var(--bh-surface); border:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <span style="width:44px; height:44px; border-radius:50%; background:#697368; display:flex; align-items:center; justify-content:center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg></span>
+          <span style="font-size:clamp(24px, 2.2vw, 32px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">Brighton Beach</span>
+          <span style="display:flex; flex-direction:column; gap:6px; font-size:15.5px; line-height:1.5; color:var(--bh-ink-soft);"><span>70 West Brighton Avenue, Brooklyn, NY 11224</span><span style="font-weight:600;"><a href="tel:+13473337008" style="color:var(--bh-ink);" style-hover="color:#906F54;">(347) 333-7008</a></span></span>
+          <a href="Brighton Beach.dc.html" style="margin-top:auto; display:inline-flex; align-items:center; gap:8px; font-size:15px; font-weight:600; color:var(--bh-ink); padding-top:16px; border-top:1px solid var(--bh-line);" style-hover="color:#906F54;">View Studio<span>→</span></a>
+        </div>
+        
+      </div>
+    </div>
+  </section>
+  <section id="reviews" data-screen-label="4 Reviews" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--bh-line); padding-bottom:20px;"><h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; text-wrap:balance; flex:1;">Real Stories <em style="font-style:italic; font-weight:400; color:#906F54;">from Our Members</em></h2></div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 520px), 1fr)); gap:14px; margin-top:clamp(24px, 3vw, 36px);">
+        <figure style="margin:0; display:flex; flex-direction:column; justify-content:space-between; gap:28px; padding:clamp(24px, 2.6vw, 36px); border-radius:22px; background:var(--bh-surface); color:var(--bh-ink); border:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <blockquote style="margin:0; display:flex; flex-direction:column; gap:16px;"><span aria-hidden="true" style="font-size:56px; line-height:0.6; font-style:italic; color:#906F54;">“</span><p style="margin:0; font-size:clamp(16.5px, 1.3vw, 19px); line-height:1.55; color:var(--bh-ink-mid); text-wrap:pretty;">Loved her class! It’s a fast-paced class, but as you can always go with your own pace. Nobody’s forcing you to move too quickly and lose proper form. Even though I do strength training at the gym least 4 times a week, I was so sore the next day which showed me that I worked muscles I don’t normally target at the gym. I only wish she taught more classes at this studio!</p></blockquote>
+          <figcaption style="display:flex; align-items:center; gap:12px; font-size:15px; font-weight:600;"><span style="width:34px; height:1px; background:#906F54; display:block;"></span>Asli</figcaption>
+        </figure>
+        <figure style="margin:0; display:flex; flex-direction:column; justify-content:space-between; gap:28px; padding:clamp(24px, 2.6vw, 36px); border-radius:22px; background:#000000; color:#FFFFFF;  animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <blockquote style="margin:0; display:flex; flex-direction:column; gap:16px;"><span aria-hidden="true" style="font-size:56px; line-height:0.6; font-style:italic; color:#906F54;">“</span><p style="margin:0; font-size:clamp(16.5px, 1.3vw, 19px); line-height:1.55; color:rgba(255,255,255,0.86); text-wrap:pretty;">I liked this class a lot!! I had an awesome teacher. The space was clean and all welcoming staff were super friendly. It was a smaller class which made me feel comfortable for my first yoga class. It was calming yet fast pace in a way that made the movement so fun. Looking forward to getting back here in the future!!</p></blockquote>
+          <figcaption style="display:flex; align-items:center; gap:12px; font-size:15px; font-weight:600;"><span style="width:34px; height:1px; background:#906F54; display:block;"></span>Magdalini</figcaption>
+        </figure>
+        <figure style="margin:0; display:flex; flex-direction:column; justify-content:space-between; gap:28px; padding:clamp(24px, 2.6vw, 36px); border-radius:22px; background:var(--bh-surface); color:var(--bh-ink); border:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <blockquote style="margin:0; display:flex; flex-direction:column; gap:16px;"><span aria-hidden="true" style="font-size:56px; line-height:0.6; font-style:italic; color:#906F54;">“</span><p style="margin:0; font-size:clamp(16.5px, 1.3vw, 19px); line-height:1.55; color:var(--bh-ink-mid); text-wrap:pretty;">Best yoga studio ever! Super welcoming atmosphere and unmatched hospitality. Sharon, Raluca, and Terry are all unique in their styles so every time it’s like you’re taking a new class! Overall the journey is super beginner friendly and this is the place to embark on your yoga practice journey! You won’t be disappointed. It’s always super clean and smells fresh and majorly ZEN in the studio. In a world dominated by screen time, the classes at baker health yoga serve as complete and utter MEDICINE for the mind body and soul! 11/10 would recommend to anyone reading this</p></blockquote>
+          <figcaption style="display:flex; align-items:center; gap:12px; font-size:15px; font-weight:600;"><span style="width:34px; height:1px; background:#906F54; display:block;"></span>Albert S.</figcaption>
+        </figure>
+        <figure style="margin:0; display:flex; flex-direction:column; justify-content:space-between; gap:28px; padding:clamp(24px, 2.6vw, 36px); border-radius:22px; background:#000000; color:#FFFFFF;  animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <blockquote style="margin:0; display:flex; flex-direction:column; gap:16px;"><span aria-hidden="true" style="font-size:56px; line-height:0.6; font-style:italic; color:#906F54;">“</span><p style="margin:0; font-size:clamp(16.5px, 1.3vw, 19px); line-height:1.55; color:rgba(255,255,255,0.86); text-wrap:pretty;">Attending Baker Health yoga studio has been one of the best decisions I’ve made for my health and overall well-being. From the moment I walked in, I felt a sense of peace and positivity. The environment is warm, clean, and calming — a perfect escape from the stress of everyday life.</p></blockquote>
+          <figcaption style="display:flex; align-items:center; gap:12px; font-size:15px; font-weight:600;"><span style="width:34px; height:1px; background:#906F54; display:block;"></span>Sinan O.</figcaption>
+        </figure>
+        
+      </div>
+    </div>
+  </section>
+  <section id="events" data-screen-label="5 Events" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--bh-line); padding-bottom:20px;"><h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; text-wrap:balance; flex:1;">Our Baker <em style="font-style:italic; font-weight:400; color:#906F54;">Events</em></h2><a href="Baker Studio Events.dc.html" style="display:inline-flex; align-items:center; gap:8px; font-size:15px; font-weight:600; color:var(--bh-ink); white-space:nowrap;" style-hover="color:#906F54;">See All Events<span>→</span></a></div>
+      <p style="margin:clamp(20px, 2vw, 28px) 0 0; max-width:62ch; font-size:17px; line-height:1.55; color:var(--bh-ink-soft);">Building community, one event at a time. From outdoor yoga sessions to neighborhood pop-ups, we bring residents together to connect, celebrate, and create memories. Join us for our next gathering.</p>
+      <div style="margin-top:clamp(24px, 3vw, 36px);">
+        <div style="display:flex; flex-direction:column; gap:12px;">
+        <article style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 240px), 1fr)); align-items:center; gap:18px clamp(20px, 3vw, 48px); padding:clamp(20px, 2.2vw, 30px); border-radius:22px; background:var(--bh-surface); border:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <div style="display:flex; align-items:center; gap:18px;">
+            <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; min-width:96px; padding:12px 10px; border-radius:16px; background:#000000; color:#FFFFFF; flex-shrink:0;">
+              <span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#906F54;">JAN</span>
+              <span style="font-size:44px; font-weight:600; letter-spacing:-0.05em; line-height:1;">10</span>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:6px; min-width:0;">
+              <span style="font-size:clamp(22px, 2vw, 28px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">Saturday, January 10</span>
+              <span style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:14px; font-weight:600; color:var(--bh-ink-soft);">9:00 AM<span style="display:inline-flex; align-items:center; height:22px; padding:0 9px; border-radius:999px; background:#FFF4D6; color:#7A5A00; border:1px dashed #C9A227; font-size:10.5px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase;">Demo event</span></span>
+            </div>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:8px; min-width:0;">
+            <span style="font-size:15px; font-weight:600; letter-spacing:-0.01em; color:#906F54;">Baker Studio at Edgewater</span>
+            <span style="font-size:clamp(17px, 1.4vw, 19px); line-height:1.45; color:var(--bh-ink);">Sunrise Yoga Flow: an all-levels morning class, with tea after.</span>
+          </div>
+          <div style="display:flex; justify-content:flex-end;">
+            <a href="[RSVP-URL]?source=events&amp;studio=edgewater" style="display:inline-flex; align-items:center; justify-content:center; gap:10px; height:50px; padding:0 26px; border-radius:999px; background:#000000; color:#FFFFFF; font-size:15px; font-weight:600; width:{{ rsvpWidth }};" style-hover="background:#906F54; color:#FFFFFF;">RSVP<span>→</span></a>
+          </div>
+        </article>
+        <article style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 240px), 1fr)); align-items:center; gap:18px clamp(20px, 3vw, 48px); padding:clamp(20px, 2.2vw, 30px); border-radius:22px; background:var(--bh-surface); border:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <div style="display:flex; align-items:center; gap:18px;">
+            <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; min-width:96px; padding:12px 10px; border-radius:16px; background:#000000; color:#FFFFFF; flex-shrink:0;">
+              <span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#906F54;">JAN</span>
+              <span style="font-size:44px; font-weight:600; letter-spacing:-0.05em; line-height:1;">15</span>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:6px; min-width:0;">
+              <span style="font-size:clamp(22px, 2vw, 28px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">Thursday, January 15</span>
+              <span style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:14px; font-weight:600; color:var(--bh-ink-soft);">7:00 PM<span style="display:inline-flex; align-items:center; height:22px; padding:0 9px; border-radius:999px; background:#FFF4D6; color:#7A5A00; border:1px dashed #C9A227; font-size:10.5px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase;">Demo event</span></span>
+            </div>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:8px; min-width:0;">
+            <span style="font-size:15px; font-weight:600; letter-spacing:-0.01em; color:#906F54;">Baker Studio at Williamsburg</span>
+            <span style="font-size:clamp(17px, 1.4vw, 19px); line-height:1.45; color:var(--bh-ink);">Guided Meditation Night: 45 quiet minutes to slow down after work.</span>
+          </div>
+          <div style="display:flex; justify-content:flex-end;">
+            <a href="[RSVP-URL]?source=events&amp;studio=williamsburg" style="display:inline-flex; align-items:center; justify-content:center; gap:10px; height:50px; padding:0 26px; border-radius:999px; background:#000000; color:#FFFFFF; font-size:15px; font-weight:600; width:{{ rsvpWidth }};" style-hover="background:#906F54; color:#FFFFFF;">RSVP<span>→</span></a>
+          </div>
+        </article>
+        <article style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 240px), 1fr)); align-items:center; gap:18px clamp(20px, 3vw, 48px); padding:clamp(20px, 2.2vw, 30px); border-radius:22px; background:var(--bh-surface); border:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <div style="display:flex; align-items:center; gap:18px;">
+            <div style="display:flex; flex-direction:column; align-items:center; justify-content:center; min-width:96px; padding:12px 10px; border-radius:16px; background:#000000; color:#FFFFFF; flex-shrink:0;">
+              <span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#906F54;">JAN</span>
+              <span style="font-size:44px; font-weight:600; letter-spacing:-0.05em; line-height:1;">24</span>
+            </div>
+            <div style="display:flex; flex-direction:column; gap:6px; min-width:0;">
+              <span style="font-size:clamp(22px, 2vw, 28px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">Saturday, January 24</span>
+              <span style="display:flex; align-items:center; gap:10px; flex-wrap:wrap; font-size:14px; font-weight:600; color:var(--bh-ink-soft);">10:00 AM<span style="display:inline-flex; align-items:center; height:22px; padding:0 9px; border-radius:999px; background:#FFF4D6; color:#7A5A00; border:1px dashed #C9A227; font-size:10.5px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase;">Demo event</span></span>
+            </div>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:8px; min-width:0;">
+            <span style="font-size:15px; font-weight:600; letter-spacing:-0.01em; color:#906F54;">Baker Studio at Paramus</span>
+            <span style="font-size:clamp(17px, 1.4vw, 19px); line-height:1.45; color:var(--bh-ink);">Pilates Fundamentals: learn the core techniques behind every class.</span>
+          </div>
+          <div style="display:flex; justify-content:flex-end;">
+            <a href="[RSVP-URL]?source=events&amp;studio=paramus" style="display:inline-flex; align-items:center; justify-content:center; gap:10px; height:50px; padding:0 26px; border-radius:999px; background:#000000; color:#FFFFFF; font-size:15px; font-weight:600; width:{{ rsvpWidth }};" style-hover="background:#906F54; color:#FFFFFF;">RSVP<span>→</span></a>
+          </div>
+        </article>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section id="instructors" data-screen-label="6 Instructors" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--bh-line); padding-bottom:20px;"><h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; text-wrap:balance; flex:1;">The Team That <em style="font-style:italic; font-weight:400; color:#906F54;">Moves You</em></h2></div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap:14px; margin-top:clamp(24px, 3vw, 36px); align-items:start;">
+        <article style="display:flex; flex-direction:column; border-radius:22px; overflow:hidden; background:var(--bh-surface); border:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <div style="aspect-ratio:640 / 406; background:#EDEBE7;"><img src="photos/studio/Sharon-Ng.png" alt="Sharon Armstrong" style="width:100%; height:100%; object-fit:cover; object-position:center top; display:block;"></div>
+          <div style="display:flex; flex-direction:column; gap:12px; padding:clamp(20px, 2vw, 28px);">
+            <span style="font-size:clamp(22px, 1.9vw, 28px); font-weight:600; letter-spacing:-0.03em; line-height:1.05;">Sharon Armstrong</span>
+            <p style="margin:0; font-size:15px; line-height:1.6; color:var(--bh-ink-soft); text-wrap:pretty;">Sharon, the Director of Yoga &amp; Wellness, has been dedicated to the practice and teaching of yoga since 2012, traveling the world to study various disciplines, including Vinyasa, Ashtanga, Katonah Yoga, Yin Yoga, and Pre/Postnatal Yoga. She creates a safe and supportive space for students to explore all aspects of yoga—beyond just the physical practice—helping them cultivate awareness, longevity, and self-discovery. Through her empowering, inclusive, and fluid teaching style, Sharon leads global retreats and guides students toward a deeper connection with themselves.</p>
+          </div>
+        </article>
+        <article style="display:flex; flex-direction:column; border-radius:22px; overflow:hidden; background:var(--bh-surface); border:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <div style="aspect-ratio:640 / 406; background:#EDEBE7;"><img src="photos/studio/Apusha-Paghdal.png" alt="Apusha Paghdal" style="width:100%; height:100%; object-fit:cover; object-position:center top; display:block;"></div>
+          <div style="display:flex; flex-direction:column; gap:12px; padding:clamp(20px, 2vw, 28px);">
+            <span style="font-size:clamp(22px, 1.9vw, 28px); font-weight:600; letter-spacing:-0.03em; line-height:1.05;">Apusha Paghdal</span>
+            <p style="margin:0; font-size:15px; line-height:1.6; color:var(--bh-ink-soft); text-wrap:pretty;">Apusha's yoga journey began in 2013, transforming her physical and mental well-being and igniting a passion to share its benefits with others. As a dedicated Vinyasa instructor, she creates a space where students can connect deeply with their mind, body, and breath. With certifications in Pranayama &amp; Meditation and Yoga for Seniors, Apusha's teaching blends spirituality, mindfulness, and movement, inspiring others to cultivate strength, resilience, and inner peace on and off the mat.</p>
+          </div>
+        </article>
+        <article style="display:flex; flex-direction:column; border-radius:22px; overflow:hidden; background:var(--bh-surface); border:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <div style="aspect-ratio:640 / 406; background:#EDEBE7;"><img src="photos/studio/Rachel-Lagomarsino.png" alt="Rachel Lagomarsino" style="width:100%; height:100%; object-fit:cover; object-position:center top; display:block;"></div>
+          <div style="display:flex; flex-direction:column; gap:12px; padding:clamp(20px, 2vw, 28px);">
+            <span style="font-size:clamp(22px, 1.9vw, 28px); font-weight:600; letter-spacing:-0.03em; line-height:1.05;">Rachel Lagomarsino</span>
+            <p style="margin:0; font-size:15px; line-height:1.6; color:var(--bh-ink-soft); text-wrap:pretty;">Rachael began her yoga journey after experiencing injuries in bodybuilding and instantly fell in love with the practice, discovering the profound benefits it brought to both her body and mind. With a diverse background in fitness, including Pilates, Barre, Spin, Running, Rowing, and Boxing, she brings a unique, dynamic approach to her Power Flow and Vinyasa classes. Rachael's classes are designed to be active, powerful, and fun, creating an environment where students are encouraged to push their limits while fostering mindfulness and strength. Whether in-person or virtually, she helps her students build a balanced practice that challenges both body and mind, leaving them feeling empowered and refreshed.</p>
+          </div>
+        </article>
+        <article style="display:flex; flex-direction:column; border-radius:22px; overflow:hidden; background:var(--bh-surface); border:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <div style="aspect-ratio:640 / 406; background:#EDEBE7;"><img src="photos/studio/Terry-Burnett.png" alt="Terry Burnet" style="width:100%; height:100%; object-fit:cover; object-position:center top; display:block;"></div>
+          <div style="display:flex; flex-direction:column; gap:12px; padding:clamp(20px, 2vw, 28px);">
+            <span style="font-size:clamp(22px, 1.9vw, 28px); font-weight:600; letter-spacing:-0.03em; line-height:1.05;">Terry Burnet</span>
+            <p style="margin:0; font-size:15px; line-height:1.6; color:var(--bh-ink-soft); text-wrap:pretty;">Terry discovered yoga in college, and since then, it has become a cherished part of his lifestyle. With a steady personal practice since 2012 and teaching since 2022, he brings a lighthearted, gentle, and mindful approach to his classes. Terry encourages students to explore their breath, mind, and body with a sense of playfulness, creating an environment where students can reconnect with their ease and energy.</p>
+          </div>
+        </article>
+        <article style="display:flex; flex-direction:column; border-radius:22px; overflow:hidden; background:var(--bh-surface); border:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <div style="aspect-ratio:640 / 406; background:#EDEBE7;"><img src="photos/studio/Lynn-Tretola.png" alt="Lynn Tretola" style="width:100%; height:100%; object-fit:cover; object-position:center top; display:block;"></div>
+          <div style="display:flex; flex-direction:column; gap:12px; padding:clamp(20px, 2vw, 28px);">
+            <span style="font-size:clamp(22px, 1.9vw, 28px); font-weight:600; letter-spacing:-0.03em; line-height:1.05;">Lynn Tretola</span>
+            <p style="margin:0; font-size:15px; line-height:1.6; color:var(--bh-ink-soft); text-wrap:pretty;">Her idea of a perfect class consists of equal parts strength and stretch. Yoga is a harmonious balance that exists between the two, both in a physical sense and in life. Lynn says sometimes we need to be flexible in our movements, our thinking, our expectations, while other times we need to be grounded and steadfast in our beliefs. Whether its within our poses or our chakras, the key is to finding that balance and knowing when to hold strong or when to let your flexibility carry you into the next move.</p>
+          </div>
+        </article>
+        <article style="display:flex; flex-direction:column; border-radius:22px; overflow:hidden; background:var(--bh-surface); border:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <div style="aspect-ratio:640 / 406; background:#EDEBE7;"><img src="photos/studio/Krystina-Rosania.png" alt="Krystina Rosania" style="width:100%; height:100%; object-fit:cover; object-position:center top; display:block;"></div>
+          <div style="display:flex; flex-direction:column; gap:12px; padding:clamp(20px, 2vw, 28px);">
+            <span style="font-size:clamp(22px, 1.9vw, 28px); font-weight:600; letter-spacing:-0.03em; line-height:1.05;">Krystina Rosania</span>
+            <p style="margin:0; font-size:15px; line-height:1.6; color:var(--bh-ink-soft); text-wrap:pretty;">Krystina has been practicing and teaching yoga for over ten years. Now an 800+ hour RYT and certified Health Coach, she is trained in both vinyasa and hatha yoga styles. Her curiosity keeps her learning—she has studied additional movement methods that shape and enrich her classes. Krystina's teaching emphasizes alignment, breath work, and meditation. She offers functional, grounded practices designed to support a well-being on and off the mat.</p>
+          </div>
+        </article>
+        
+      </div>
+    </div>
+  </section>
+  <section id="join" data-screen-label="7 How to Join" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--bh-line); padding-bottom:20px;"><h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; text-wrap:balance; flex:1;">How to <em style="font-style:italic; font-weight:400; color:#906F54;">Join</em></h2><span style="font-size:14px; font-weight:500; color:var(--bh-ink-soft); white-space:nowrap;">Three steps</span></div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap:14px; margin-top:clamp(24px, 3vw, 36px);">
+        <div style="display:flex; flex-direction:column; gap:clamp(24px, 3vw, 48px); padding:clamp(22px, 2.2vw, 30px); border-radius:22px; background:#906F54; color:#FFFFFF; min-height:200px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <span style="font-size:clamp(44px, 5vw, 72px); font-weight:600; letter-spacing:-0.05em; line-height:0.9;">1</span>
+          <span style="font-size:clamp(22px, 1.9vw, 28px); font-weight:600; letter-spacing:-0.03em; line-height:1.1;">Download the Baker Health app.</span>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:clamp(24px, 3vw, 48px); padding:clamp(22px, 2.2vw, 30px); border-radius:22px; background:#000000; color:#FFFFFF; min-height:200px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <span style="font-size:clamp(44px, 5vw, 72px); font-weight:600; letter-spacing:-0.05em; line-height:0.9;">2</span>
+          <span style="font-size:clamp(22px, 1.9vw, 28px); font-weight:600; letter-spacing:-0.03em; line-height:1.1;">Choose Baker Studio.</span>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:clamp(24px, 3vw, 48px); padding:clamp(22px, 2.2vw, 30px); border-radius:22px; background:#697368; color:#FFFFFF; min-height:200px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <span style="font-size:clamp(44px, 5vw, 72px); font-weight:600; letter-spacing:-0.05em; line-height:0.9;">3</span>
+          <span style="font-size:clamp(22px, 1.9vw, 28px); font-weight:600; letter-spacing:-0.03em; line-height:1.1;">Book your first class.</span>
+        </div>
+        
+      </div>
+      <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-top:28px;">
+        <a href="[App-Store-URL]" aria-label="Download on the App Store" style="display:block;"><img src="assets/badges/app-store-badge.svg" alt="Download on the App Store" style="height:54px; width:auto; display:block;"></a>
+        <a href="[Google-Play-URL]" aria-label="Get it on Google Play" style="display:block;"><img src="assets/badges/google-play-badge.svg" alt="Get it on Google Play" style="height:54px; width:auto; display:block;"></a>
+      </div>
+    </div>
+  </section>
+  <section id="faq" data-screen-label="8 FAQ" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--bh-line); padding-bottom:20px;"><h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; text-wrap:balance; flex:1;">Questions, <em style="font-style:italic; font-weight:400; color:#906F54;">answered.</em></h2></div>
+      <div style="display:flex; flex-direction:column; margin-top:8px;">
+        <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="6">
+          <div style="border-bottom:1px solid var(--bh-line);">
+            <button onClick="{{ f.toggle }}" aria-expanded="{{ f.open }}" style="width:100%; display:grid; grid-template-columns:44px minmax(0, 1fr) 40px; gap:16px; align-items:center; padding:clamp(18px, 2vw, 26px) 0; background:transparent; border:0; cursor:pointer; text-align:left; font-family:inherit; color:var(--bh-ink);">
+              <span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">{{ f.num }}</span>
+              <span style="font-size:clamp(19px, 1.7vw, 24px); font-weight:600; letter-spacing:-0.025em; line-height:1.2;">{{ f.q }}</span>
+              <span style="width:40px; height:40px; border-radius:50%; border:1px solid var(--bh-line); display:flex; align-items:center; justify-content:center; font-size:18px;">{{ f.sign }}</span>
+            </button>
+            <sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}">
+              <p style="margin:0; padding:0 56px clamp(20px, 2vw, 28px) 60px; font-size:17px; line-height:1.6; color:var(--bh-ink-soft); max-width:72ch; text-wrap:pretty;">{{ f.a }}</p>
+            </sc-if>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+  <section data-screen-label="9 Closing" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0; padding-bottom:clamp(64px, 7vw, 112px);">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="position:relative; overflow:hidden; background:#906F54; color:#FFFFFF; border-radius:26px; padding:clamp(32px, 6vw, 88px) clamp(22px, 4.4vw, 64px); display:flex;"><span aria-hidden="true" style="position:absolute; inset:-6%; background-image:url('photos/unified/edgewater-1.png'); background-size:cover; background-position:center; opacity:0.22; mix-blend-mode:luminosity; display:block; animation:bh-kb 24s ease-in-out infinite alternate;"></span><div style="position:relative; z-index:1; width:100%; display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:28px;">
+        <div style="display:flex; flex-direction:column; gap:14px;"><h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; text-wrap:balance; color:#FFFFFF; max-width:16ch;">Your Wellness Journey <em style="font-style:italic; font-weight:400;">Starts Here</em></h2><p style="margin:0; font-size:17px; line-height:1.5; color:rgba(255,255,255,0.86); max-width:44ch;">Access unlimited classes, expert instructors, and a supportive community</p></div>
+        <a href="[sign-up-form-URL]?source=studio-home-closing&amp;studio=unselected" style="display:inline-flex; align-items:center; gap:10px; height:54px; padding:0 28px; border-radius:999px; background:#FFFFFF; color:#000000; font-size:15px; font-weight:600;" style-hover="background:#000000; color:#FFFFFF;">Begin Your Free Month<span>→</span></a>
+      </div></div>
+    </div>
+  </section>
+
+  <footer style="background:#000000; color:#FFFFFF; padding:clamp(40px, 7vw, 96px) 0 28px;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; flex-direction:column; gap:18px; padding-bottom:clamp(28px, 5vw, 72px); margin-bottom:clamp(28px, 5vw, 72px); border-bottom:1px solid #262626;">
+        <span style="display:flex; align-items:center; gap:12px; font-size:12px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;"><span style="width:34px; height:1px; background:#906F54; display:block;"></span>Our promise</span>
+        <p style="font-size:clamp(40px, 9.4vw, 160px); font-weight:600; letter-spacing:-0.06em; line-height:0.9; margin:0; color:#FFFFFF; text-wrap:balance;">Always at <em style="font-style:italic; font-weight:400; color:#906F54;">your service.</em></p>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap:36px 24px; align-items:start;">
+        <div style="grid-column:1 / -1;">
+          <div style="display:flex; align-items:center; gap:10px; flex-shrink:0;">
+            <span style="width:28px; height:28px; border-radius:50%; background:#FFFFFF; display:flex; align-items:center; justify-content:center; flex-shrink:0;"><img src="assets/bh-ring-black.png" alt="" style="width:18px; height:18px; display:block; object-fit:contain;"></span>
+            <span style="font-size:19px; font-weight:600; letter-spacing:-0.03em; white-space:nowrap;">Baker Health</span>
+          </div>
+          <p style="font-size:15.5px; line-height:1.55; color:var(--bh-ink-faint); margin:16px 0 0; max-width:32ch;">Excellence made personal. Primary and pediatric care across New York and New Jersey.</p><div style="display:flex; gap:10px; margin-top:22px; flex-wrap:wrap;"><a href="https://www.instagram.com/bakerhealth_/" target="_blank" rel="noopener" aria-label="Baker Health on Instagram" style="width:44px; height:44px; border-radius:50%; border:1px solid #333333; display:flex; align-items:center; justify-content:center; color:#FFFFFF;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg></a><a href="https://www.facebook.com/BakerHealthHQ/" target="_blank" rel="noopener" aria-label="Baker Health on Facebook" style="width:44px; height:44px; border-radius:50%; border:1px solid #333333; display:flex; align-items:center; justify-content:center; color:#FFFFFF;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 21v-8h3l.5-3.5H14V7.6c0-1 .3-1.7 1.8-1.7h1.8V2.8A24 24 0 0 0 15 2.6c-2.6 0-4.4 1.6-4.4 4.5v2.4H7.6V13h3v8"></path></svg></a><a href="https://www.youtube.com/@BakerHealth" target="_blank" rel="noopener" aria-label="Baker Health on YouTube" style="width:44px; height:44px; border-radius:50%; border:1px solid #333333; display:flex; align-items:center; justify-content:center; color:#FFFFFF;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"></rect><path d="M10 9.2v5.6l5-2.8z" fill="currentColor" stroke="none"></path></svg></a><a href="https://www.linkedin.com/company/baker-health/" target="_blank" rel="noopener" aria-label="Baker Health on LinkedIn" style="width:44px; height:44px; border-radius:50%; border:1px solid #333333; display:flex; align-items:center; justify-content:center; color:#FFFFFF;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M7.5 10v6.5M7.5 7.3v.2M11 16.5V10m0 3c0-2 1.2-3 2.6-3s2.4.9 2.4 2.9v3.6"></path></svg></a></div></div>
+        <div style="grid-column:1 / -1; display:grid; grid-template-columns:{{ footCols }}; gap:{{ footGap }}; align-items:start;">
+          <sc-for list="{{ footGroups }}" as="g" hint-placeholder-count="4">
+            <div style="display:flex; flex-direction:column; min-width:0; border-top:{{ g.border }};">
+              <button onClick="{{ g.toggle }}" aria-expanded="{{ g.open }}" style="display:flex; align-items:center; justify-content:space-between; gap:12px; width:100%; padding:{{ g.pad }}; background:transparent; border:0; cursor:{{ g.cursor }}; color:#6B6B6B; font-family:inherit; font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; text-align:left;">{{ g.label }}<span style="display:{{ g.signDisplay }}; font-size:18px; line-height:1; color:#FFFFFF;">{{ g.sign }}</span></button>
+              <sc-if value="{{ g.open }}" hint-placeholder-val="{{ true }}">
+                <div style="display:flex; flex-direction:column; gap:12px; padding:{{ g.listPad }};">
+                  <sc-for list="{{ g.links }}" as="l" hint-placeholder-count="5">
+                    <a href="{{ l.href }}" style="font-size:16px; color:#CFCFCF; line-height:1.3;" style-hover="color:#FFFFFF;">{{ l.name }}</a>
+                  </sc-for>
+                </div>
+              </sc-if>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px 28px; margin-top:clamp(48px, 6vw, 72px); padding-top:24px; border-top:1px solid #262626; font-size:14px; color:#6B6B6B;">
+        <span>© 2026 Baker Health. All rights reserved.</span>
+        <span style="display:flex; flex-wrap:wrap; gap:14px 24px;"><a href="Contact Us.dc.html" style-hover="color:#FFFFFF;">Privacy Policy</a><a href="Contact Us.dc.html" style-hover="color:#FFFFFF;">Terms of Service</a><a href="Careers.dc.html" style-hover="color:#FFFFFF;">Careers</a></span>
+      </div>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{}">
+class Component extends DCLogic {
+  state = { open: 0, mobile: false, wide: true, footOpen: null };
+  componentDidMount() { this.onR = () => { const m = window.innerWidth < 760, s = window.innerWidth < 560, w = window.innerWidth >= 1100; if (m !== this.state.mobile || s !== this.state.small || w !== this.state.wide) this.setState({ mobile: m, small: s, wide: w }); }; this.onR(); window.addEventListener("resize", this.onR); }
+  componentWillUnmount() { window.removeEventListener("resize", this.onR); }
+  renderVals() {
+    const data = [
+      ["Do I need experience to start yoga?", "No, yoga is for everyone! Our beginner yoga classes are designed to introduce you to the basics, so no prior experience is necessary."],
+      ["What should I bring to a yoga class?", "Bring a yoga mat, comfortable clothing, and water. Our studios provide mats and props, but it’s good to bring your own if you have them!"],
+      ["Can I do yoga if I'm not flexible?", "Yes! Yoga helps improve flexibility over time, and you can start at any level. Regular practice will lead to gradual improvement."],
+      ["What locations have a yoga studio?", "Every Baker health location offers Yoga. Our Yoga Studios are located in our Paramus, Williamsburg, Moonachie, and Brighton Beach Locations. You can check the Baker Health app for the full list of class schedules."]
+    ];
+    return {
+      rsvpWidth: this.state.mobile ? "100%" : "auto",
+      awardRowCols: this.state.small ? "minmax(0, 1fr)" : "minmax(0, 1fr) auto",
+      awardNameWrap: this.state.small ? "normal" : "nowrap",
+      awardCols: this.state.small ? "minmax(0, 1fr)" : "minmax(0, 0.9fr) minmax(0, 1.1fr)",
+      docsOpen: !!this.state.docsOpen, docCols: this.state.mobile ? "minmax(0, 1fr)" : this.state.wide ? "repeat(3, minmax(0, 1fr))" : "repeat(2, minmax(0, 1fr))", docsLabel: this.state.docsOpen ? "Show fewer" : "Show all 6", toggleDocs: () => this.setState(s => ({ docsOpen: !s.docsOpen })),
+      bandCols: this.state.small ? "minmax(0, 1fr)" : "repeat(12, minmax(0, 1fr))",
+      band0: this.state.small ? "auto" : "span 7", band1: this.state.small ? "auto" : "span 5", band2: this.state.small ? "auto" : "span 5", band3: this.state.small ? "auto" : "span 7",
+      valueCols: this.state.wide ? "repeat(4, minmax(0, 1fr))" : (this.state.small ? "minmax(0, 1fr)" : "repeat(2, minmax(0, 1fr))"),
+      faqs: data.map((d, i) => ({ q: d[0], a: d[1], num: String(i + 1).padStart(2, "0"), open: this.state.open === i, sign: this.state.open === i ? "\u2212" : "+", toggle: () => this.setState(s => ({ open: s.open === i ? -1 : i })) })),
+      footCols: this.state.mobile ? "minmax(0, 1fr)" : "repeat(auto-fit, minmax(min(100%, 150px), 1fr))",
+      footGap: this.state.mobile ? "0" : "32px 20px",
+      footGroups: [{"label":"Care","links":[{"name":"Primary Care","href":"Primary Care Service.dc.html"},{"name":"Pediatric Care","href":"Pediatric Care Service.dc.html"},{"name":"Holistic Care","href":"Holistic Care Service.dc.html"},{"name":"Women's HRT","href":"Womens HRT Page v2.dc.html"},{"name":"Mental Health","href":"Mental Health Service.dc.html"},{"name":"Nutrition","href":"Nutrition Service.dc.html"},{"name":"Weight Loss","href":"Weight Loss Service.dc.html"},{"name":"Geriatric Care","href":"Geriatric Care Service.dc.html"},{"name":"Vitamin Infusions","href":"Vitamin Infusions Service.dc.html"},{"name":"Red Light Therapy","href":"Red Light Therapy Service.dc.html"},{"name":"Baker Studio","href":"Baker Studio Service.dc.html"}]},{"label":"Locations","links":[{"name":"Manhattan, NY","href":"Manhattan Location.dc.html"},{"name":"Williamsburg, NY","href":"Williamsburg Location.dc.html"},{"name":"Brighton Beach, NY","href":"Brighton Beach Location.dc.html"},{"name":"Edgewater, NJ","href":"Edgewater Location.dc.html"},{"name":"Paramus, NJ","href":"Paramus Location.dc.html"},{"name":"Hoboken, NJ","href":"Hoboken Location.dc.html"},{"name":"Clifton, NJ","href":"Clifton Location.dc.html"},{"name":"Moonachie, NJ","href":"Moonachie Location.dc.html"},{"name":"All locations","href":"Locations.dc.html"}]},{"label":"Company","links":[{"name":"Our Story","href":"Our Story.dc.html"},{"name":"Membership","href":"Membership.dc.html"},{"name":"Workplace Wellness","href":"Workplace Wellness.dc.html"},{"name":"In The Press","href":"In The Press.dc.html"},{"name":"Careers","href":"Careers.dc.html"},{"name":"Baker Vitamins","href":"Baker Vitamins.dc.html"},{"name":"Contact us","href":"Contact Us.dc.html"}]},{"label":"Get started","links":[{"name":"Become a Member","href":"Membership.dc.html"},{"name":"Make a Reservation","href":"Contact Us.dc.html"}]}].map((g, i) => { const mob = this.state.mobile, open = mob ? this.state.footOpen === i : true; return { label: g.label, links: g.links, open, border: mob ? "1px solid #262626" : "0", pad: mob ? "18px 0" : "0 0 14px", listPad: mob ? "0 0 20px" : "0", cursor: mob ? "pointer" : "default", sign: open ? "\u2212" : "+", signDisplay: mob ? "block" : "none", toggle: () => { if (mob) this.setState(s => ({ footOpen: s.footOpen === i ? null : i })); } }; }),
+    };
+  }
+}
+</script>
+</body>
+</html>

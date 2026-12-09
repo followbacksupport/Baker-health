@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Baker Health | Paramus, New Jersey</title>
+<meta name="description" content="Located in the heart of Bergen County, our Paramus location provides convenient access for families and individuals. We offer comprehensive primary and pediatric care in a welcoming environment, with free parking for Members. Our team is dedicated to delivering high-quality, personalized healthcare to support every Member’s wellness journey.">
+<meta property="og:title" content="Baker Health · Excellence made personal">
+<meta property="og:description" content="Concierge primary and pediatric care for under $17 a month, at 8 locations across New York and New Jersey.">
+<meta property="og:image" content="photos/unified/paramus-1.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="f/91c0d8f3e1.css" rel="stylesheet">
+<style>
+  html, body { margin:0; padding:0; background:#000000; }
+  * { box-sizing:border-box; }
+  a { color:inherit; text-decoration:none; }
+  a:hover { color:inherit; }
+  ::selection { background:#697368; color:#FFFFFF; }
+  @keyframes bh-pan { from { transform:scale(1.04) translate(1.5%, 0); } to { transform:scale(1.12) translate(-1.5%, -2%); } }
+  @keyframes bh-kb { from { transform:scale(1.02); } to { transform:scale(1.12) translate(-2%, -1%); } }
+  @keyframes bh-breathe { 0%, 100% { transform:scale(0.82); opacity:0.35; } 50% { transform:scale(1); opacity:0.9; } }
+  @keyframes bh-draw { from { stroke-dashoffset:1200; } to { stroke-dashoffset:0; } }
+  @keyframes bh-drop { 0% { transform:translateY(0); opacity:0; } 15% { opacity:1; } 85% { opacity:1; } 100% { transform:translateY(70px); opacity:0; } }
+  @keyframes bh-glow { 0%, 100% { opacity:0.45; transform:translate(-50%, -50%) scale(0.92); } 50% { opacity:0.85; transform:translate(-50%, -50%) scale(1.05); } }
+  @keyframes bh-marquee { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+  @keyframes bh-in { 0%, 6% { opacity:0; transform:translateY(10px); } 16%, 92% { opacity:1; transform:translateY(0); } 100% { opacity:0; transform:translateY(-6px); } }
+  @keyframes bh-typing { 0%, 100% { opacity:0.25; transform:translateY(0); } 50% { opacity:1; transform:translateY(-2px); } }
+  @keyframes bh-grow { 0% { transform:scaleY(0.06); } 55%, 100% { transform:scaleY(1); } }
+  @keyframes bh-ring { 0% { stroke-dashoffset:151; } 60%, 100% { stroke-dashoffset:41; } }
+  @keyframes bh-sweep { 0% { transform:translateY(-100%); } 100% { transform:translateY(320%); } }
+  @keyframes bh-pulse { 0%, 100% { opacity:0.45; } 50% { opacity:1; } }
+  @keyframes bh-strip { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+  @keyframes bh-dot { 0%, 80%, 100% { opacity:0.3; transform:translateY(0); } 40% { opacity:1; transform:translateY(-3px); } }
+  @keyframes bh-drift { 0% { transform:translate3d(0,0,0); } 50% { transform:translate3d(-14px,-10px,0); } 100% { transform:translate3d(0,0,0); } }
+  @keyframes bh-fill { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+  @keyframes bh-up { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes bh-dropin { from { opacity:0; transform:translateY(-22px) scale(0.5); } to { opacity:1; transform:translateY(0) scale(1); } }
+  @keyframes bh-spin { from { opacity:0; transform:rotate(-10deg) scale(0.8); } to { opacity:1; transform:rotate(0) scale(1); } }
+  @keyframes bh-slide-l { from { opacity:0; transform:translateX(-36px); } to { opacity:1; transform:translateX(0); } }
+  @keyframes bh-slide-r { from { opacity:0; transform:translateX(36px); } to { opacity:1; transform:translateX(0); } }
+  @keyframes bh-pop { 0% { opacity:0; transform:scale(0.6); } 70% { opacity:1; transform:scale(1.06); } 100% { opacity:1; transform:scale(1); } }
+  @keyframes bh-roll { from { transform:translateY(0); } to { transform:translateY(-10em); } }
+  @keyframes bh-rise { from { transform:translateY(0); } to { transform:translateY(-50%); } }
+  @keyframes bh-rotate { to { transform:rotate(360deg); } }
+  @keyframes bh-swing { 0%, 100% { transform:rotate(-2.2deg); } 50% { transform:rotate(2.2deg); } }
+  :root {
+    --bh-bg:#F4F3F1; --bh-surface:#FFFFFF; --bh-panel:#000000;
+    --bh-ink:#000000; --bh-ink-mid:#4A4A4A; --bh-ink-soft:#6B6B6B; --bh-ink-faint:#8B8B8B;
+    --bh-line:#D8D6D2; --bh-ph-a:#E2E0DC; --bh-ph-b:#ECEAE6;
+    --bh-hover-bg:#000000; --bh-hover-ink:#FFFFFF;
+    --bh-hero-bg:var(--bh-bg); --bh-hero-ink:#000000; --bh-hero-sub:#4A4A4A; --bh-hero-muted:#8B8B8B; --bh-hero-line:rgba(0,0,0,0.12); --bh-hero-border:rgba(0,0,0,0.25); --bh-hero-hover-bg:#000000; --bh-hero-hover-ink:#FFFFFF;
+    --bh-logo-ink:block; --bh-logo-pale:none;
+  }
+  [data-bh-theme="dark"] {
+    --bh-bg:#0F100F; --bh-surface:#191B19; --bh-panel:#050605;
+    --bh-ink:#EFEEEA; --bh-ink-mid:#B8B8B2; --bh-ink-soft:#A5A5A0; --bh-ink-faint:#8A8A85;
+    --bh-line:#2C2E2C; --bh-ph-a:#202220; --bh-ph-b:#191B19;
+    --bh-hover-bg:#F4F3F1; --bh-hover-ink:#0F100F;
+    --bh-hero-bg:#0B0B0B; --bh-hero-ink:#FFFFFF; --bh-hero-sub:#DCDCDA; --bh-hero-muted:#8B8B8B; --bh-hero-line:rgba(255,255,255,0.14); --bh-hero-border:rgba(255,255,255,0.3); --bh-hero-hover-bg:#FFFFFF; --bh-hero-hover-ink:#000000;
+    --bh-logo-ink:none; --bh-logo-pale:block;
+  }
+  html, [data-bh-theme] { color-scheme:light dark; }
+
+  @keyframes bhm-draw { 0% { stroke-dashoffset:100; opacity:1; } 55%, 88% { stroke-dashoffset:0; opacity:1; } 100% { stroke-dashoffset:0; opacity:0; } }
+  @keyframes bhm-beat { 0%, 50% { opacity:0; transform:scale(0.4); } 58% { opacity:1; transform:scale(1.4); } 70%, 88% { opacity:1; transform:scale(1); } 100% { opacity:0; transform:scale(1); } }
+  @keyframes bhm-pop { 0%, 6% { opacity:0; transform:scale(0.5); } 18%, 88% { opacity:1; transform:scale(1); } 100% { opacity:0; transform:scale(1); } }
+  @keyframes bhm-late { 0%, 38% { opacity:0; transform:scale(0.6); } 48%, 88% { opacity:1; transform:scale(1); } 100% { opacity:0; transform:scale(1); } }
+  @keyframes bhm-dot { 0%, 80%, 100% { opacity:0.3; transform:translateY(0); } 40% { opacity:1; transform:translateY(-3px); } }
+  @keyframes bhm-bar { 0% { transform:scaleY(0.12); } 40%, 85% { transform:scaleY(1); } 100% { transform:scaleY(0.12); } }
+  @keyframes bhm-spin { 0% { transform:rotate(-300deg); } 55%, 100% { transform:rotate(0deg); } }
+  @keyframes bhm-breathe { 0%, 100% { transform:scale(0.72); opacity:0.3; } 50% { transform:scale(1); opacity:1; } }
+  @keyframes bhm-pin { 0%, 50% { transform:translateY(-14px); opacity:0; } 64%, 88% { transform:translateY(0); opacity:1; } 100% { opacity:0; } }
+  @keyframes bhm-fall { 0% { transform:translateY(-12px); opacity:0; } 20% { opacity:1; } 80% { transform:translateY(24px); opacity:1; } 100% { transform:translateY(28px); opacity:0; } }
+  @keyframes bhm-line { 0% { transform:scaleX(0); } 40%, 85% { transform:scaleX(1); } 100% { transform:scaleX(0); } }
+  @media (prefers-reduced-motion: reduce) { .bh-motion, .bh-motion * { animation:none !important; stroke-dashoffset:0 !important; opacity:1 !important; transform:none !important; } }
+  @keyframes bh-draw100 { from { stroke-dashoffset:100; } to { stroke-dashoffset:0; } }
+  @keyframes bh-glow-ring { 0% { transform:scale(1); opacity:0.9; } 100% { transform:scale(3.2); opacity:0; } }
+</style>
+</helmet>
+<div style="background:var(--bh-bg); color:var(--bh-ink); font-family:'Instrument Sans', Helvetica, Arial, sans-serif; -webkit-font-smoothing:antialiased; overflow-x:clip;">
+  <dc-import name="SiteNav" active="locations" current="Manhattan Location.dc.html" style="position:sticky; top:0; z-index:60;" hint-size="100%,64px"></dc-import>
+
+  <section id="top" data-screen-label="Location hero" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(32px, 5vw, 80px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px); display:flex; flex-direction:column; gap:clamp(22px, 2.8vw, 36px);">
+      <div style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:20px 40px;">
+        <div style="display:flex; flex-direction:column; gap:18px;">
+          <h1 style="font-size:clamp(52px, 9vw, 148px); font-weight:600; letter-spacing:-0.06em; line-height:0.86; margin:0;">Paramus, <em style="font-style:italic; font-weight:400; color:#906F54;">New Jersey</em></h1>
+        </div>
+        <div style="display:flex; flex-direction:column; align-items:flex-start; gap:16px; max-width:380px; padding-bottom:6px;">
+          <p style="font-size:clamp(16px, 1.3vw, 18px); line-height:1.55; color:var(--bh-ink-soft); margin:0; text-wrap:pretty;">Located in the heart of Bergen County, our Paramus location provides convenient access for families and individuals. We offer comprehensive primary and pediatric care in a welcoming environment, with free parking for Members. Our team is dedicated to delivering high-quality, personalized healthcare to support every Member’s wellness journey.</p>
+          <a href="Contact Us.dc.html" style="display:inline-flex; align-items:center; gap:10px; height:54px; padding:0 26px; border-radius:999px; background:#000000; color:#FFFFFF; font-size:15px; font-weight:600;" style-hover="background:#906F54;">Make a Reservation<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+        </div>
+      </div>
+      <div style="display:grid; grid-template-columns:{{ bentoCols }}; grid-template-rows:{{ bentoRows }}; gap:14px;">
+        <div style="grid-row:{{ bentoPhotoRow }}; position:relative; min-height:clamp(320px, 36vw, 560px); border-radius:26px; overflow:hidden; background:#E7E4DF;">
+          <span style="position:absolute; inset:-5%; background-image:url('photos/unified/paramus-1.png'); background-size:cover; background-position:center; display:block; animation:bh-pan 24s ease-in-out infinite alternate;"></span><span style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(244,243,241,0) 55%, rgba(0,0,0,0.22) 100%), rgba(144,111,84,0.06); display:block; pointer-events:none;"></span>
+          <span style="position:absolute; left:clamp(14px, 2vw, 22px); bottom:clamp(14px, 2vw, 22px); display:inline-flex; align-items:center; gap:10px; padding:10px 14px; border-radius:16px; background:#FFFFFF; color:#000000; font-size:13px; font-weight:600; box-shadow:0 14px 32px rgba(0,0,0,0.14); animation:bh-up 0.6s ease-out 0.6s both;"><img src="assets/bh-ring-black.png" alt="" style="width:18px; height:18px; display:block; object-fit:contain;">Baker Health | Paramus, New Jersey</span>
+        </div>
+        <div style="border-radius:26px; background:#697368; color:#FFFFFF; padding:clamp(22px, 2.4vw, 32px); display:flex; flex-direction:column; justify-content:space-between; gap:24px;">
+          <span style="display:inline-flex; align-items:center; gap:10px; font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase;"><span style="width:9px; height:9px; border-radius:50%; background:#FFFFFF; display:block; animation:bh-pulse 1.8s ease-in-out infinite;"></span>{{ openEyebrow }} · {{ nyClock }}</span>
+          <span style="display:flex; flex-direction:column; gap:12px;">
+            <span style="font-size:clamp(30px, 3vw, 46px); font-weight:600; letter-spacing:-0.045em; line-height:0.95;">{{ openLabel }}</span>
+            <span style="display:flex; flex-direction:column; gap:4px; font-size:14.5px; color:rgba(255,255,255,0.86); padding-top:14px; border-top:1px solid rgba(255,255,255,0.28);"><span>Mon-Fri: 8AM - 8PM</span><span>Sat: 8AM - 2PM</span><span>Sun: 8AM - 12PM</span></span>
+          </span>
+        </div>
+        <div style="border-radius:26px; background:#000000; color:#FFFFFF; padding:clamp(22px, 2.4vw, 32px); display:flex; flex-direction:column; justify-content:space-between; gap:24px;">
+          <span style="font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#906F54;">Visit</span>
+          <span style="display:flex; flex-direction:column; gap:16px;">
+            <span style="font-size:clamp(24px, 2.2vw, 32px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">142 Route 17 North<br><span style="color:#ACABAB;">Paramus, NJ 07020 Floor 2</span></span>
+            <span style="display:flex; flex-wrap:wrap; gap:8px;">
+              <a href="https://maps.app.goo.gl/vhEK9i1QN4Cr59C58" target="_blank" rel="noopener" style="display:inline-flex; align-items:center; gap:8px; height:42px; padding:0 18px; border-radius:999px; background:#FFFFFF; color:#000000; font-size:13.5px; font-weight:600;" style-hover="background:#906F54; color:#FFFFFF;">Get Directions<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+              <a href="tel:+15513551220" style="display:inline-flex; align-items:center; height:42px; padding:0 18px; border-radius:999px; border:1px solid #4A4A4A; color:#FFFFFF; font-size:13.5px; font-weight:600;" style-hover="border-color:#FFFFFF;">(551) 355-1220</a>
+            </span>
+          </span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--bh-line); padding-bottom:20px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 24%;"><h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1; text-wrap:balance;">Comprehensive On-Site <em style="font-style:italic; font-weight:400; color:#906F54;">Services</em></h2><span aria-hidden="true" style="display:flex; align-items:center; color:var(--bh-ink);"><svg class="bh-motion" aria-hidden="true" width="150" height="34" viewBox="0 0 240 48" fill="none" style="display:block; flex-shrink:0; overflow:visible;"><path d="M0 24 H78 L86 24 L94 10 L102 40 L110 4 L118 32 L124 24 H170 L178 24 L184 16 L190 30 L196 24 H232" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100" style="animation:bhm-draw 3.4s ease-in-out infinite;"></path><circle cx="232" cy="24" r="5" fill="#906F54" style="transform-box:fill-box; transform-origin:center; animation:bhm-beat 3.4s ease-in-out infinite;"></circle></svg></span><div style="display:flex; gap:6px; padding:5px; border-radius:999px; background:var(--bh-surface); border:1px solid var(--bh-line);"><button onClick="{{ tabPrimary }}" style="height:42px; padding:0 20px; border-radius:999px; border:0; cursor:pointer; font-family:inherit; font-size:14px; font-weight:600; background:{{ tabPBg }}; color:{{ tabPFg }};">Primary Services</button><button onClick="{{ tabPeds }}" style="height:42px; padding:0 20px; border-radius:999px; border:0; cursor:pointer; font-family:inherit; font-size:14px; font-weight:600; background:{{ tabKBg }}; color:{{ tabKFg }};">Pediatric Services</button></div></div>
+      <div style="display:grid; grid-template-columns:{{ svcIndexCols }}; column-gap:clamp(28px, 4vw, 64px); margin-top:clamp(8px, 1.4vw, 16px);">
+        <sc-for list="{{ svcRows }}" as="r" hint-placeholder-count="12">
+          <div style="display:grid; grid-template-columns:44px minmax(0, 1fr) 40px; gap:16px; align-items:start; padding:22px 0; border-bottom:1px solid var(--bh-line); animation:bh-up 0.45s ease-out both;">
+            <span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54; padding-top:8px;">{{ r.num }}</span>
+            <span style="display:flex; flex-direction:column; gap:6px;"><span style="font-size:clamp(22px, 2.1vw, 30px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">{{ r.title }}</span><span style="font-size:15px; line-height:1.5; color:var(--bh-ink-soft); text-wrap:pretty;">{{ r.body }}</span></span>
+            <span style="width:40px; height:40px; border-radius:50%; background:var(--bh-surface); border:1px solid var(--bh-line); display:flex; align-items:center; justify-content:center;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#906F54" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="{{ r.icon }}"></path></svg></span>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="extras" data-screen-label="Extras at this location" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--bh-line); padding-bottom:20px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;"><h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; text-wrap:balance; flex:1;">Baker Health <em style="font-style:italic; font-weight:400; color:#906F54;">Services</em></h2><span style="font-size:14px; font-weight:500; color:var(--bh-ink-soft); white-space:nowrap;">Excellence Made Personal</span></div>
+      <div style="display:grid; grid-template-columns:{{ extraCols }}; gap:14px; margin-top:clamp(24px, 3vw, 36px);">
+        <figure style="position:relative; margin:0; min-height:clamp(240px, 22vw, 320px); border-radius:22px; overflow:hidden; background:#E7E4DF; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <span style="position:absolute; inset:-5%; background-image:url('photos/graded/strip-studio.png'); background-size:cover; background-position:center; display:block; animation:bh-pan 22s ease-in-out 0s infinite alternate;"></span>
+          <span style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0) 42%, rgba(0,0,0,0.64) 100%); display:block;"></span>
+          <figcaption style="position:absolute; left:clamp(18px, 2vw, 26px); right:clamp(18px, 2vw, 26px); bottom:clamp(18px, 2vw, 24px); display:flex; flex-direction:column; gap:5px; color:#FFFFFF;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; opacity:0.8;">01</span><span style="font-size:clamp(22px, 2vw, 30px); font-weight:600; letter-spacing:-0.03em; line-height:1.05;">Yoga</span><span style="font-size:15px; line-height:1.45; color:rgba(255,255,255,0.88); text-wrap:pretty;"></span></figcaption>
+        </figure>
+        <figure style="position:relative; margin:0; min-height:clamp(240px, 22vw, 320px); border-radius:22px; overflow:hidden; background:#E7E4DF; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <span style="position:absolute; inset:-5%; background-image:url('photos/graded/hrt-infusion.png'); background-size:cover; background-position:center; display:block; animation:bh-pan 24s ease-in-out 0.8s infinite alternate;"></span>
+          <span style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0) 42%, rgba(0,0,0,0.64) 100%); display:block;"></span>
+          <figcaption style="position:absolute; left:clamp(18px, 2vw, 26px); right:clamp(18px, 2vw, 26px); bottom:clamp(18px, 2vw, 24px); display:flex; flex-direction:column; gap:5px; color:#FFFFFF;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; opacity:0.8;">02</span><span style="font-size:clamp(22px, 2vw, 30px); font-weight:600; letter-spacing:-0.03em; line-height:1.05;">Vitamin Infusion</span><span style="font-size:15px; line-height:1.45; color:rgba(255,255,255,0.88); text-wrap:pretty;"></span></figcaption>
+        </figure>
+        <figure style="position:relative; margin:0; min-height:clamp(240px, 22vw, 320px); border-radius:22px; overflow:hidden; background:#E7E4DF; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <span style="position:absolute; inset:-5%; background-image:url('photos/graded/therapy-room.png'); background-size:cover; background-position:center; display:block; animation:bh-pan 26s ease-in-out 1.6s infinite alternate;"></span>
+          <span style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0) 42%, rgba(0,0,0,0.64) 100%); display:block;"></span>
+          <figcaption style="position:absolute; left:clamp(18px, 2vw, 26px); right:clamp(18px, 2vw, 26px); bottom:clamp(18px, 2vw, 24px); display:flex; flex-direction:column; gap:5px; color:#FFFFFF;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; opacity:0.8;">03</span><span style="font-size:clamp(22px, 2vw, 30px); font-weight:600; letter-spacing:-0.03em; line-height:1.05;">Therapy</span><span style="font-size:15px; line-height:1.45; color:rgba(255,255,255,0.88); text-wrap:pretty;"></span></figcaption>
+        </figure>
+        <figure style="position:relative; margin:0; min-height:clamp(240px, 22vw, 320px); border-radius:22px; overflow:hidden; background:#E7E4DF; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <span style="position:absolute; inset:-5%; background-image:url('photos/graded/hrt-consult.png'); background-size:cover; background-position:center; display:block; animation:bh-pan 28s ease-in-out 2.4000000000000004s infinite alternate;"></span>
+          <span style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0) 42%, rgba(0,0,0,0.64) 100%); display:block;"></span>
+          <figcaption style="position:absolute; left:clamp(18px, 2vw, 26px); right:clamp(18px, 2vw, 26px); bottom:clamp(18px, 2vw, 24px); display:flex; flex-direction:column; gap:5px; color:#FFFFFF;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; opacity:0.8;">04</span><span style="font-size:clamp(22px, 2vw, 30px); font-weight:600; letter-spacing:-0.03em; line-height:1.05;">Weight Loss</span><span style="font-size:15px; line-height:1.45; color:rgba(255,255,255,0.88); text-wrap:pretty;"></span></figcaption>
+        </figure>
+        <figure style="position:relative; margin:0; min-height:clamp(240px, 22vw, 320px); border-radius:22px; overflow:hidden; background:#E7E4DF; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <span style="position:absolute; inset:-5%; background-image:url('photos/graded/strip-nutrition.png'); background-size:cover; background-position:center; display:block; animation:bh-pan 30s ease-in-out 3.2s infinite alternate;"></span>
+          <span style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0) 42%, rgba(0,0,0,0.64) 100%); display:block;"></span>
+          <figcaption style="position:absolute; left:clamp(18px, 2vw, 26px); right:clamp(18px, 2vw, 26px); bottom:clamp(18px, 2vw, 24px); display:flex; flex-direction:column; gap:5px; color:#FFFFFF;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; opacity:0.8;">05</span><span style="font-size:clamp(22px, 2vw, 30px); font-weight:600; letter-spacing:-0.03em; line-height:1.05;">Nutrition</span><span style="font-size:15px; line-height:1.45; color:rgba(255,255,255,0.88); text-wrap:pretty;"></span></figcaption>
+        </figure>
+        <figure style="position:relative; margin:0; min-height:clamp(240px, 22vw, 320px); border-radius:22px; overflow:hidden; background:#E7E4DF; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 28%;">
+          <span style="position:absolute; inset:-5%; background-image:url('photos/graded/strip-labs.png'); background-size:cover; background-position:center; display:block; animation:bh-pan 32s ease-in-out 4s infinite alternate;"></span>
+          <span style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0) 42%, rgba(0,0,0,0.64) 100%); display:block;"></span>
+          <figcaption style="position:absolute; left:clamp(18px, 2vw, 26px); right:clamp(18px, 2vw, 26px); bottom:clamp(18px, 2vw, 24px); display:flex; flex-direction:column; gap:5px; color:#FFFFFF;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; opacity:0.8;">06</span><span style="font-size:clamp(22px, 2vw, 30px); font-weight:600; letter-spacing:-0.03em; line-height:1.05;">Mental Health</span><span style="font-size:15px; line-height:1.45; color:rgba(255,255,255,0.88); text-wrap:pretty;"></span></figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="area" data-screen-label="Area map" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:grid; grid-template-columns:{{ mapCols }}; gap:14px; align-items:stretch;">
+        <div style="display:flex; flex-direction:column; justify-content:space-between; gap:40px; padding:clamp(28px, 4.4vw, 64px); border-radius:26px; background:#000000; color:#FFFFFF;">
+          <div style="display:flex; flex-direction:column; gap:20px;">
+            <span style="display:flex; align-items:center; gap:12px; font-size:12px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#ACABAB;"><span style="width:34px; height:1px; background:#906F54; display:block;"></span>Serving All Major Neighborhoods</span>
+            <h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; text-wrap:balance;">Where Innovation Meets <em style="font-style:italic; font-weight:400; color:#906F54;">Compassion in Care</em></h2>
+            <p style="margin:0; font-size:clamp(16px, 1.3vw, 19px); line-height:1.55; color:#ACABAB; max-width:40ch; text-wrap:pretty;">Our Paramus location is conveniently located at the intersection of Route 17 and Route 4, serving the community and surrounding areas from Saddle River and Ramsey to Hackensack and Maywood.</p>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:12px; padding-top:22px; border-top:1px solid #262626; font-size:15px;">
+            <span style="display:flex; justify-content:space-between; gap:12px;"><span style="color:#ACABAB;">Paramus</span><span style="font-weight:600;">Bergen County</span></span>
+            <span style="display:flex; justify-content:space-between; gap:12px;"><span style="color:#ACABAB;">Saddle River</span><span style="font-weight:600;">Ramsey</span></span>
+            <span style="display:flex; justify-content:space-between; gap:12px;"><span style="color:#ACABAB;">Hackensack</span><a href="Contact Us.dc.html#locations" style="font-weight:600; color:#FFFFFF; border-bottom:1px solid #906F54;">Maywood</a></span>
+          </div>
+        </div>
+        <div style="position:relative; border-radius:26px; overflow:hidden; background:#000000; min-height:clamp(380px, 44vw, 620px); padding:clamp(18px, 2.4vw, 32px); box-sizing:border-box;">
+          <svg class="bh-motion" viewBox="0 0 600 520" role="img" aria-label="Map of Baker Health offices across New York and New Jersey, centred on Manhattan" style="position:absolute; inset:0; width:100%; height:100%; display:block; overflow:visible;" preserveAspectRatio="xMidYMid meet">
+            <defs><pattern id="bh-dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#FFFFFF" opacity="0.14"></circle></pattern></defs>
+            <rect width="600" height="520" fill="url(#bh-dots)"></rect>
+            <polyline points="475,20 475,111 449,169 431,226 387,271 361,306 344,340 318,363" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-opacity="0.55" pathLength="100" stroke-dasharray="100" style="animation:bh-draw100 2.4s ease-out both;"></polyline><polyline points="536,20 527,111 501,169 449,226 414,271 387,306 379,334 387,340" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-opacity="0.55" pathLength="100" stroke-dasharray="100" style="animation:bh-draw100 2.4s ease-out both;"></polyline><polyline points="527,226 510,249 484,271 458,294 449,329 423,340" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-opacity="0.55" pathLength="100" stroke-dasharray="100" style="animation:bh-draw100 2.4s ease-out both;"></polyline><polyline points="423,340 458,351 440,386 440,431 449,454 423,483 527,489 580,466" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-opacity="0.55" pathLength="100" stroke-dasharray="100" style="animation:bh-draw100 2.4s ease-out both;"></polyline><polyline points="318,363 283,386 230,409 178,431" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-opacity="0.55" pathLength="100" stroke-dasharray="100" style="animation:bh-draw100 2.4s ease-out both;"></polyline><polyline points="335,20 335,77 352,134 335,180 300,226 283,271 247,317" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-opacity="0.55" pathLength="100" stroke-dasharray="100" style="animation:bh-draw100 2.4s ease-out both;"></polyline><polyline points="55,20 125,89 178,134 178,169 195,226 178,283 195,317" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-opacity="0.55" pathLength="100" stroke-dasharray="100" style="animation:bh-draw100 2.4s ease-out both;"></polyline>
+            <path d="M424 256 Q462 279 477 322 M424 256 Q489 359 473 480 M424 256 Q425 227 445 205 M424 256 Q395 282 356 283 M424 256 Q323 190 287 74 M424 256 Q243 267 96 159 M424 256 Q355 237 314 178" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="1" stroke-dasharray="3 6" stroke-opacity="0.5"></path>
+            <path d="M424 256 Q462 279 477 322 M424 256 Q489 359 473 480 M424 256 Q425 227 445 205 M424 256 Q395 282 356 283 M424 256 Q323 190 287 74 M424 256 Q243 267 96 159 M424 256 Q355 237 314 178" stroke="#906F54" stroke-width="1.4" stroke-linecap="round" fill="none" pathLength="100" stroke-dasharray="100" style="animation:bh-draw100 3.2s ease-in-out 0.8s both;"></path>
+            <text x="449" y="237" text-anchor="middle" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="3" fill="#6B6B6B" transform="rotate(-72 449 237)">HUDSON RIVER</text>
+            <text x="650" y="397" text-anchor="middle" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="3" fill="#6B6B6B">BROOKLYN</text>
+            <text x="142" y="249" text-anchor="middle" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="3" fill="#6B6B6B">NEW JERSEY</text>
+            <g style="transform-box:fill-box; transform-origin:center; animation:bh-dropin 0.5s ease-out 0.90s both;"><circle cx="424" cy="256" r="7" fill="#906F54" stroke="#FFFFFF" stroke-width="2"></circle><circle cx="424" cy="256" r="7" fill="none" stroke="#906F54" stroke-width="1.5" style="transform-box:fill-box; transform-origin:center; animation:bh-glow-ring 2.6s ease-out infinite;"></circle><text x="410" y="260" text-anchor="end" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">Manhattan</text></g><g style="transform-box:fill-box; transform-origin:center; animation:bh-dropin 0.5s ease-out 1.12s both;"><circle cx="477" cy="322" r="4.5" fill="#FFFFFF"></circle><text x="463" y="326" text-anchor="end" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#ACABAB">Williamsburg</text></g><g style="transform-box:fill-box; transform-origin:center; animation:bh-dropin 0.5s ease-out 1.34s both;"><circle cx="473" cy="480" r="4.5" fill="#FFFFFF"></circle><text x="459" y="484" text-anchor="end" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#ACABAB">Brighton Beach</text></g><g style="transform-box:fill-box; transform-origin:center; animation:bh-dropin 0.5s ease-out 1.56s both;"><circle cx="445" cy="205" r="4.5" fill="#FFFFFF"></circle><text x="431" y="209" text-anchor="end" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#ACABAB">Edgewater</text></g><g style="transform-box:fill-box; transform-origin:center; animation:bh-dropin 0.5s ease-out 1.78s both;"><circle cx="356" cy="283" r="4.5" fill="#FFFFFF"></circle><text x="370" y="287" text-anchor="start" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#ACABAB">Hoboken</text></g><g style="transform-box:fill-box; transform-origin:center; animation:bh-dropin 0.5s ease-out 2.00s both;"><circle cx="287" cy="74" r="4.5" fill="#FFFFFF"></circle><text x="301" y="78" text-anchor="start" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#ACABAB">Paramus</text></g><g style="transform-box:fill-box; transform-origin:center; animation:bh-dropin 0.5s ease-out 2.22s both;"><circle cx="96" cy="159" r="4.5" fill="#FFFFFF"></circle><text x="110" y="163" text-anchor="start" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#ACABAB">Clifton</text></g><g style="transform-box:fill-box; transform-origin:center; animation:bh-dropin 0.5s ease-out 2.44s both;"><circle cx="314" cy="178" r="4.5" fill="#FFFFFF"></circle><text x="328" y="182" text-anchor="start" font-family="'Instrument Sans', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#ACABAB">Moonachie</text></g>
+          </svg>
+          <a href="https://maps.app.goo.gl/vhEK9i1QN4Cr59C58" target="_blank" rel="noopener" style="position:absolute; left:clamp(14px, 2vw, 22px); bottom:clamp(14px, 2vw, 22px); display:inline-flex; align-items:center; gap:10px; height:46px; padding:0 18px; border-radius:999px; background:#FFFFFF; color:#000000; font-size:14px; font-weight:600; box-shadow:0 14px 32px rgba(0,0,0,0.3);" style-hover="background:#906F54; color:#FFFFFF;">Get Directions<span>→</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="team" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--bh-line); padding-bottom:20px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 24%;"><h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1; text-wrap:balance;">Paramus, <em style="font-style:italic; font-weight:400; color:#906F54;">New Jersey</em></h2><span aria-hidden="true" style="display:flex; align-items:center; color:var(--bh-ink);"><svg class="bh-motion" aria-hidden="true" width="38" height="38" viewBox="0 0 48 48" fill="none" style="display:block; flex-shrink:0; overflow:visible;"><path d="M24 42 C8 30 2 20 8 12 C14 4 22 8 24 15 C26 8 34 4 40 12 C46 20 40 30 24 42Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100" style="animation:bhm-draw 3.6s ease-in-out infinite;"></path><circle cx="24" cy="24" r="4" fill="#906F54" style="transform-box:fill-box; transform-origin:center; animation:bhm-beat 3.6s ease-in-out infinite;"></circle></svg></span></div>
+      <div style="display:grid; grid-template-columns:{{ twoCols }}; gap:clamp(28px, 4vw, 64px); margin-top:clamp(24px, 3vw, 36px);">
+        <div style="display:flex; flex-direction:column;">
+          <span style="display:flex; align-items:center; gap:10px; font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; padding-bottom:14px;"><span style="width:10px; height:10px; border-radius:50%; background:#697368; display:block;"></span>Adult Care</span>
+          <a href="Contact Us.dc.html" style="display:grid; grid-template-columns:minmax(0, 1fr) auto; gap:6px 20px; align-items:center; padding:22px 0; border-top:1px solid var(--bh-line); color:var(--bh-ink);" style-hover="color:#906F54;"><span style="display:flex; flex-direction:column; gap:6px;"><span style="font-size:clamp(22px, 2vw, 28px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">Dr. Marina Salib</span><span style="font-size:15px; line-height:1.5; color:var(--bh-ink-soft); text-wrap:pretty;">Dr. Marina Salib is a compassionate PCP specializing in internal medicine with over twelve years of experience.</span></span><span style="width:44px; height:44px; border-radius:50%; border:1px solid var(--bh-line); display:flex; align-items:center; justify-content:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+          <a href="Contact Us.dc.html" style="display:grid; grid-template-columns:minmax(0, 1fr) auto; gap:6px 20px; align-items:center; padding:22px 0; border-top:1px solid var(--bh-line); color:var(--bh-ink);" style-hover="color:#906F54;"><span style="display:flex; flex-direction:column; gap:6px;"><span style="font-size:clamp(22px, 2vw, 28px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">Dr. Basel Baghal</span><span style="font-size:15px; line-height:1.5; color:var(--bh-ink-soft); text-wrap:pretty;">Dr. Basel Baghal is a board-certified internal medicine physician dedicated to delivering comprehensive, patient-centered care.</span></span><span style="width:44px; height:44px; border-radius:50%; border:1px solid var(--bh-line); display:flex; align-items:center; justify-content:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+          
+        </div>
+        <div style="display:flex; flex-direction:column;">
+          <span style="display:flex; align-items:center; gap:10px; font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; padding-bottom:14px;"><span style="width:10px; height:10px; border-radius:50%; background:#906F54; display:block;"></span>Pediatric Care</span>
+          <a href="Contact Us.dc.html" style="display:grid; grid-template-columns:minmax(0, 1fr) auto; gap:6px 20px; align-items:center; padding:22px 0; border-top:1px solid var(--bh-line); color:var(--bh-ink);" style-hover="color:#906F54;"><span style="display:flex; flex-direction:column; gap:6px;"><span style="font-size:clamp(22px, 2vw, 28px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">Dr. Zobida Aligour</span><span style="font-size:15px; line-height:1.5; color:var(--bh-ink-soft); text-wrap:pretty;">For Dr. Zobida, caring for children is a calling rather than just a job.</span></span><span style="width:44px; height:44px; border-radius:50%; border:1px solid var(--bh-line); display:flex; align-items:center; justify-content:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+          <a href="Contact Us.dc.html" style="display:grid; grid-template-columns:minmax(0, 1fr) auto; gap:6px 20px; align-items:center; padding:22px 0; border-top:1px solid var(--bh-line); color:var(--bh-ink);" style-hover="color:#906F54;"><span style="display:flex; flex-direction:column; gap:6px;"><span style="font-size:clamp(22px, 2vw, 28px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">Dr. Clara Lee</span><span style="font-size:15px; line-height:1.5; color:var(--bh-ink-soft); text-wrap:pretty;">With a niche in pediatric mental health development, Dr. Clara Lee understands the vital link between mental and physical well-being in children.</span></span><span style="width:44px; height:44px; border-radius:50%; border:1px solid var(--bh-line); display:flex; align-items:center; justify-content:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+          <a href="Dr Zeyad Baker.dc.html" style="display:grid; grid-template-columns:minmax(0, 1fr) auto; gap:6px 20px; align-items:center; padding:22px 0; border-top:1px solid var(--bh-line); color:var(--bh-ink);" style-hover="color:#906F54;"><span style="display:flex; flex-direction:column; gap:6px;"><span style="font-size:clamp(22px, 2vw, 28px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">Dr. Zeyad Baker</span><span style="font-size:15px; line-height:1.5; color:var(--bh-ink-soft); text-wrap:pretty;">Hailing from a family of physicians, Dr. Baker has spent a lifetime immersed in clinical medicine.</span></span><span style="width:44px; height:44px; border-radius:50%; border:1px solid var(--bh-line); display:flex; align-items:center; justify-content:center;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span></a>
+          
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section id="reviews" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="border-radius:26px; background:#697368; color:#FFFFFF; padding:clamp(32px, 5vw, 72px); display:flex; flex-direction:column; gap:clamp(32px, 4vw, 56px); min-height:clamp(380px, 36vw, 480px);">
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap;">
+          <span style="display:flex; align-items:center; gap:12px; font-size:12px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase;"><span style="width:34px; height:1px; background:#FFFFFF; display:block;"></span>Real Stories from Our Members</span>
+          <span style="font-size:15px; letter-spacing:3px;">★★★★★</span>
+        </div>
+        <blockquote style="margin:0; font-size:clamp(28px, 3.6vw, 54px); font-weight:600; letter-spacing:-0.04em; line-height:1.08; max-width:24ch; text-wrap:balance; animation:bh-up 0.6s ease-out both;">“{{ revQ }}”</blockquote>
+        <div style="display:flex; justify-content:space-between; align-items:center; gap:16px; flex-wrap:wrap; margin-top:auto; padding-top:20px; border-top:1px solid rgba(255,255,255,0.3);">
+          <span style="font-size:15px; font-weight:600;">{{ revN }} · Verified Google review</span>
+          <span style="display:flex; gap:8px;"><sc-for list="{{ revDots }}" as="r" hint-placeholder-count="3"><button onClick="{{ r.pick }}" aria-label="Show review" style="width:{{ r.w }}; height:10px; border-radius:999px; border:0; padding:0; cursor:pointer; background:{{ r.bg }}; transition:width 0.3s ease, background-color 0.3s ease;"></button></sc-for></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--bh-line); padding-bottom:20px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 24%;"><h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1; text-wrap:balance;">Questions, <em style="font-style:italic; font-weight:400; color:#906F54;">answered.</em></h2><span aria-hidden="true" style="display:flex; align-items:center; color:var(--bh-ink);"><svg class="bh-motion" aria-hidden="true" width="38" height="38" viewBox="0 0 48 48" fill="none" style="display:block; flex-shrink:0; overflow:visible;"><circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></circle><path d="M24 6 V9" stroke="#906F54" stroke-width="2.4" stroke-linecap="round"></path><path d="M24 24 V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" style="transform-box:view-box; transform-origin:24px 24px; animation:bhm-spin 3.6s cubic-bezier(.2,.8,.2,1) infinite;"></path><circle cx="24" cy="24" r="3" fill="#906F54"></circle></svg></span></div>
+      <div style="display:flex; flex-direction:column; margin-top:8px;">
+        <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="8">
+          <div style="border-bottom:1px solid var(--bh-line);">
+            <button onClick="{{ f.toggle }}" aria-expanded="{{ f.open }}" style="width:100%; display:grid; grid-template-columns:40px minmax(0, 1fr) 40px; gap:16px; align-items:center; padding:24px 0; background:transparent; border:0; cursor:pointer; font-family:inherit; color:var(--bh-ink); text-align:left;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">{{ f.num }}</span><span style="font-size:clamp(18px, 1.7vw, 24px); font-weight:600; letter-spacing:-0.025em; line-height:1.2;">{{ f.q }}</span><span style="width:40px; height:40px; border-radius:50%; border:1px solid var(--bh-line); display:flex; align-items:center; justify-content:center; font-size:18px;">{{ f.sign }}</span></button>
+            <sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}"><p style="margin:0; padding:0 56px 26px 56px; font-size:16.5px; line-height:1.6; color:var(--bh-ink-soft); max-width:72ch; text-wrap:pretty;">{{ f.a }}</p></sc-if>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 clamp(64px, 7vw, 112px);">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="position:relative; border-radius:26px; overflow:hidden; min-height:clamp(380px, 40vw, 520px); background:#000000; color:#FFFFFF; display:flex; align-items:flex-end;">
+        <span style="position:absolute; inset:-5%; background-image:url('photos/unified/paramus-2.png'); background-size:cover; background-position:center; display:block; animation:bh-pan 24s ease-in-out infinite alternate;"></span><span style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(244,243,241,0) 55%, rgba(0,0,0,0.22) 100%), rgba(144,111,84,0.06); display:block; pointer-events:none;"></span>
+        <span style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0.1) 10%, rgba(0,0,0,0.78) 100%); display:block;"></span>
+        <div style="position:relative; width:100%; padding:clamp(28px, 4.6vw, 64px); display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:24px;">
+          <div style="display:flex; flex-direction:column; gap:16px; max-width:640px;">
+            <h2 style="font-size:clamp(40px, 6.4vw, 104px); font-weight:600; letter-spacing:-0.05em; line-height:0.9; margin:0;">Excellence Made <em style="white-space:nowrap; font-style:italic; font-weight:400; color:#C4A68C;">Personal</em></h2>
+            <p style="font-size:17px; line-height:1.55; color:#E7E4DF; margin:0; max-width:44ch;">Your health is our top priority every day of the week.</p>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a href="Contact Us.dc.html" style="display:inline-flex; align-items:center; gap:10px; height:54px; padding:0 26px; border-radius:999px; background:#FFFFFF; color:#000000; font-size:15px; font-weight:600;" style-hover="background:#906F54; color:#FFFFFF;">Make a Reservation<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+            <a href="Membership.dc.html" style="display:inline-flex; align-items:center; height:54px; padding:0 24px; border-radius:999px; border:1px solid rgba(255,255,255,0.45); color:#FFFFFF; font-size:15px; font-weight:600;" style-hover="background:#FFFFFF; color:#000000;">Become a Member</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer style="background:#000000; color:#FFFFFF; padding:clamp(40px, 7vw, 96px) 0 28px;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; flex-direction:column; gap:18px; padding-bottom:clamp(28px, 5vw, 72px); margin-bottom:clamp(28px, 5vw, 72px); border-bottom:1px solid #262626;">
+        <span style="display:flex; align-items:center; gap:12px; font-size:12px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;"><span style="width:34px; height:1px; background:#906F54; display:block;"></span>Our promise</span>
+        <p style="font-size:clamp(40px, 9.4vw, 160px); font-weight:600; letter-spacing:-0.06em; line-height:0.9; margin:0; color:#FFFFFF; text-wrap:balance;">Always at <em style="font-style:italic; font-weight:400; color:#906F54;">your service.</em></p>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap:36px 24px; align-items:start;">
+        <div style="grid-column:1 / -1;">
+          <div style="display:flex; align-items:center; gap:10px; flex-shrink:0;">
+            <span style="width:28px; height:28px; border-radius:50%; background:#FFFFFF; display:flex; align-items:center; justify-content:center; flex-shrink:0;"><img src="assets/bh-ring-black.png" alt="" style="width:18px; height:18px; display:block; object-fit:contain;"></span>
+            <span style="font-size:19px; font-weight:600; letter-spacing:-0.03em; white-space:nowrap;">Baker Health</span>
+          </div>
+          <p style="font-size:15.5px; line-height:1.55; color:var(--bh-ink-faint); margin:16px 0 0; max-width:32ch;">Excellence made personal. Primary and pediatric care across New York and New Jersey.</p><div style="display:flex; gap:10px; margin-top:22px; flex-wrap:wrap;"><a href="https://www.instagram.com/bakerhealth_/" target="_blank" rel="noopener" aria-label="Baker Health on Instagram" style="width:44px; height:44px; border-radius:50%; border:1px solid #333333; display:flex; align-items:center; justify-content:center; color:#FFFFFF;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg></a><a href="https://www.facebook.com/BakerHealthHQ/" target="_blank" rel="noopener" aria-label="Baker Health on Facebook" style="width:44px; height:44px; border-radius:50%; border:1px solid #333333; display:flex; align-items:center; justify-content:center; color:#FFFFFF;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 21v-8h3l.5-3.5H14V7.6c0-1 .3-1.7 1.8-1.7h1.8V2.8A24 24 0 0 0 15 2.6c-2.6 0-4.4 1.6-4.4 4.5v2.4H7.6V13h3v8"></path></svg></a><a href="https://www.youtube.com/@BakerHealth" target="_blank" rel="noopener" aria-label="Baker Health on YouTube" style="width:44px; height:44px; border-radius:50%; border:1px solid #333333; display:flex; align-items:center; justify-content:center; color:#FFFFFF;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"></rect><path d="M10 9.2v5.6l5-2.8z" fill="currentColor" stroke="none"></path></svg></a><a href="https://www.linkedin.com/company/baker-health/" target="_blank" rel="noopener" aria-label="Baker Health on LinkedIn" style="width:44px; height:44px; border-radius:50%; border:1px solid #333333; display:flex; align-items:center; justify-content:center; color:#FFFFFF;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M7.5 10v6.5M7.5 7.3v.2M11 16.5V10m0 3c0-2 1.2-3 2.6-3s2.4.9 2.4 2.9v3.6"></path></svg></a></div></div>
+        <div style="grid-column:1 / -1; display:grid; grid-template-columns:{{ footCols }}; gap:{{ footGap }}; align-items:start;">
+          <sc-for list="{{ footGroups }}" as="g" hint-placeholder-count="4">
+            <div style="display:flex; flex-direction:column; min-width:0; border-top:{{ g.border }};">
+              <button onClick="{{ g.toggle }}" aria-expanded="{{ g.open }}" style="display:flex; align-items:center; justify-content:space-between; gap:12px; width:100%; padding:{{ g.pad }}; background:transparent; border:0; cursor:{{ g.cursor }}; color:#6B6B6B; font-family:inherit; font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; text-align:left;">{{ g.label }}<span style="display:{{ g.signDisplay }}; font-size:18px; line-height:1; color:#FFFFFF;">{{ g.sign }}</span></button>
+              <sc-if value="{{ g.open }}" hint-placeholder-val="{{ true }}">
+                <div style="display:flex; flex-direction:column; gap:12px; padding:{{ g.listPad }};">
+                  <sc-for list="{{ g.links }}" as="l" hint-placeholder-count="5">
+                    <a href="{{ l.href }}" style="font-size:16px; color:#CFCFCF; line-height:1.3;" style-hover="color:#FFFFFF;">{{ l.name }}</a>
+                  </sc-for>
+                </div>
+              </sc-if>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px 28px; margin-top:clamp(48px, 6vw, 72px); padding-top:24px; border-top:1px solid #262626; font-size:14px; color:#6B6B6B;">
+        <span>© 2026 Baker Health. All rights reserved.</span>
+        <span style="display:flex; flex-wrap:wrap; gap:14px 24px;"><a href="Contact Us.dc.html" style-hover="color:#FFFFFF;">Privacy Policy</a><a href="Contact Us.dc.html" style-hover="color:#FFFFFF;">Terms of Service</a><a href="Careers.dc.html" style-hover="color:#FFFFFF;">Careers</a></span>
+      </div>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{}">
+class Component extends DCLogic {
+  state = { open: 0, mobile: false, wide: true, footOpen: null, tab: "primary", rev: 0 };
+  componentDidMount() { this.onR = () => { const m = window.innerWidth < 760, s = window.innerWidth < 560, w = window.innerWidth >= 1100; if (m !== this.state.mobile || s !== this.state.small || w !== this.state.wide) this.setState({ mobile: m, small: s, wide: w }); }; this.onR(); window.addEventListener("resize", this.onR); this.ck = setInterval(() => this.forceUpdate(), 30000); this.rt = setInterval(() => this.setState(s => ({ rev: (s.rev + 1) % 3 })), 6500); }
+  componentWillUnmount() { window.removeEventListener("resize", this.onR); clearInterval(this.rt); clearInterval(this.ck); }
+  renderVals() {
+    const data = [["Where is your Paramus location situated?","Our Paramus location is conveniently located at the intersection of Route 17 and Route 4, serving the community and surrounding areas from Saddle River and Ramsey to Hackensack and Maywood."],["How can I access the Paramus location?","The Paramus location offers easy access and free parking, ensuring that Members can conveniently reach us for their healthcare needs without any hassle."],["What services are offered at the Paramus location?","The Paramus facility provides a comprehensive range of services, including primary and pediatric care, designed to meet the diverse healthcare needs of families and individuals in Paramus and nearby towns."],["Are you open on holidays on weekends?","Your health is our top priority every day of the week. Our commitment to accessibility means you can avoid the ER and urgent care, as we're here for you 365 days a year, both in person and virtually."],["What do I do if I need to see a specialist?","Whether its a dermatologist, cardiologist, or gastroenterologist, The Baker Health network of specialists is composed of high quality, in network, experts we know and trust with immediate access."],["Do I always see the same doctor?","Our approach is centered on fostering consistent, ongoing relationships that collaborate with you on your health and wellness journey. You can always choose to see the same doctor."],["What do I do if there is an emergency after hours?","Baker Health has no after-hours—we're available year-round, 7 days a week, with in-person visits and 24/7 virtual care. No matter the time of day, whether you're abroad or on vacation, you'll have direct access to your Doctor and care team for guidance in any emergency."],["Do I have to be a Member to join Baker Health?","Yes. After a free 1-month trial that enables you to make sure we are the right home for you and/or your family, you become a Member of Baker Health and are privy to all the differentiated features that solve the broken aspects of the present healthcare experience."]];
+    const primary = [
+      ["General Health Assessments","Comprehensive wellness evaluations and annual physicals to monitor your overall health and prevent potential issues early.","M9.5 4.5h5v2.5h-5zM7.5 5.8H5.5v13.7h13V5.8h-2M9.3 13.2l2 2 3.6-3.9"],
+      ["Chronic Disease Management","Prompt care for sudden illnesses and minor injuries to help you recover quickly and safely.","M3.5 12.5h3.2l2-4.5 3.2 9 2-4.5h6.6"],
+      ["Acute Illness Treatment","Personalized care focused on women’s unique needs, including screenings, reproductive health, and wellness.","M4.5 8.5h15v11h-15zM9 8.5V5h6v3.5M12 11.5v5M9.5 14h5"],
+      ["Pediatric Care","Complete care for infants, children, and adolescents, supporting growth, development, and preventive health.","M19 12a7 7 0 1 1-14 0 7 7 0 0 1 14 0M9.6 11.4v.01M14.4 11.4v.01M9.6 15a4 4 0 0 0 4.8 0"],
+      ["Geriatric Care","Specialized medical care for older adults to promote independence, comfort, and quality of life.","M11 7a1.6 1.6 0 1 1 3.2 0A1.6 1.6 0 0 1 11 7M11.4 20.5v-5H9.2v-3.2a2 2 0 0 1 2-2h2.4a2 2 0 0 1 2 2v3.2h-2.2v5M19 10.5v10"],
+      ["Patient Education","Guidance and resources that empower patients to understand and manage their own health effectively.","M12 7.6C10.5 6.1 8 5.5 4.5 5.5v11c3.5 0 6 .6 7.5 2.1 1.5-1.5 4-2.1 7.5-2.1v-11c-3.5 0-6 .6-7.5 2.1M12 7.6v11"],
+      ["Chronic Disease Management","Ongoing monitoring and treatment plans for conditions like diabetes, hypertension, and heart disease.","M3.5 12.5h3.2l2-4.5 3.2 9 2-4.5h6.6"],
+      ["Preventive Care","Health screenings, vaccines, and proactive wellness strategies to help you stay healthy and avoid illness.","M12 4l7 2.5v5c0 4-3 7.3-7 8.5-4-1.2-7-4.5-7-8.5v-5zM9.2 12l2 2 3.8-4"],
+      ["Men’s Health Services","Focused care for men’s health needs, including heart health, prostate screening, and lifestyle support.","M15.5 14.5a5 5 0 1 1-10 0 5 5 0 0 1 10 0M14.3 10.7 19.5 5.5M19.5 5.5h-4.4M19.5 5.5v4.4"],
+      ["Mental Health Services","Assessment, counseling, and support for emotional and psychological well-being.","M12 6.5a3 3 0 0 0-5.7 1.3A2.8 2.8 0 0 0 5 13a3 3 0 0 0 2.6 4.4A2.6 2.6 0 0 0 12 18.5zM12 6.5a3 3 0 0 1 5.7 1.3A2.8 2.8 0 0 1 19 13a3 3 0 0 1-2.6 4.4A2.6 2.6 0 0 1 12 18.5z"],
+      ["Diagnostic Services","Accurate testing, lab work, and diagnostic evaluations to guide personalized treatment plans.","M10 4.5v5.8l-4.4 7.3A1.9 1.9 0 0 0 7.2 20.5h9.6a1.9 1.9 0 0 0 1.6-2.9L14 10.3V4.5M9 4.5h6M7.6 14.5h8.8"],
+      ["Coordination of Care","Streamlined communication among healthcare providers to ensure complete, connected, and effective care.","M14 6a2 2 0 1 1-4 0 2 2 0 0 1 4 0M8 18.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0M20 18.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0M10.6 7.7 7.4 14.6M13.4 7.7l3.2 6.9M8 18.5h8"]
+    ];
+    const pediatric = [
+      ["Well-Child Visits","","M4 19.5h16M7.2 19.5V10M11.8 19.5V6.5M16.4 19.5v-6"],
+      ["Newborn Care","","M10.5 6.8h3l1.1 3v9a1.6 1.6 0 0 1-1.6 1.6h-2A1.6 1.6 0 0 1 9.4 18.8v-9zM9.8 12.4h4.4M10.5 6.8V4.5h3v2.3"],
+      ["Developmental Screenings","","M17 11a6 6 0 1 1-12 0 6 6 0 0 1 12 0M15.4 15.4 20 20"],
+      ["Acute Illness Care","","M14 14.8V6.2a2 2 0 1 0-4 0v8.6a4 4 0 1 0 4 0M12 8.4v7.8"],
+      ["Chronic Disease Management","","M12 4.5v8.6M12 13.1c0-2-1.4-3.1-3-3.1S6 11.6 6 14v3.4c0 1.5 1.5 2.6 3 2.1M12 13.1c0-2 1.4-3.1 3-3.1s3 1.6 3 4v3.4c0 1.5-1.5 2.6-3 2.1"],
+      ["Behavioral and Mental Health Services","","M4.5 19V8a3 3 0 0 1 3-3h9a3 3 0 0 1 3 3v6a3 3 0 0 1-3 3H8.6zM9.2 10v.01M14.8 10v.01M9.5 13a3.6 3.6 0 0 0 5 0"],
+      ["Nutritional Counseling","","M12 8.2c-1-1.6-3-2.3-4.6-1.3-2 1.2-2.4 4.2-1.4 7.1.8 2.3 2.4 4.6 3.9 4.6.9 0 1.4-.5 2.1-.5s1.2.5 2.1.5c1.5 0 3.1-2.3 3.9-4.6 1-2.9.6-5.9-1.4-7.1-1.6-1-3.6-.3-4.6 1.3M12 8.2V5"],
+      ["Preventive Care","","M12 8.2c-1-1.6-3-2.3-4.6-1.3-2 1.2-2.4 4.2-1.4 7.1.8 2.3 2.4 4.6 3.9 4.6.9 0 1.4-.5 2.1-.5s1.2.5 2.1.5c1.5 0 3.1-2.3 3.9-4.6 1-2.9.6-5.9-1.4-7.1-1.6-1-3.6-.3-4.6 1.3M12 8.2V5"],
+      ["Sports Physicals","","M8 4.5h8V9a4 4 0 0 1-8 0zM8 6H5.5v1.2a3 3 0 0 0 2.6 3M16 6h2.5v1.2a3 3 0 0 1-2.6 3M12 13.2v3.4M9 20.2h6l-.7-3.6H9.7z"],
+      ["Adolescent Care","","M5 15.2v-2.2a7 7 0 0 1 14 0v2.2M5 14h2.2v5.5H5.6A1.6 1.6 0 0 1 4 17.9V15a1 1 0 0 1 1-1M19 14h-2.2v5.5h1.6a1.6 1.6 0 0 0 1.6-1.6V15a1 1 0 0 0-1-1"],
+      ["Special Needs Care","","M12 8.6a2.6 2.6 0 0 0-4.4 2.6L12 15.6l4.4-4.4A2.6 2.6 0 0 0 12 8.6M4 13.5v3.6A2.6 2.6 0 0 0 6.6 19.7h10.8a2.6 2.6 0 0 0 2.6-2.6v-3.6"],
+      ["Vaccinations","","M16 4.5l3.6 3.6M18.2 6.3 8.3 16.2 6.6 20.4l4.2-1.7 9.9-9.9zM11.8 12.2l1.9 1.9M14.3 9.7l1.9 1.9"]
+    ];
+    const svcList = (this.state.tab === "peds" ? pediatric : primary).map((r, i) => ({ num: String(i + 1).padStart(2, "0"), title: r[0], body: r[1], icon: r[2] }));
+    const ny = new Date(new Date().toLocaleString("en-US", { timeZone: "America/New_York" }));
+    const hr = ny.getHours() + ny.getMinutes() / 60, ti = (ny.getDay() + 6) % 7;
+    const close = [20,20,20,20,20,14,12], cl = ["8PM","8PM","8PM","8PM","8PM","2PM","12PM"];
+    const isOpen = hr >= 8 && hr < close[ti];
+    const REVS = [["Dr Baker is an excellent pediatrician. Clean office and friendly staff. Overall very attentive and caring. Highly recommend","Marina B"],["Great staff and management. You get seen right away. No long waits in the waiting room.","Lawrence Ho"],["Absolutely love Baker Health in Paramus! 10/10 wonderful experience. I would highly recommend to family and friends. Best doctors and staff!","Janet Solis"]];
+    const rv = this.state.rev;
+    return {
+      mapCols: (typeof _vw !== "undefined" ? _vw : window.innerWidth) >= 900 ? "minmax(0, 0.8fr) minmax(0, 1.2fr)" : "minmax(0, 1fr)",
+      nyClock: ny.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit" }),
+      bentoCols: this.state.small ? "minmax(0, 1fr)" : "minmax(0, 1.7fr) minmax(0, 1fr)",
+      bentoRows: this.state.small ? "auto" : "1fr 1fr",
+      bentoPhotoRow: this.state.small ? "auto" : "1 / 3",
+      extraCols: this.state.small ? "minmax(0, 1fr)" : (this.state.wide ? "repeat(3, minmax(0, 1fr))" : "repeat(2, minmax(0, 1fr))"),
+      valueCols: this.state.small ? "minmax(0, 1fr)" : (this.state.wide ? "repeat(4, minmax(0, 1fr))" : "repeat(2, minmax(0, 1fr))"),
+      openDot: isOpen ? "#697368" : "#906F54",
+      openEyebrow: isOpen ? "Open now" : "Closed now",
+      openLabel: isOpen ? "Open until " + cl[ti] + "." : (hr < 8 ? "Opens at 8AM." : "Opens tomorrow, 8AM."),
+      openSub: "Open 7 days a week, 365 days a year.",
+      week: ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].map((l, i) => ({ label: l, close: "8–" + cl[i].replace("PM", "p"), h: ((close[i] - 8) / 12 * 100) + "%", bg: i === ti ? "#906F54" : "#697368", fg: i === ti ? "#FFFFFF" : "#6B6B6B", delay: (i * 0.08) + "s", nowDisplay: i === ti && hr >= 8 && hr <= 20 ? "block" : "none", nowTop: Math.min(100, Math.max(0, (hr - 8) / 12 * 100)) + "%" })),
+      revQ: REVS[rv][0], revN: REVS[rv][1],
+      revDots: REVS.map((_, i) => ({ w: i === rv ? "32px" : "10px", bg: i === rv ? "#FFFFFF" : "rgba(255,255,255,0.4)", pick: () => this.setState({ rev: i }) })),
+      svcIndexCols: this.state.small ? "minmax(0, 1fr)" : "repeat(2, minmax(0, 1fr))",
+      svcRows: svcList,
+      svcCols: this.state.wide ? "repeat(3, minmax(0, 1fr))" : (this.state.small ? "minmax(0, 1fr)" : "repeat(2, minmax(0, 1fr))"),
+      tabPrimary: () => this.setState({ tab: "primary" }), tabPeds: () => this.setState({ tab: "peds" }),
+      tabPBg: this.state.tab === "peds" ? "transparent" : "#000000", tabPFg: this.state.tab === "peds" ? "var(--bh-ink)" : "#FFFFFF",
+      tabKBg: this.state.tab === "peds" ? "#000000" : "transparent", tabKFg: this.state.tab === "peds" ? "#FFFFFF" : "var(--bh-ink)",
+      bandCols: this.state.small ? "minmax(0, 1fr)" : "repeat(12, minmax(0, 1fr))",
+      band0: this.state.small ? "auto" : "span 7", band1: this.state.small ? "auto" : "span 5", band2: this.state.small ? "auto" : "span 5", band3: this.state.small ? "auto" : "span 7",
+      reviewCols: this.state.wide ? "repeat(3, minmax(0, 1fr))" : "minmax(0, 1fr)",
+      twoCols: this.state.small ? "minmax(0, 1fr)" : "repeat(2, minmax(0, 1fr))",
+      heroPhotoW: this.state.mobile ? "100%" : "54%",
+      heroFade: this.state.mobile ? "linear-gradient(180deg, rgba(0,0,0,0) 25%, rgba(0,0,0,0.6) 55%, #000000 82%)" : "linear-gradient(90deg, #000000 0%, rgba(0,0,0,0.55) 26%, rgba(0,0,0,0) 55%), linear-gradient(0deg, rgba(0,0,0,0.45) 0%, rgba(0,0,0,0) 40%)",
+      fourCols: this.state.wide ? "repeat(4, minmax(0, 1fr))" : (this.state.small ? "minmax(0, 1fr)" : "repeat(2, minmax(0, 1fr))"),
+      valueCols: this.state.wide ? "repeat(4, minmax(0, 1fr))" : (this.state.small ? "minmax(0, 1fr)" : "repeat(2, minmax(0, 1fr))"),
+      faqs: data.map((d, i) => ({ q: d[0], a: d[1], num: String(i + 1).padStart(2, "0"), open: this.state.open === i, sign: this.state.open === i ? "\u2212" : "+", toggle: () => this.setState(s => ({ open: s.open === i ? -1 : i })) })),
+      footCols: this.state.mobile ? "minmax(0, 1fr)" : "repeat(auto-fit, minmax(min(100%, 150px), 1fr))",
+      footGap: this.state.mobile ? "0" : "32px 20px",
+      footGroups: [{"label":"Care","links":[{"name":"Primary Care","href":"Primary Care Service.dc.html"},{"name":"Pediatric Care","href":"Pediatric Care Service.dc.html"},{"name":"Holistic Care","href":"Holistic Care Service.dc.html"},{"name":"Women's HRT","href":"Womens HRT Page v2.dc.html"},{"name":"Mental Health","href":"Mental Health Service.dc.html"},{"name":"Nutrition","href":"Nutrition Service.dc.html"},{"name":"Weight Loss","href":"Weight Loss Service.dc.html"},{"name":"Geriatric Care","href":"Geriatric Care Service.dc.html"},{"name":"Vitamin Infusions","href":"Vitamin Infusions Service.dc.html"},{"name":"Red Light Therapy","href":"Red Light Therapy Service.dc.html"},{"name":"Baker Studio","href":"Baker Studio Service.dc.html"}]},{"label":"Locations","links":[{"name":"Manhattan, NY","href":"Manhattan Location.dc.html"},{"name":"Williamsburg, NY","href":"Williamsburg Location.dc.html"},{"name":"Brighton Beach, NY","href":"Brighton Beach Location.dc.html"},{"name":"Edgewater, NJ","href":"Edgewater Location.dc.html"},{"name":"Paramus, NJ","href":"Paramus Location.dc.html"},{"name":"Hoboken, NJ","href":"Hoboken Location.dc.html"},{"name":"Clifton, NJ","href":"Clifton Location.dc.html"},{"name":"Moonachie, NJ","href":"Moonachie Location.dc.html"},{"name":"All locations","href":"Locations.dc.html"}]},{"label":"Company","links":[{"name":"Our Story","href":"Our Story.dc.html"},{"name":"Membership","href":"Membership.dc.html"},{"name":"Workplace Wellness","href":"Workplace Wellness.dc.html"},{"name":"In The Press","href":"In The Press.dc.html"},{"name":"Careers","href":"Careers.dc.html"},{"name":"Baker Vitamins","href":"Baker Vitamins.dc.html"},{"name":"Contact us","href":"Contact Us.dc.html"}]},{"label":"Get started","links":[{"name":"Become a Member","href":"Membership.dc.html"},{"name":"Make a Reservation","href":"Contact Us.dc.html"}]}].map((g, i) => { const mob = this.state.mobile, open = mob ? this.state.footOpen === i : true; return { label: g.label, links: g.links, open, border: mob ? "1px solid #262626" : "0", pad: mob ? "18px 0" : "0 0 14px", listPad: mob ? "0 0 20px" : "0", cursor: mob ? "pointer" : "default", sign: open ? "\u2212" : "+", signDisplay: mob ? "block" : "none", toggle: () => { if (mob) this.setState(s => ({ footOpen: s.footOpen === i ? null : i })); } }; }),
+    };
+  }
+}
+</script>
+</body>
+</html>

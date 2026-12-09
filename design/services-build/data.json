@@ -1,0 +1,890 @@
+{
+ "T": {
+  "chat": "Imagine if your best friend or family member were your Doctor.",
+  "same": "On the 4th of July, Thanksgiving Day, or any Sunday, when you need your Doctor the most, we’re here for you.",
+  "wait": "Your time is valuable.",
+  "award": "Baker Health hires fewer than 10% of the doctors who apply."
+ },
+ "F": {
+  "testing": [
+   "What type of testing do you offer?",
+   "We offer hearing tests for both adults and children, vision screenings, and a full spectrum of lab tests, including blood counts, hormone levels, vitamins, minerals, and more. Rapid molecular testing for COVID, flu, RSV, and strep delivers results in minutes. Additionally, we provide STI testing, EKGs, and much more to meet your health needs."
+  ],
+  "records": [
+   "Should I bring any medical records with me?",
+   "We suggest emailing your medical records prior to your appointment. If that’s not feasible, you can also fax them or bring them with you from your doctor or specialist."
+  ],
+  "holidays": [
+   "Are you open on holidays on weekends?",
+   "Your health is our top priority every day of the week. Our commitment to accessibility means you can avoid the ER and urgent care, as we're here for you 365 days a year, both in person and virtually."
+  ],
+  "specialist": [
+   "What do I do if I need to see a specialist?",
+   "Whether its a dermatologist, cardiologist, or gastroenterologist, The Baker Health network of specialists is composed of high quality, in network, experts we know and trust with immediate access."
+  ],
+  "network": [
+   "Are you in-network with my insurance?",
+   "Yes, we are in-network and accept most commercial insurance plans, including Medicare."
+  ],
+  "same": [
+   "Do I always see the same doctor?",
+   "Our approach is centered on fostering consistent, ongoing relationships that collaborate with you on your health and wellness journey. You can always choose to see the same doctor."
+  ],
+  "cost": [
+   "How much is Baker Health membership?",
+   "Baker Health's membership program is designed to offer significant savings and uninterrupted access to Baker Health's unique concierge and membership services for the entire year. At only $200 per year for each member, you and your family will enjoy the full range of features Baker Health membership offers ensuring your health goals are always within reach. Start your journey today with Baker Health!"
+  ],
+  "emergency": [
+   "What do I do if there is an emergency after hours?",
+   "Baker Health has no after-hours—we're available year-round, 7 days a week, with in-person visits and 24/7 virtual care. No matter the time of day, whether you're abroad or on vacation, you'll have direct access to your Doctor and care team for guidance in any emergency."
+  ],
+  "therapyLoc": [
+   "Which Baker Health locations offer therapy?",
+   "There are Mental Health specialists at every Baker Health location that work side by side with your Baker Health Doctor to make sure your mental wellbeing is cared for."
+  ],
+  "therapyCov": [
+   "Is therapy covered with my Membership?",
+   "Yes, therapy is a benefit exclusive to Members. The therapists will use your insurance to bill for the services."
+  ]
+ },
+ "pages": {
+  "Primary Care": {
+   "url": "https://www.bakerhealth.com/services/primary-care/",
+   "h1": [
+    "Primary",
+    "Care"
+   ],
+   "intro": "At Baker Health we combine the best of traditional, functional, and holistic medicine to optimize your health. Every Member receives a personalized plan with tailored nutrition, mental health support, and regular wellness check-ins. Our concierge approach goes beyond conventional care, building a truly personalized relationship where the focus is always you.",
+   "visitHead": [
+    "Where Innovation Meets",
+    "Compassion in Care"
+   ],
+   "visit": [
+    [
+     "General Health Assessments",
+     "We provide comprehensive general health assessments to evaluate overall well-being and identify potential health issues early."
+    ],
+    [
+     "Chronic Disease Management",
+     "At Baker Health, our chronic disease management services help Members effectively manage long-term health conditions."
+    ],
+    [
+     "Acute Illness Treatment",
+     "Acute illness treatment services at Baker Health offer timely and effective care for sudden health issues."
+    ],
+    [
+     "Coordination of Care",
+     "Coordination of care at Baker Health ensures seamless communication and collaboration among healthcare providers for optimal Member outcomes."
+    ]
+   ],
+   "coversHead": [
+    "Your Complete Care,",
+    "From Prevention to Recovery"
+   ],
+   "covers": [
+    "General Health Assessments",
+    "Personalized Nutrition Plans",
+    "Holistic Approaches",
+    "Chronic Disease Management",
+    "Women’s Health Services",
+    "Pediatric Care",
+    "Diagnostic Services",
+    "Coordination of Care",
+    "Mental Health Services",
+    "Acute Illness Treatment",
+    "Men’s Health Services",
+    "Geriatric Care"
+   ],
+   "docsHead": [
+    "Comprehensive Care from a Team",
+    "You Can Trust"
+   ],
+   "faqs": [
+    "testing",
+    "records",
+    "holidays",
+    "specialist",
+    "network",
+    "same"
+   ]
+  },
+  "Pediatric Care": {
+   "url": "https://www.bakerhealth.com/services/pediatric-care/",
+   "h1": [
+    "Pediatric",
+    "Care"
+   ],
+   "intro": "At Baker Health, we know kids don’t get sick on a schedule — which is why we offer 24/7 direct access to your pediatrician through our app and Doctor Chat. Whether it’s a late-night fever or a weekend worry, our team is always here. Beyond urgent care, we support your child’s overall well-being with personalized nutrition, fitness guidance, and routine developmental check-ins to help them grow, thrive, and stay healthy at every stage.",
+   "visitHead": [
+    "Where Modern Pediatric Care Meets",
+    "Genuine Compassion"
+   ],
+   "visit": [
+    [
+     "Wellness Checkups",
+     "Regular wellness checkups help maintain overall health and prevent future issues."
+    ],
+    [
+     "Newborn Care",
+     "Newborn care provides essential health services for infants."
+    ],
+    [
+     "Development Checks",
+     "Development checks monitor growth and milestones in children."
+    ],
+    [
+     "Acute Care",
+     "Acute care addresses sudden illnesses or injuries that require immediate attention."
+    ]
+   ],
+   "coversHead": [
+    "Pediatric Care, From Checkups",
+    "to Milestones"
+   ],
+   "covers": [
+    "Wellness Checkups",
+    "Injury Care",
+    "Obesity Management",
+    "Teen Wellness",
+    "Infection Treatment",
+    "Immunizations",
+    "Development Checks",
+    "Nutrition Counseling",
+    "Behavioral Health",
+    "Newborn Care",
+    "Allergy Management",
+    "Sports Physicals"
+   ],
+   "docsHead": [
+    "Pediatric Care Team",
+    "You Can Count On"
+   ],
+   "docs": [
+    "Dr. Zeyad Baker",
+    "Dr. Cindy Tung",
+    "Dr. Clara Lee",
+    "Dr. Alina Leshchiner",
+    "Dr. Toya George",
+    "Dr. Zobida Aligour",
+    "Dr. Digna Rosario",
+    "Dr. Rebecca Kow",
+    "Dr. Wilson Delgado",
+    "Dr. Yuliana Noah",
+    "Dr. Nick Tsouklidis",
+    "Dr. Lisa Brzezinski"
+   ],
+   "faqs": [
+    "testing",
+    "records",
+    "holidays",
+    "specialist",
+    "network",
+    "same"
+   ]
+  },
+  "Holistic Care": {
+   "url": "https://www.bakerhealth.com/services/holistic-care/",
+   "h1": [
+    "Functional",
+    "Medicine"
+   ],
+   "intro": "Many modern health challenges stem from chronic stress, poor nutrition, and limited movement. That’s why Baker Health weaves these essential pillars into every Member’s care. Baker Health Doctors are all certified in lifestyle or functional medicine. With an approach that integrates personalized nutrition, movement, and mental well-being, we focus on prevention and addressing root causes to build lasting wellness.",
+   "visitHead": [
+    "Understand Your Health",
+    "at the Root"
+   ],
+   "visit": [
+    [
+     "Functional Health Deep Dive",
+     "This program is $250 and comprehensive lab assessment evaluating 40+ biomarkers to identify the primary drivers of symptoms."
+    ],
+    [
+     "Baker Bundle",
+     "This program is $750."
+    ],
+    [
+     "Root-Cause Medicine",
+     "Instead of managing symptoms, we uncover what drives them."
+    ],
+    [
+     "Preventive Health",
+     "Our focus is on keeping Members well, not just treating illness."
+    ]
+   ],
+   "coversHead": [
+    "Mind-Body Medicine, Built for Every Stage",
+    "of Your Wellness"
+   ],
+   "covers": [
+    "Food as Medicine",
+    "Mind–Body Connection",
+    "Movement as Therapy",
+    "Root-Cause Medicine",
+    "Preventive Health",
+    "Inflammation Support",
+    "Sleep Optimization",
+    "Longevity & Performance",
+    "Hormone & Metabolic Optimization",
+    "Functional Medicine Program",
+    "Personalized Care Plans",
+    "Advanced Lab Testing"
+   ],
+   "faqs": [
+    [
+     "What is holistic care?",
+     "Holistic health is an approach that focuses on treating the whole person—mind, body, and spirit—rather than just addressing symptoms. It integrates physical, mental, and emotional well-being through natural and traditional medicine."
+    ],
+    [
+     "Do you offer personalized holistic care plans?",
+     "Yes, we create customized holistic health plans that are designed to fit your unique needs and health goals. Your Baker Health Doctors work closely with you to develop a plan that integrates both holistic and conventional treatments."
+    ],
+    [
+     "What services do you offer under holistic care?",
+     "We offer a wide range of holistic services including yoga, meditation, nutrition counseling, fitness, vitamin infusion therapy, and mental health therapy, all tailored to support your overall wellness."
+    ],
+    "same",
+    "specialist",
+    "holidays"
+   ],
+   "notes": [
+    "Doctors list: live page shows only Dr. Cortney Goodstadt (no page in project), so the primary care roster and heading were kept",
+    "“Inside a visit” cards: only two live programs have descriptions; the other two use service items"
+   ]
+  },
+  "Baker Studio": {
+   "url": "https://www.bakerhealth.com/services/baker-studio/",
+   "h1": [
+    "The Only Doctor’s Office That Doubles",
+    "as a Wellness Studio"
+   ],
+   "intro": "We believe health requires both medical care and lifestyle support. That's why our practice offers yoga, Pilates, meditation, and fitness classes alongside complete medical services. See your doctor, take a class, and support your wellness—all in one place.",
+   "visitHead": [
+    "Wellness Without",
+    "Walls"
+   ],
+   "visit": [
+    [
+     "Live & Interactive Classes",
+     "Join real-time sessions with our instructors and community"
+    ],
+    [
+     "On-Demand Library",
+     "Access 4,000+ recorded classes anytime, anywhere"
+    ],
+    [
+     "Workout Anywhere",
+     "Desktop, tablet, or phone—your practice travels with you"
+    ],
+    [
+     "Flexible Scheduling",
+     "Early morning, lunch break, or late night—you choose when"
+    ]
+   ],
+   "coversHead": [
+    "Balance Your Body,",
+    "Strengthen & Calm Your Mind"
+   ],
+   "covers": [
+    "Yoga Classes",
+    "Pilates",
+    "Full Body Workout",
+    "Meditation",
+    "Brazilian Jiu-Jitsu",
+    "Virtual Classes",
+    "Live & Interactive Classes",
+    "On-Demand Library",
+    "Workout Anywhere",
+    "Full Studio Experience",
+    "Flexible Scheduling",
+    "Our Baker Events"
+   ],
+   "docsHead": [
+    "The Team That",
+    "Moves You"
+   ],
+   "docsTag": "The Team That Moves You",
+   "docs": [
+    "Sharon Armstrong",
+    "Apusha Paghdal",
+    "Rachel Lagomarsino",
+    "Terry Burnet",
+    "Lynn Tretola",
+    "Krystina Rosania"
+   ],
+   "faqs": [
+    [
+     "Do I need experience to start yoga?",
+     "No, yoga is for everyone! Our beginner yoga classes are designed to introduce you to the basics, so no prior experience is necessary."
+    ],
+    [
+     "What should I bring to a yoga class?",
+     "Bring a yoga mat, comfortable clothing, and water. Our studios provide mats and props, but it’s good to bring your own if you have them!"
+    ],
+    [
+     "Can I do yoga if I'm not flexible?",
+     "Yes! Yoga helps improve flexibility over time, and you can start at any level. Regular practice will lead to gradual improvement."
+    ],
+    [
+     "What locations have a yoga studio?",
+     "Every Baker health location offers Yoga. Our Yoga Studios are located in our Paramus, Williamsburg, Moonachie, and Brighton Beach Locations. You can check the Baker Health app for the full list of class schedules."
+    ]
+   ]
+  },
+  "Mental Health": {
+   "url": "https://www.bakerhealth.com/services/mental-care/",
+   "h1": [
+    "Mental Health",
+    "At Baker Health"
+   ],
+   "intro": "A central pillar of the Baker health philosophy is that the mind and body have to be optimized for one to be truly healthy. This is why we have embedded Mental Health specialists at every location who work side by side with your Baker Health Doctor to make sure your mental wellbeing is cared for.",
+   "visitHead": [
+    "The Baker Health",
+    "Difference"
+   ],
+   "visit": [
+    [
+     "No Wait Time",
+     "Your time is valuable. At Baker Health, we honor your Reservations at your scheduled time, unlike typical appointments."
+    ],
+    [
+     "Same Day Reservations",
+     "On July 4th, Thanksgiving, or any Sunday, we're here for you. Baker Health Members can see their Doctor in person or digitally 24/7."
+    ],
+    [
+     "Award Winning Doctors",
+     "Baker Health hires under 10% of applicants, featuring chief residents, Ivy League professors, and top names in healthcare."
+    ],
+    [
+     "24/7 Doctor Chat",
+     "Imagine your best friend as your Doctor. Instead of waiting for a refill, you could text them, and they respond. That's the care our Members receive."
+    ]
+   ],
+   "coversHead": [
+    "Your Mental Wellness,",
+    "From Guidance to Healing"
+   ],
+   "coversTag": "We specialize in treating:",
+   "covers": [
+    "Anxiety",
+    "Depression",
+    "Stress Management",
+    "Emotional Resilience",
+    "Relationship Support",
+    "Trauma & PTSD",
+    "ADHD & Focus",
+    "Grief & Loss",
+    "Pediatric Mental Health",
+    "Mood Disorder",
+    "Postpartum Mental Health",
+    "Work-life Balance"
+   ],
+   "docsHead": [
+    "Mental Health",
+    "At Baker Health"
+   ],
+   "docsTag": "Mental Health specialists",
+   "docs": [
+    "Lauren Peck",
+    "Sara Aharon",
+    "Angelica Mercado"
+   ],
+   "faqs": [
+    "therapyLoc",
+    "therapyCov",
+    "records",
+    "holidays",
+    "specialist",
+    "same"
+   ]
+  },
+  "Nutrition": {
+   "url": "https://www.bakerhealth.com/services/weight-loss-management/",
+   "h1": [
+    "Partnering with you at every step of",
+    "your nutrition journey"
+   ],
+   "intro": "Our approach is rooted in the belief that food is medicine, empowering you to nourish your body, support your health, and feel your best every day.",
+   "visitHead": [
+    "The Baker Health",
+    "Difference"
+   ],
+   "visit": [
+    [
+     "No Wait Time",
+     "Your time is valuable. At Baker Health, we honor your Reservations at your scheduled time, unlike typical appointments."
+    ],
+    [
+     "Same Day Reservations",
+     "On July 4th, Thanksgiving, or any Sunday, we're here for you. Baker Health Members can see their Doctor in person or digitally 24/7."
+    ],
+    [
+     "Award Winning Doctors",
+     "Baker Health hires under 10% of applicants, featuring chief residents, Ivy League professors, and top names in healthcare."
+    ],
+    [
+     "24/7 Doctor Chat",
+     "Imagine your best friend as your Doctor. Instead of waiting for a refill, you could text them, and they respond. That's the care our Members receive."
+    ]
+   ],
+   "coversHead": [
+    "Fuel Your Health,",
+    "Personalized Nutrition for Every Day"
+   ],
+   "coversTag": "Our Recommended Diets",
+   "covers": [
+    "Weight Management",
+    "Macronutrients",
+    "Micronutrients",
+    "Sports Nutrition",
+    "Nutrient Timing",
+    "Balanced Diet",
+    "Mediterranean Diet",
+    "Keto Diet",
+    "Plant-Based Nutrition",
+    "Intermittent Fasting",
+    "Anti-inflammatory Nutrition",
+    "Gut-Health Nutrition"
+   ],
+   "docsHead": [
+    "Our Expert",
+    "Nutritionists"
+   ],
+   "docsTag": "RD",
+   "docs": [
+    "Hillary Sachs",
+    "Kim Raring",
+    "Jaclyn Giordano",
+    "Pamela Posner",
+    "Melissa Gosser",
+    "Laurie Wasserman",
+    "S. Yourman Tota",
+    "Danielle Cantanzaro",
+    "Julia Grande",
+    "Jennifer Gargiulo",
+    "Geanella Vera",
+    "Denice Hynd"
+   ],
+   "faqs": [
+    [
+     "Is Nutrition covered with my Membership?",
+     "Yes, access to our Nutritionists is a benefit exclusive to Members. The Nutritionists/Dieticians you meet with will use your insurance to bill for the services."
+    ],
+    [
+     "How long does it take to see results?",
+     "Results vary depending on your starting point, dedication, and the specifics of your plan. Most members begin to notice changes in the first few weeks, with sustainable weight loss typically occurring over several months."
+    ],
+    [
+     "Will I receive support for long-term weight maintenance?",
+     "Yes, our program includes strategies for long-term weight maintenance. Once you've reached your target weight, we provide ongoing support to help you maintain your results and develop healthy, sustainable habits."
+    ],
+    [
+     "What is included in your weight loss management program?",
+     "Our weight loss management program includes a personalized plan with dietary guidance, exercise recommendations, lifestyle coaching, and ongoing medical support. Each plan is tailored to your specific goals and health needs."
+    ],
+    [
+     "Are medications or supplements part of the program?",
+     "In certain cases, weight loss medications or supplements may be prescribed to assist with your progress. However, they are only recommended based on a thorough medical evaluation and are used as part of a comprehensive plan that includes diet and exercise."
+    ],
+    "specialist"
+   ]
+  },
+  "Weight Loss Program": {
+   "url": "https://www.bakerhealth.com/services/melt-weight-loss/",
+   "h1": [
+    "Weight Loss",
+    "Program"
+   ],
+   "intro": "MELT is a physician-supervised metabolic weight management program designed to support safe, consistent, and sustainable weight loss.",
+   "visitHead": [
+    "How Does",
+    "MELT Work?"
+   ],
+   "visit": [
+    [
+     "Appetite Regulation",
+     "Helps reduce hunger and portion size"
+    ],
+    [
+     "Insulin Regulation",
+     "Helps reduce fat-storage signals"
+    ],
+    [
+     "Craving Control",
+     "Helps reduce cravings, particularly for carbohydrates and sugar"
+    ],
+    [
+     "Metabolic Support",
+     "Supports energy utilization and fat metabolism"
+    ]
+   ],
+   "coversHead": [
+    "Why More Members Are",
+    "Choosing MELT"
+   ],
+   "coversTag": "$199 / month",
+   "covers": [
+    "Physician-guided metabolic program",
+    "Capsule-based (no injections)",
+    "Daily appetite + craving control",
+    "Multi-pathway metabolic support",
+    "Structured monthly optimization",
+    "Fast access to real medical team",
+    "Built for long-term lifestyle integration",
+    "Personalized physician oversight",
+    "Behavioral Support",
+    "Take MELT with Food",
+    "Time Your Morning Capsule",
+    "Stay Hydrated and Avoid Stimulants"
+   ],
+   "faqs": [
+    [
+     "What makes Baker Health's Weight loss Program different from other approaches?",
+     "Baker Health’s MELT program is a physician-supervised metabolic weight management program designed to support safe, steady, and sustainable weight loss. The program combines oral medications in capsule form rather than injections, with personalized nutrition guidance and lifestyle support."
+    ],
+    [
+     "What is MELT and how does it support weight loss?",
+     "MELT is designed to support not only weight loss, but also metabolic health, energy levels, and long-term weight maintenance. The program works best when combined with proper nutrition, hydration, sleep, and physical activity. Our goal is to help members achieve sustainable results safely under medical supervision."
+    ],
+    [
+     "Is MELT safe for everyone?",
+     "Yes, MELT uses low-dose combination therapy to support weight loss by targeting appetite, cravings, metabolism, and insulin response while minimizing side effects. Proper hydration, nutrition, and consistency significantly improve results and reduce side effects."
+    ],
+    [
+     "How does MELT help with appetite control?",
+     "Body weight is regulated by several biological systems that influence hunger, cravings, metabolism, and fat storage. MELT is designed to support weight loss by addressing these systems simultaneously."
+    ]
+   ]
+  },
+  "Womens Hormone Replacement Therapy": {
+   "url": "https://www.bakerhealth.com/services/womens-hormone-replacement-therapy/",
+   "h1": [
+    "Women's Hormone",
+    "Replacement Therapy"
+   ],
+   "intro": "Hormonal shifts during perimenopause and menopause can feel like they’ve thrown your entire body off balance—impacting your mood, sleep, memory, libido, weight, and overall sense of vitality.",
+   "visitHead": [
+    "Meet Dr.",
+    "Amira Moussa"
+   ],
+   "visit": [
+    [
+     "Education",
+     "Dr. Amira Moussa earned her degree from the New York Institute of Technology College of Osteopathic Medicine, where she received comprehensive training in osteopathic principles and practices."
+    ],
+    [
+     "Leadership",
+     "Dr. Amira Moussa has embraced various leadership roles throughout her career, including mentoring medical students and co-residents."
+    ],
+    [
+     "Experience",
+     "Dr. Amira Moussa has had the opportunity to work closely with a diverse patient population, addressing a wide range of medical concerns through a holistic lens."
+    ],
+    [
+     "Our Program",
+     "Available exclusively to Baker Health Members"
+    ]
+   ],
+   "coversHead": [
+    "How do I know if I have",
+    "a hormonal imbalance?"
+   ],
+   "coversTag": "Perimenopause and menopause",
+   "covers": [
+    "Hot flashes",
+    "Night sweats",
+    "Brain fog",
+    "Sleep disturbances",
+    "Vaginal dryness",
+    "Mood swings",
+    "Anxiety",
+    "Fatigue",
+    "Weight gain",
+    "Hair thinning",
+    "Low libido",
+    "Memory lapses"
+   ],
+   "docsHead": [
+    "Our",
+    "Initiative"
+   ],
+   "docsTag": "Certified in Hormone Replacement Therapy",
+   "docs": [
+    "Dr. Amira Moussa"
+   ],
+   "extra": [
+    [
+     "Included with membership",
+     "What’s included in your program fee"
+    ],
+    [
+     "Same day, no wait reservations",
+     "Consultation with a Functional Doctor"
+    ],
+    [
+     "24/7 access to your doctor and care team",
+     "24/7 Access to Your Doctor and Care Team"
+    ],
+    [
+     "Care coordination with specialists",
+     "Care Coordination"
+    ],
+    [
+     "On-site lab and diagnostic testing",
+     "One NAD+ Injection"
+    ],
+    [
+     "Through your insurance",
+     "What goes through Insurance"
+    ],
+    [
+     "Office and telehealth visits",
+     "Office & Telehealth Visits"
+    ],
+    [
+     "$200",
+     "$300"
+    ],
+    [
+     "Under $17 a month per member. Starts with a free one-month trial.",
+     "$300/year for the HRT Program ($200/year Baker Health Membership required)"
+    ]
+   ],
+   "faqs": [
+    [
+     "What is the Longevity + Women’s HRT Program at Baker Health?",
+     "The Longevity + Women’s HRT Program is covered by insurance and is a personalized, physician-guided hormone therapy plan designed to support women through all stages of hormonal transition, including perimenopause and menopause. It combines bioidentical hormone replacement therapy (HRT) with holistic lifestyle strategies and advanced diagnostics such as blood work, DEXA scans, and ultrasounds."
+    ],
+    [
+     "Can hormone therapy help with mood swings and emotional changes?",
+     "Absolutely. Mood swings, anxiety, and emotional instability are common symptoms of hormonal fluctuations during perimenopause and menopause. At Baker Health, we use bioidentical hormone therapy along with integrative mental health support to stabilize mood and improve emotional wellness. Our approach focuses on balancing key hormones like estrogen and progesterone, while also addressing lifestyle factors that contribute to mental well-being."
+    ],
+    [
+     "How does Baker Health manage perimenopause and menopause symptoms?",
+     "We take a comprehensive and compassionate approach to managing symptoms of perimenopause and menopause, such as hot flashes, night sweats, brain fog, sleep disturbances, and vaginal dryness. Our program combines personalized HRT, lifestyle modifications, and supportive therapies to alleviate discomfort and help you feel like yourself again. Whether your symptoms are physical, emotional, or both, we offer targeted, science-backed solutions that meet you where you are."
+    ],
+    [
+     "How does hormone therapy support better sleep during menopause?",
+     "Sleep disruption is a major concern for many women during hormonal transitions. Hormone fluctuations can interfere with your body’s natural sleep-wake cycle, causing insomnia and restless nights. Our HRT program is designed to restore hormonal balance, particularly with estrogen and progesterone, which play key roles in sleep regulation. We also provide lifestyle coaching to support better sleep hygiene, helping you enjoy deeper, more restorative rest."
+    ],
+    [
+     "How do I know if I have a hormonal imbalance?",
+     "Hormonal imbalances can manifest in various ways, including mood swings, weight gain, fatigue, brain fog, sleep issues, hot flashes, hair thinning, and low libido. At Baker Health, we conduct comprehensive hormonal assessments using detailed blood tests and clinical evaluations to pinpoint imbalances that may be disrupting your wellbeing. These insights allow us to build a personalized hormone therapy plan that addresses the root causes of your symptoms."
+    ],
+    [
+     "What makes Baker Health’s hormone therapy plans unique?",
+     "Our hormone therapy plans are completely customized based on your individual hormone levels, symptoms, lifestyle, and wellness goals. We use bioidentical hormones, which closely match the body’s natural hormones for better safety and effectiveness. Each plan is created in close consultation with our care team and supported by comprehensive monitoring, lifestyle coaching, and preventive diagnostics to ensure you get the best possible results, every step of the way."
+    ]
+   ]
+  },
+  "Vitamin Infusions": {
+   "url": "https://www.bakerhealth.com/services/infusion/",
+   "h1": [
+    "Boost, Restore, Thrive",
+    "with Baker Health"
+   ],
+   "intro": "Restore energy, sharpen focus, and turn back the clock at the cellular level. Our NAD+ IV delivers powerful anti-aging therapy to fuel your mitochondria, support cognitive clarity, and leave you feeling recharged — inside and out.",
+   "visitHead": [
+    "Level up with our most popular",
+    "Vitamin Injections"
+   ],
+   "visit": [
+    [
+     "Vitamin D Injections",
+     "Supports bone health, immune function, and overall wellness."
+    ],
+    [
+     "Vitamin B12 Injections",
+     "Boosts energy, supports metabolism, and promotes overall wellness."
+    ],
+    [
+     "Biotin Injections",
+     "Supports healthy hair, skin, and nails while promoting overall wellness."
+    ],
+    [
+     "Glutathione IV",
+     "Brighten, protect, and detoxify from within."
+    ]
+   ],
+   "coversHead": [
+    "Complete Care in Every",
+    "Vitamin Infusion Cocktail"
+   ],
+   "coversTag": "Starting at $150",
+   "covers": [
+    "Baker's Cocktail",
+    "Immunity Defense",
+    "Recovery & Performance",
+    "Inner Beauty",
+    "B-Lean Weight Loss",
+    "Reboot",
+    "NAD+",
+    "Glutathione IV",
+    "Vitamin D Injections",
+    "Vitamin B12 Injections",
+    "Biotin Injections",
+    "Formulated Just Right"
+   ],
+   "faqs": [
+    [
+     "What is vitamin infusion therapy?",
+     "Vitamin infusion therapy involves administering vitamins and minerals directly into the bloodstream through an intravenous (IV) drip for faster and more effective absorption."
+    ],
+    [
+     "Who can benefit from vitamin infusion therapy?",
+     "Vitamin infusion therapy is suitable for individuals with nutritional deficiencies, athletes seeking recovery support, and anyone looking to improve their health."
+    ],
+    [
+     "Are there any side effects?",
+     "Vitamin infusions are generally safe, but mild side effects like bruising at the injection site or a warm sensation may occur; serious side effects are rare."
+    ],
+    [
+     "What are the benefits of vitamin infusion therapy?",
+     "Vitamin infusions can help boost energy, enhance immunity, improve hydration, and support overall wellness, depending on the specific blend used."
+    ],
+    [
+     "How long does a vitamin infusion session take?",
+     "Most vitamin infusion sessions last between 30 minutes to 90 minutes, depending on the specific infusion and individual needs."
+    ],
+    [
+     "Do I need to consult with my Baker Health Doctor before getting a vitamin infusion?",
+     "Yes, it’s important to consult with a healthcare provider to discuss your health history and determine the appropriate vitamin infusion for your needs."
+    ]
+   ]
+  },
+  "Red Light Therapy": {
+   "url": "https://www.bakerhealth.com/services/red-light-therapy/",
+   "h1": [
+    "Heal from Within with",
+    "Red Light Therapy"
+   ],
+   "intro": "Baker Health Members are driven individuals who expect more from their bodies and their healthcare. Red Light Therapy is designed to support that momentum — a safe, non-invasive, evidence-based treatment that reduces inflammation, accelerates recovery, enhances skin health, and boosts cellular energy.",
+   "visitHead": [
+    "Light the Way",
+    "to Recovery"
+   ],
+   "visit": [
+    [
+     "Member Price",
+     "$50/ per session"
+    ],
+    [
+     "Complimentary First Session",
+     "Elevate your IV Vitamin Infusion with complimentary Red Light Therapy — included at no extra cost."
+    ],
+    [
+     "Built for Every Lifestyle",
+     "Whether you’re an athlete, a busy parent, or a high-performing professional, this fits seamlessly into your routine."
+    ],
+    [
+     "Stress & Recovery Support",
+     "Manage the physical toll of stress and training with targeted therapy that helps your body bounce back faster."
+    ]
+   ],
+   "coversHead": [
+    "Illuminate, Heal, Renew",
+    "Advanced Recovery for Total Wellness"
+   ],
+   "coversTag": "Free with vitamin infusion at Baker Health",
+   "covers": [
+    "Boosts Overall Energy",
+    "Enhances Skin Health",
+    "Supports Long Term Wellness",
+    "Reduces Inflammation",
+    "Accelerates recovery",
+    "Complimentary First Session",
+    "Built for Every Lifestyle",
+    "Stress & Recovery Support",
+    "Same Day Reservations",
+    "Award Winning Doctors",
+    "24/7 Doctor Chat",
+    "No Wait Time"
+   ],
+   "faqs": [
+    [
+     "What is Red Light Therapy?",
+     "Red Light Therapy is a safe, non-invasive treatment that uses specific wavelengths of red and near-infrared light to support cellular energy production. It helps reduce inflammation, accelerate recovery, improve skin health, and support overall wellness."
+    ],
+    [
+     "Who can benefit from Red Light Therapy?",
+     "Red Light Therapy is ideal for athletes, busy professionals, parents, and anyone focused on recovery, performance, skin health, or longevity. It’s also beneficial for those managing inflammation, muscle soreness, joint discomfort, or everyday stress."
+    ],
+    [
+     "Are there any side effects?",
+     "Red Light Therapy is generally very well tolerated. Most people experience no side effects. In rare cases, mild warmth or temporary skin redness may occur and typically resolves quickly."
+    ],
+    [
+     "What should I do if I experience discomfort after a session?",
+     "Discomfort is uncommon, but if you notice anything unusual, our team is available to support you. You can message your care team through the Baker Health App or contact your location for guidance."
+    ],
+    [
+     "What are the benefits of Red Light Therapy?",
+     "Benefits include reduced inflammation, faster muscle recovery, improved circulation, enhanced skin tone and collagen production, stress reduction, and increased cellular energy to support overall vitality."
+    ],
+    [
+     "How long does a Red Light Therapy session take?",
+     "Each session is 20 minutes, making it an easy and efficient addition to your wellness routine — with no downtime required."
+    ]
+   ]
+  },
+  "Geriatric Care": {
+   "url": "https://www.bakerhealth.com/services/geriatic-care/",
+   "h1": [
+    "Geriatric",
+    "Care"
+   ],
+   "intro": "At Baker Health, our geriatric care blends traditional medicine with functional and holistic approaches to support healthy aging. Each patient receives a personalized care plan that may include tailored nutrition guidance, medication management, cognitive and mental health support, and regular wellness check-ins. Our model ensures thoughtful, relationship-based care with a focus on maintaining independence, quality of life, and overall well-being.",
+   "visitHead": [
+    "Where Innovation Meets",
+    "Compassion in Care"
+   ],
+   "visit": [
+    [
+     "Cognitive & Dementia Care",
+     "Supporting older adults experiencing memory changes, mild cognitive impairment, or dementia."
+    ],
+    [
+     "Fall Prevention & Monitoring",
+     "We provide comprehensive geriatric care through secure virtual visits, making support accessible and convenient."
+    ],
+    [
+     "Chronic Disease Management",
+     "At Baker Health, our chronic disease management services help Members effectively manage long-term health conditions."
+    ],
+    [
+     "Coordination of Care",
+     "Coordination of care at Baker Health ensures seamless communication and collaboration among healthcare providers for optimal Member outcomes."
+    ]
+   ],
+   "coversHead": [
+    "Your Complete Care,",
+    "From Prevention to Recovery"
+   ],
+   "covers": [
+    "General Health Assessments",
+    "Personalized Nutrition Plans",
+    "Holistic Approaches",
+    "Chronic Disease Management",
+    "Fall Prevention & Monitoring",
+    "Cognitive & Dementia Care",
+    "Coordination of Care",
+    "Geriatric Care",
+    "Immunizations & Vaccinations",
+    "Preventive Care",
+    "Lab Testing & Diagnostics",
+    "Prescription Refills and Medication Management"
+   ],
+   "docsHead": [
+    "Comprehensive Care from a Team",
+    "You Can Trust"
+   ],
+   "faqs": [
+    "testing",
+    "records",
+    "holidays",
+    "specialist",
+    "network",
+    "same"
+   ]
+  }
+ }
+}

@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="f/0911e4c2d9.css" rel="stylesheet">
+<style>
+  html, body { margin:0; padding:0; }
+  a { color:inherit; text-decoration:none; }
+  a:hover { color:#906F54; }
+  @keyframes bh-drawer { from { transform:translateX(-100%); } to { transform:translateX(0); } }
+  @keyframes bh-fade { from { opacity:0; } to { opacity:1; } }
+  @keyframes bh-rise { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:translateY(0); } }
+</style>
+</helmet>
+
+<div style="height:80px;">
+<div ref="{{ navRef }}" onMouseLeave="{{ leave }}" style="position:fixed; top:{{ navTop }}; left:{{ navSide }}; right:{{ navSide }}; bottom:{{ navBottom }}; max-width:{{ navMax }}; margin:0 auto; z-index:100; border-radius:{{ navRadius }}; overflow:hidden; background:#000000; border:1px solid {{ navBorder }}; box-shadow:0 12px 40px rgba(0,0,0,0.18); color:#FFFFFF; font-family:'Instrument Sans', Helvetica, Arial, sans-serif; -webkit-font-smoothing:antialiased; display:flex; flex-direction:column; transition:top 0.4s cubic-bezier(.2,.8,.2,1), left 0.4s cubic-bezier(.2,.8,.2,1), right 0.4s cubic-bezier(.2,.8,.2,1), max-width 0.4s cubic-bezier(.2,.8,.2,1), border-radius 0.4s cubic-bezier(.2,.8,.2,1);">
+  <div style="width:100%; flex-shrink:0; height:60px; box-sizing:border-box; padding:0 clamp(10px, 1.6vw, 16px); position:relative; display:flex; align-items:center; justify-content:space-between; gap:clamp(6px, 2vw, 20px);">
+    <div style="display:flex; align-items:center; gap:8px; justify-self:start;">
+      <sc-if value="{{ showBurger }}" hint-placeholder-val="{{ true }}">
+        <button onClick="{{ toggleMenu }}" aria-label="{{ menuLabel }}" aria-expanded="{{ menuOpen }}" style="width:44px; height:44px; border-radius:999px; border:0; background:transparent; color:#FFFFFF; display:flex; align-items:center; justify-content:center; cursor:pointer; padding:0;">
+          <svg width="20" height="20" viewBox="0 0 18 18" fill="none" style="display:block;">
+            <path d="{{ menuTop }}" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+            <path d="{{ menuMid }}" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" style="transition:opacity 0.2s ease;" opacity="{{ menuMidOpacity }}"></path>
+            <path d="{{ menuBottom }}" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"></path>
+          </svg>
+        </button>
+      </sc-if>
+    </div>
+    <a href="Homepage.dc.html" aria-label="Baker Health home" style="position:absolute; left:50%; top:50%; transform:translate(-50%, -50%); display:flex; align-items:center; flex-shrink:0;"><span style="display:flex; flex-direction:column; align-items:center; gap:4px;"><img src="assets/bh-ring-white.png" alt="" style="width:24px; height:24px; display:block; object-fit:contain;"><span style="font-family:'Instrument Sans', Helvetica, Arial, sans-serif; font-size:10.5px; font-weight:600; letter-spacing:0.32em; margin-right:-0.32em; color:#FFFFFF; line-height:1; white-space:nowrap;">BAKER HEALTH</span></span></a>
+    <div style="display:flex; align-items:center; gap:8px; justify-self:end;">
+      <sc-if value="{{ desktop }}" hint-placeholder-val="{{ true }}">
+        <button onClick="{{ toggleTheme }}" aria-label="{{ themeLabel }}" title="{{ themeLabel }}" style="width:40px; height:40px; border-radius:999px; border:1px solid rgba(255,255,255,0.22); background:transparent; color:#FFFFFF; display:flex; align-items:center; justify-content:center; cursor:pointer; padding:0;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:block;"><path d="{{ themeIcon }}"></path></svg>
+        </button>
+        <a href="Membership.dc.html" style="display:flex; align-items:center; height:40px; padding:0 14px; border-radius:999px; border:0; color:#FFFFFF; font-family:'Instrument Sans', Helvetica, Arial, sans-serif; font-size:13px; font-weight:600; letter-spacing:-0.01em; white-space:nowrap;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;">Become a Member</a>
+        <a href="Contact Us.dc.html" style="display:flex; align-items:center; gap:9px; height:40px; padding:0 18px; border-radius:999px; background:#697368; color:#FFFFFF; font-family:'Instrument Sans', Helvetica, Arial, sans-serif; font-size:13px; font-weight:600; letter-spacing:-0.01em; white-space:nowrap;" style-hover="background:#FFFFFF; color:#000000;">Make a Reservation<span>→</span></a>
+      </sc-if>
+    </div>
+  </div>
+
+  <sc-if value="{{ menuWide }}" hint-placeholder-val="{{ false }}">
+    <div style="flex:1; min-height:0; display:flex; flex-direction:column; border-top:1px solid rgba(255,255,255,0.1);">
+      <div style="flex:1; min-height:0; overflow-y:auto; display:grid; grid-template-columns:auto minmax(0, 1fr); grid-template-rows:1fr; gap:0 clamp(32px, 4vw, 72px); padding:clamp(24px, 5vh, 56px) clamp(24px, 3vw, 48px) clamp(20px, 3vh, 32px); box-sizing:border-box;">
+        <div style="display:flex; flex-direction:column; gap:clamp(20px, 3vh, 32px); min-width:0;">
+          <nav aria-label="Menu sections" style="display:flex; flex-direction:column;">
+            <sc-for list="{{ drawerSections }}" as="s" hint-placeholder-count="5">
+              <button onMouseEnter="{{ s.select }}" onFocus="{{ s.select }}" onClick="{{ s.select }}" style="display:flex; align-items:flex-start; gap:clamp(12px, 1.2vw, 18px); padding:clamp(3px, 0.8vh, 8px) 0; background:transparent; border:0; cursor:pointer; text-align:left; font-family:inherit; color:{{ s.color }}; transition:color 0.2s ease; animation:bh-rise 0.55s cubic-bezier(.2,.8,.2,1) {{ s.delay }} both;">
+                <span style="font-size:12px; font-weight:600; letter-spacing:0.06em; min-width:20px; margin-top:clamp(6px, 0.7vw, 10px); color:{{ s.numColor }}; transition:color 0.2s ease;">{{ s.num }}</span>
+                <span style="font-size:clamp(32px, min(3.5vw, 6.2vh), 54px); font-weight:600; letter-spacing:-0.045em; line-height:1.02; white-space:nowrap;">{{ s.label }}</span>
+                <span style="align-self:center; font-size:clamp(18px, 1.8vw, 26px); opacity:{{ s.arrow }}; transform:translateX({{ s.shift }}); transition:opacity 0.2s ease, transform 0.25s ease;">→</span>
+              </button>
+            </sc-for>
+          </nav>
+          <sc-if value="{{ showFeature }}" hint-placeholder-val="{{ true }}">
+            <sc-for list="{{ panes }}" as="p" hint-placeholder-count="0">
+              <sc-if value="{{ p.on }}" hint-placeholder-val="{{ false }}">
+                <a href="{{ p.feat.href }}" style="margin-top:auto; display:flex; flex-direction:column; justify-content:flex-end; gap:8px; height:clamp(180px, 26vh, 260px); border-radius:20px; overflow:hidden; padding:20px 22px; box-sizing:border-box; color:#FFFFFF; background-color:#1A1A1A; background-image:linear-gradient(180deg, rgba(0,0,0,0.04) 30%, rgba(0,0,0,0.72) 100%), url('{{ p.feat.img }}'); background-size:cover; background-position:center; animation:bh-fade 0.45s ease both;" style-hover="color:#FFFFFF;">
+                  <span style="font-size:11px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:rgba(255,255,255,0.82);">{{ p.feat.eyebrow }}</span>
+                  <span style="display:flex; align-items:flex-end; justify-content:space-between; gap:16px;">
+                    <span style="font-size:clamp(20px, 1.6vw, 24px); font-weight:600; letter-spacing:-0.03em; line-height:1.12; text-wrap:balance; max-width:20ch;">{{ p.feat.title }}</span>
+                    <span style="width:40px; height:40px; border-radius:50%; background:#FFFFFF; color:#000000; display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:15px;">→</span>
+                  </span>
+                </a>
+              </sc-if>
+            </sc-for>
+          </sc-if>
+        </div>
+        <div style="border-left:1px solid rgba(255,255,255,0.1); padding-left:clamp(24px, 3vw, 48px); min-width:0;">
+          <sc-for list="{{ panes }}" as="p" hint-placeholder-count="0">
+            <sc-if value="{{ p.on }}" hint-placeholder-val="{{ false }}">
+              <div style="display:flex; flex-direction:column; gap:clamp(16px, 2.6vh, 28px); max-width:980px; padding-top:clamp(6px, 1vh, 12px);">
+                <div style="display:flex; align-items:baseline; justify-content:space-between; gap:16px; padding-bottom:clamp(10px, 1.6vh, 16px); border-bottom:1px solid rgba(255,255,255,0.1); animation:bh-fade 0.3s ease both;">
+                  <span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:rgba(255,255,255,0.5);">{{ p.meta }}</span>
+                  <sc-if value="{{ p.hasCta }}" hint-placeholder-val="{{ false }}"><a href="{{ p.href }}" style="display:inline-flex; align-items:center; gap:8px; font-size:13.5px; font-weight:600; color:#FFFFFF; white-space:nowrap;" style-hover="color:#FFFFFF; opacity:0.6;">{{ p.cta }}<span>→</span></a></sc-if>
+                </div>
+                <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 180px), 1fr)); gap:24px 32px; align-items:start;">
+                  <sc-for list="{{ p.cols }}" as="c" hint-placeholder-count="3">
+                    <div style="display:flex; flex-direction:column; min-width:0;">
+                      <sc-if value="{{ c.hasLabel }}" hint-placeholder-val="{{ false }}"><span style="font-size:11px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:rgba(255,255,255,0.45); padding-bottom:10px;">{{ c.label }}</span></sc-if>
+                      <sc-for list="{{ c.links }}" as="link" hint-placeholder-count="5">
+                        <div style="display:flex; flex-direction:column;">
+                        <a href="{{ link.href }}" style="display:flex; align-items:center; gap:10px; padding:8px 0; font-size:17px; font-weight:500; letter-spacing:-0.01em; line-height:1.3; color:{{ link.color }}; text-decoration:underline; text-decoration-color:{{ link.underline }}; text-decoration-thickness:1px; text-underline-offset:5px; animation:bh-rise 0.4s cubic-bezier(.2,.8,.2,1) {{ link.delay }} both;" style-hover="color:#906F54; text-decoration-color:#906F54;">
+                          <sc-if value="{{ link.current }}" hint-placeholder-val="{{ false }}"><span style="width:6px; height:6px; border-radius:50%; background:#697368; display:block; flex-shrink:0;"></span></sc-if>
+                          {{ link.name }}
+                          <sc-if value="{{ link.studio }}" hint-placeholder-val="{{ false }}"><span style="display:inline-flex; align-items:center; height:20px; padding:0 8px; border-radius:999px; background:#906F54; color:#FFFFFF; font-size:10.5px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; text-decoration:none; flex-shrink:0;">Studio</span></sc-if>
+                        </a>
+                        <sc-if value="{{ link.studio }}" hint-placeholder-val="{{ false }}"><a href="{{ link.btnHref }}" style="align-self:flex-start; display:inline-flex; align-items:center; gap:8px; min-height:36px; padding:0 14px; margin:2px 0 8px; border-radius:999px; border:1px solid rgba(255,255,255,0.28); color:#FFFFFF; font-size:13px; font-weight:600; white-space:nowrap; text-decoration:none;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;">{{ link.btnLabel }}<span>→</span></a></sc-if>
+                        </div>
+                      </sc-for>
+                    </div>
+                  </sc-for>
+                </div>
+                <sc-if value="{{ p.hasBtn }}" hint-placeholder-val="{{ false }}"><a href="{{ p.btnHref }}" style="align-self:flex-start; display:inline-flex; align-items:center; gap:10px; height:48px; padding:0 22px; border-radius:999px; background:#697368; color:#FFFFFF; font-size:14.5px; font-weight:600; white-space:nowrap;" style-hover="background:#FFFFFF; color:#000000;">{{ p.btnLabel }}<span>→</span></a></sc-if>
+              </div>
+            </sc-if>
+          </sc-for>
+        </div>
+      </div>
+      <div style="flex-shrink:0; display:flex; align-items:center; justify-content:space-between; gap:12px 24px; flex-wrap:wrap; padding:14px clamp(24px, 3vw, 48px); border-top:1px solid rgba(255,255,255,0.1);">
+        <span style="font-size:13.5px; color:rgba(255,255,255,0.6);">Always at your service · Open 365 days a year</span>
+        <div style="display:flex; align-items:center; gap:18px;">
+          <div style="display:flex; align-items:center; gap:8px;"><a href="https://www.instagram.com/bakerhealth_/" target="_blank" rel="noopener" aria-label="Baker Health on Instagram" style="width:36px; height:36px; border-radius:50%; border:1px solid rgba(255,255,255,0.2); display:flex; align-items:center; justify-content:center; color:#FFFFFF; flex-shrink:0;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg></a><a href="https://www.facebook.com/BakerHealthHQ/" target="_blank" rel="noopener" aria-label="Baker Health on Facebook" style="width:36px; height:36px; border-radius:50%; border:1px solid rgba(255,255,255,0.2); display:flex; align-items:center; justify-content:center; color:#FFFFFF; flex-shrink:0;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 21v-8h3l.5-3.5H14V7.6c0-1 .3-1.7 1.8-1.7h1.8V2.8A24 24 0 0 0 15 2.6c-2.6 0-4.4 1.6-4.4 4.5v2.4H7.6V13h3v8"></path></svg></a><a href="https://www.youtube.com/@BakerHealth" target="_blank" rel="noopener" aria-label="Baker Health on YouTube" style="width:36px; height:36px; border-radius:50%; border:1px solid rgba(255,255,255,0.2); display:flex; align-items:center; justify-content:center; color:#FFFFFF; flex-shrink:0;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"></rect><path d="M10 9.2v5.6l5-2.8z" fill="currentColor" stroke="none"></path></svg></a><a href="https://www.linkedin.com/company/baker-health/" target="_blank" rel="noopener" aria-label="Baker Health on LinkedIn" style="width:36px; height:36px; border-radius:50%; border:1px solid rgba(255,255,255,0.2); display:flex; align-items:center; justify-content:center; color:#FFFFFF; flex-shrink:0;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M7.5 10v6.5M7.5 7.3v.2M11 16.5V10m0 3c0-2 1.2-3 2.6-3s2.4.9 2.4 2.9v3.6"></path></svg></a></div>
+          <a href="tel:+15513551200" style="font-size:13.5px; font-weight:600; color:#FFFFFF;" style-hover="color:#FFFFFF; opacity:0.6;">(551) 355-1200</a>
+        </div>
+      </div>
+    </div>
+  </sc-if>
+
+  <sc-if value="{{ menuNarrow }}" hint-placeholder-val="{{ false }}">
+    <div style="flex:1; min-height:0; overflow-y:auto; -webkit-overflow-scrolling:touch; border-top:1px solid rgba(255,255,255,0.1); display:flex; flex-direction:column;">
+      <div style="padding:6px clamp(20px, 5vw, 32px) 0; flex:1; width:100%; max-width:760px; margin:0 auto; box-sizing:border-box;">
+        <sc-for list="{{ panes }}" as="p" hint-placeholder-count="5">
+          <div style="border-bottom:1px solid rgba(255,255,255,0.12); animation:bh-rise 0.5s cubic-bezier(.2,.8,.2,1) {{ p.delay }} both;">
+            <button onClick="{{ p.toggle }}" aria-expanded="{{ p.open }}" style="width:100%; display:flex; align-items:center; gap:14px; padding:18px 0; background:transparent; border:0; cursor:pointer; font-family:inherit; color:#FFFFFF; text-align:left;">
+              <span style="font-size:12px; font-weight:600; letter-spacing:0.06em; color:rgba(255,255,255,0.45); min-width:20px;">{{ p.num }}</span>
+              <span style="flex:1; font-size:clamp(26px, 7vw, 34px); font-weight:600; letter-spacing:-0.04em; line-height:1.05;">{{ p.label }}</span>
+              <span style="width:36px; height:36px; border-radius:50%; border:1px solid rgba(255,255,255,0.2); display:flex; align-items:center; justify-content:center; font-size:18px; flex-shrink:0;">{{ p.sign }}</span>
+            </button>
+            <sc-if value="{{ p.open }}" hint-placeholder-val="{{ false }}">
+              <div style="padding:0 0 20px 34px; display:flex; flex-direction:column; gap:18px;">
+                <sc-for list="{{ p.mcols }}" as="c" hint-placeholder-count="2">
+                  <div style="display:flex; flex-direction:column;">
+                    <sc-if value="{{ c.hasLabel }}" hint-placeholder-val="{{ false }}"><span style="font-size:11px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:rgba(255,255,255,0.45); padding-bottom:10px;">{{ c.label }}</span></sc-if>
+                    <sc-for list="{{ c.links }}" as="link" hint-placeholder-count="5">
+                      <div style="display:flex; flex-direction:column;">
+                      <a href="{{ link.href }}" style="display:flex; align-items:center; gap:10px; padding:10px 0; font-size:17px; font-weight:500; letter-spacing:-0.01em; line-height:1.3; color:{{ link.color }}; text-decoration:underline; text-decoration-color:{{ link.underline }}; text-decoration-thickness:1px; text-underline-offset:5px; animation:bh-rise 0.4s cubic-bezier(.2,.8,.2,1) {{ link.delay }} both;" style-hover="color:#906F54; text-decoration-color:#906F54;">
+                          <sc-if value="{{ link.current }}" hint-placeholder-val="{{ false }}"><span style="width:6px; height:6px; border-radius:50%; background:#697368; display:block; flex-shrink:0;"></span></sc-if>
+                          {{ link.name }}
+                          <sc-if value="{{ link.studio }}" hint-placeholder-val="{{ false }}"><span style="display:inline-flex; align-items:center; height:20px; padding:0 8px; border-radius:999px; background:#906F54; color:#FFFFFF; font-size:10.5px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; text-decoration:none; flex-shrink:0;">Studio</span></sc-if>
+                        </a>
+                      <sc-if value="{{ link.studio }}" hint-placeholder-val="{{ false }}"><a href="{{ link.btnHref }}" style="align-self:flex-start; display:inline-flex; align-items:center; gap:8px; min-height:44px; padding:0 14px; margin:2px 0 8px; border-radius:999px; border:1px solid rgba(255,255,255,0.28); color:#FFFFFF; font-size:14px; font-weight:600; white-space:nowrap; text-decoration:none;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;">{{ link.btnLabel }}<span>→</span></a></sc-if>
+                      </div>
+                    </sc-for>
+                  </div>
+                </sc-for>
+                <sc-if value="{{ p.hasBtn }}" hint-placeholder-val="{{ false }}"><a href="{{ p.btnHref }}" style="display:flex; align-items:center; justify-content:center; gap:10px; min-height:52px; border-radius:999px; background:#697368; color:#FFFFFF; font-size:15px; font-weight:600;" style-hover="background:#FFFFFF; color:#000000;">{{ p.btnLabel }}<span>→</span></a></sc-if>
+                <sc-if value="{{ p.hasCta }}" hint-placeholder-val="{{ false }}"><a href="{{ p.href }}" style="align-self:flex-start; display:inline-flex; align-items:center; gap:8px; font-size:14px; font-weight:600; color:#FFFFFF; border-bottom:1px solid rgba(255,255,255,0.35); padding-bottom:3px;" style-hover="color:#FFFFFF; border-color:#FFFFFF;">{{ p.cta }}<span>→</span></a></sc-if>
+              </div>
+            </sc-if>
+          </div>
+        </sc-for>
+      </div>
+      <div style="padding:22px clamp(20px, 5vw, 32px) 28px; display:flex; flex-direction:column; gap:10px; width:100%; max-width:760px; margin:0 auto; box-sizing:border-box;">
+        <a href="Contact Us.dc.html" style="display:flex; align-items:center; justify-content:center; gap:10px; min-height:52px; border-radius:999px; background:#697368; color:#FFFFFF; font-size:15px; font-weight:600;" style-hover="background:#FFFFFF; color:#000000;">Make a Reservation<span>→</span></a>
+        <a href="Membership.dc.html" style="display:flex; align-items:center; justify-content:center; min-height:52px; border-radius:999px; border:1px solid rgba(255,255,255,0.22); color:#FFFFFF; font-size:15px; font-weight:600;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;">Become a Member</a>
+        <div style="display:flex; align-items:center; justify-content:space-between; gap:12px; padding-top:12px;">
+          <button onClick="{{ toggleTheme }}" style="display:inline-flex; align-items:center; gap:10px; height:44px; padding:0 16px; border-radius:999px; border:1px solid rgba(255,255,255,0.22); background:transparent; color:#FFFFFF; font-family:inherit; font-size:14px; font-weight:600; cursor:pointer;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:block;"><path d="{{ themeIcon }}"></path></svg>{{ themeLabel }}</button>
+          <a href="tel:+15513551200" style="font-size:14px; font-weight:600; color:#FFFFFF;" style-hover="color:#FFFFFF; opacity:0.6;">(551) 355-1200</a>
+        </div>
+        <div style="display:flex; align-items:center; gap:8px; padding-top:6px;"><a href="https://www.instagram.com/bakerhealth_/" target="_blank" rel="noopener" aria-label="Baker Health on Instagram" style="width:36px; height:36px; border-radius:50%; border:1px solid rgba(255,255,255,0.2); display:flex; align-items:center; justify-content:center; color:#FFFFFF; flex-shrink:0;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg></a><a href="https://www.facebook.com/BakerHealthHQ/" target="_blank" rel="noopener" aria-label="Baker Health on Facebook" style="width:36px; height:36px; border-radius:50%; border:1px solid rgba(255,255,255,0.2); display:flex; align-items:center; justify-content:center; color:#FFFFFF; flex-shrink:0;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 21v-8h3l.5-3.5H14V7.6c0-1 .3-1.7 1.8-1.7h1.8V2.8A24 24 0 0 0 15 2.6c-2.6 0-4.4 1.6-4.4 4.5v2.4H7.6V13h3v8"></path></svg></a><a href="https://www.youtube.com/@BakerHealth" target="_blank" rel="noopener" aria-label="Baker Health on YouTube" style="width:36px; height:36px; border-radius:50%; border:1px solid rgba(255,255,255,0.2); display:flex; align-items:center; justify-content:center; color:#FFFFFF; flex-shrink:0;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"></rect><path d="M10 9.2v5.6l5-2.8z" fill="currentColor" stroke="none"></path></svg></a><a href="https://www.linkedin.com/company/baker-health/" target="_blank" rel="noopener" aria-label="Baker Health on LinkedIn" style="width:36px; height:36px; border-radius:50%; border:1px solid rgba(255,255,255,0.2); display:flex; align-items:center; justify-content:center; color:#FFFFFF; flex-shrink:0;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M7.5 10v6.5M7.5 7.3v.2M11 16.5V10m0 3c0-2 1.2-3 2.6-3s2.4.9 2.4 2.9v3.6"></path></svg></a></div>
+      </div>
+    </div>
+  </sc-if>
+
+<sc-if value="{{ isOpen }}" hint-placeholder-val="{{ false }}">
+    <div style="border-top:1px solid rgba(255,255,255,0.1); background:transparent;">
+      <div style="max-width:1440px; margin:0 auto; padding:34px 24px 40px; display:grid; grid-template-columns:0.8fr 2.6fr; gap:56px;">
+        <div>
+          <div style="display:flex; align-items:center; gap:11px; font-size:11.5px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#906F54;">
+            <span style="width:26px; height:1px; background:#906F54; display:block;"></span>
+            {{ panelKicker }}
+          </div>
+          <div style="font-size:30px; font-weight:600; letter-spacing:-0.035em; line-height:1.1; margin-top:16px; color:#FFFFFF;">{{ panelTitle }}</div>
+          <div style="font-size:14.5px; line-height:1.55; color:#8B8B8B; margin-top:12px; max-width:30ch; text-wrap:pretty;">{{ panelBlurb }}</div>
+          <div style="display:flex; flex-wrap:wrap; align-items:center; gap:10px; margin-top:24px;">
+            <a href="Membership.dc.html" style="display:inline-flex; align-items:center; gap:9px; padding:11px 20px; border-radius:999px; background:#697368; color:#FFFFFF; font-size:13.5px; font-weight:600; white-space:nowrap; text-decoration:none;" style-hover="background:#FFFFFF; color:#000000;">Become a Member<span>→</span></a>
+          </div>
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(3, minmax(0, 1fr)); gap:32px;">
+          <sc-for list="{{ columns }}" as="col" hint-placeholder-count="3">
+            <div>
+              <div style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#906F54; padding-bottom:10px; border-bottom:1px solid #262626;">{{ col.label }}</div>
+              <sc-for list="{{ col.links }}" as="link" hint-placeholder-count="5">
+                <a href="{{ link.href }}" style="display:flex; align-items:center; justify-content:space-between; gap:12px; padding:10px 0; font-size:15px; font-weight:500; color:#ACABAB; border-bottom:1px solid #141414;" style-hover="color:#906F54;">
+                  <span style="display:flex; align-items:center; gap:9px; min-width:0;">
+                    <sc-if value="{{ link.current }}" hint-placeholder-val="{{ false }}"><span style="width:5px; height:5px; border-radius:50%; background:#697368; display:block; flex-shrink:0;"></span></sc-if>
+                    {{ link.name }}
+                  </span>
+                  <span style="font-size:13px; color:#4A4A4A;">→</span>
+                </a>
+              </sc-for>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      <sc-if value="{{ hasMore }}" hint-placeholder-val="{{ false }}">
+        <div style="max-width:1440px; margin:0 auto; padding:0 24px 34px; display:flex; justify-content:flex-end;">
+          <button onClick="{{ toggleMore }}" style="display:flex; align-items:center; gap:9px; background:transparent; border:1px solid #333333; border-radius:999px; padding:11px 20px; cursor:pointer; font-family:'Instrument Sans', Helvetica, Arial, sans-serif; font-size:13.5px; font-weight:600; color:#ACABAB; white-space:nowrap;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;">
+            {{ moreLabel }}
+            <svg width="10" height="7" viewBox="0 0 10 6" fill="none" style="flex-shrink:0;"><path d="M1 1l4 4 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </sc-if>
+    </div>
+  </sc-if>
+</div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:460},&quot;active&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;home&quot;,&quot;services&quot;,&quot;locations&quot;,&quot;doctors&quot;,&quot;membership&quot;,&quot;about&quot;],&quot;default&quot;:&quot;home&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;current&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+const P = {
+  services: {
+    kicker: "Care & Programs",
+    title: "Everything under one roof.",
+    blurb: "Primary, pediatric and geriatric medicine, mental health, nutrition and the Baker Studio — all in one membership.",
+    cta: "See all services",
+    href: "Primary Care Service.dc.html",
+    columns: [
+      { label: "Medical", links: [
+        ["Primary Care", "Primary Care Service.dc.html"],
+        ["Pediatric Care", "Pediatric Care Service.dc.html"],
+        ["Geriatric Care", "Primary Care Service.dc.html"],
+        ["Mental Health", "Primary Care Service.dc.html"],
+        ["Holistic Care", "Primary Care Service.dc.html"]
+      ]},
+      { label: "Programs", links: [
+        ["Women's Hormone Replacement Therapy", "Womens HRT Page v2.dc.html"],
+        ["Weight Loss Program", "Weight Loss Service.dc.html"],
+        ["Nutrition", "Primary Care Service.dc.html"],
+        ["Workplace Wellness", "Workplace Wellness.dc.html"]
+      ]},
+      { label: "Wellness", links: [
+        ["Vitamin Infusions", "Primary Care Service.dc.html"],
+        ["Red Light Therapy", "Primary Care Service.dc.html"]
+      ]}
+    ]
+  },
+  locations: {
+    kicker: "Eight offices",
+    title: "New York & New Jersey.",
+    blurb: "Same-day reservations, onsite labs, and the same standard of care at every office, 365 days a year.",
+    cta: "Manhattan flagship",
+    href: "Location page final design.dc.html",
+    columns: [
+      { label: "New York", links: [
+        ["Manhattan", "Location page final design.dc.html"],
+        ["Williamsburg", "Location page final design.dc.html"],
+        ["Brighton Beach", "Location page final design.dc.html"]
+      ]},
+      { label: "New Jersey", links: [
+        ["Clifton", "Location page final design.dc.html"],
+        ["Edgewater", "Location page final design.dc.html"],
+        ["Moonachie", "Location page final design.dc.html"],
+        ["Paramus", "Location page final design.dc.html"],
+        ["Hoboken", "Location page final design.dc.html"]
+      ]},
+      { label: "Also available", links: [
+        ["Virtual care, 24/7", "Homepage.dc.html"],
+        ["Onsite lab testing", "Primary Care Service.dc.html"],
+        ["Baker Studio", "Primary Care Service.dc.html"]
+      ]}
+    ]
+  },
+  doctors: {
+    kicker: "The care team",
+    title: "Doctors who answer.",
+    blurb: "Board-certified physicians across adult, pediatric and holistic medicine — reachable by text, day or night.",
+    cta: "Meet the founder",
+    href: "Dr Zeyad Baker.dc.html",
+    columns: [
+      { label: "Leadership", links: [
+        ["Dr. Zeyad Baker", "Dr Zeyad Baker.dc.html"],
+        ["Dr. Iyad Baker", "Dr. Iyad Baker.dc.html"]
+      ]}
+    ]
+  },
+  about: {
+    kicker: "Baker Health",
+    title: "Excellence made personal.",
+    blurb: "Built by a family of physicians who stepped away mid-career to design the practice they wanted for their own families.",
+    cta: "Read our story",
+    href: "Our Story.dc.html",
+    columns: [
+      { label: "Company", links: [
+        ["Our Story", "Our Story.dc.html"],
+        ["Membership", "Membership.dc.html"],
+        ["In The Press", "In The Press.dc.html"],
+        ["Careers", "Careers.dc.html"]
+      ]},
+      { label: "For Business", links: [
+        ["Workplace Wellness", "Workplace Wellness.dc.html"],
+        ["Employer Plans", "Workplace Wellness.dc.html"],
+        ["Contact Sales", "Contact Us.dc.html"]
+      ]},
+      { label: "Get in touch", links: [
+        ["Contact Us", "Contact Us.dc.html"],
+        ["Make a Reservation", "Membership.dc.html"],
+        ["The Baker Health App", "Homepage.dc.html"]
+      ]}
+    ]
+  }
+};
+
+class Component extends DCLogic {
+  state = { open: null, more: false, theme: "light", mobile: false, menu: false, mSection: null, menuSec: 0, wideMenu: true, tall: true };
+  navRef = React.createRef();
+  drawerRef = React.createRef();
+
+  componentDidMount() {
+    let saved = null;
+    try { saved = window.localStorage.getItem("bh-theme"); } catch (e) {}
+    const current = document.documentElement.getAttribute("data-bh-theme");
+    this.setState({ theme: current || saved || "light" });
+    this.onTheme = (e) => { if (e.detail && e.detail !== this.state.theme) this.setState({ theme: e.detail }); };
+    window.addEventListener("bh-theme", this.onTheme);
+    this.away = (e) => {
+      const inDrawer = this.drawerRef.current && this.drawerRef.current.contains(e.target);
+      if ((this.state.open || (this.state.menu && !this.state.mobile)) && this.navRef.current && !this.navRef.current.contains(e.target) && !inDrawer) {
+        this.setState({ open: null, menu: false });
+      }
+    };
+    document.addEventListener("mousedown", this.away);
+    this.onResize = () => {
+      const m = window.innerWidth < 960, w = window.innerWidth >= 1100, t = window.innerHeight >= 700;
+      if (m !== this.state.mobile || w !== this.state.wideMenu || t !== this.state.tall) this.setState({ mobile: m, wideMenu: w, tall: t, open: null });
+    };
+    this.onResize();
+    window.addEventListener("resize", this.onResize);
+    this.onKey = (e) => { if (e.key === "Escape" && this.state.menu) this.setState({ menu: false, mSection: null }); };
+    document.addEventListener("keydown", this.onKey);
+    this.syncOpenFlag();
+  }
+
+  componentDidUpdate() {
+    this.syncOpenFlag();
+  }
+
+  syncOpenFlag() {
+    const root = document.documentElement;
+    if (this.state.open || this.state.menu) root.setAttribute("data-nav-open", "1");
+    else root.removeAttribute("data-nav-open");
+    document.body.style.overflow = this.state.menu ? "hidden" : "";
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener("bh-theme", this.onTheme);
+    window.removeEventListener("resize", this.onResize);
+    document.removeEventListener("keydown", this.onKey);
+    document.body.style.overflow = "";
+    document.removeEventListener("mousedown", this.away);
+    document.documentElement.removeAttribute("data-nav-open");
+  }
+
+  open(key) {
+    if (this.state.mobile || this.state.menu) return;
+    if (this.state.open !== key) this.setState({ open: key, more: false });
+  }
+
+  toggle(key) {
+    this.setState(s => ({ open: s.open === key ? null : key, more: false }));
+  }
+
+  renderVals() {
+    const active = this.props.active || "home";
+    const open = this.state.open;
+    const panel = open && !this.state.mobile ? P[open] : null;
+    const mobile = this.state.mobile, menu = this.state.menu;
+    const here = this.props.current || "";
+    const hi = open || active;
+    const dark = this.state.theme === "dark";
+    const M = { bg: "#000000", ink: "#FFFFFF", link: "#E6E4E0", line: "rgba(255,255,255,0.14)", soft: "rgba(255,255,255,0.62)" };
+
+    return {
+      navRef: this.navRef,
+      megaBg: M.bg, megaInk: M.ink, megaLine: M.line, megaSoft: M.soft,
+      mobile, desktop: !mobile, menuOpen: menu, menuMobile: menu && mobile, menuDesktop: menu && !mobile, showBurger: true,
+      menuWide: menu && this.state.wideMenu, menuNarrow: menu && !this.state.wideMenu,
+      navTop: menu ? "0px" : "12px", navSide: menu ? "0px" : "clamp(10px, 2vw, 24px)", navBottom: menu ? "0px" : "auto",
+      navMax: menu ? "100vw" : "1400px", navRadius: menu ? "0px" : "20px", navBorder: menu ? "transparent" : "rgba(255,255,255,0.12)",
+      ...(() => {
+        const ren = { "Women's Hormone Replacement Therapy": "Hormone Replacement Therapy", "Weight Loss Program": "Weight Loss" };
+        const STUDIOS = { "Edgewater": "edgewater", "Paramus": "paramus", "Moonachie": "moonachie", "Williamsburg": "williamsburg", "Brighton Beach": "brighton-beach" };
+        const toLink = (l, j, loc) => { const cur = l[1] === here && here !== "Homepage.dc.html"; const st = loc && STUDIOS[l[0]]; return { studio: !!st, btnLabel: st ? "Baker Studio at " + l[0] : "", btnHref: st ? (({ "edgewater": "Baker Studio Edgewater.dc.html" })[st] || "[studio-page-URL]") + "?source=locations-menu&studio=" + st : "", name: ren[l[0]] || l[0], href: l[1], current: cur, underline: cur ? "#697368" : "rgba(255,255,255,0.28)", color: cur ? "#FFFFFF" : "rgba(255,255,255,0.74)", delay: (0.04 + Math.min(j, 14) * 0.018).toFixed(3) + "s" }; };
+        const col = (k, re) => (P[k].columns.find(c => re.test(c.label)) || { links: [] }).links;
+        const chunk = (arr, n) => { const size = Math.ceil(arr.length / n); return Array.from({ length: n }, (_, i) => arr.slice(i * size, (i + 1) * size)).filter(a => a.length); };
+        const dedupe = (arr) => arr.filter((l, i) => arr.findIndex(x => x[1] === l[1]) === i);
+        const lead = col("doctors", /leader/i);
+        const primary = dedupe([...lead.filter(l => !/zeyad/i.test(l[0])), ...col("doctors", /primary/i)]);
+        const pediatric = dedupe([...lead.filter(l => /zeyad/i.test(l[0])), ...col("doctors", /pediatric/i)]);
+        const svc = P.services.columns;
+        const about = [["Our Story", "Our Story.dc.html"], ["Membership", "Membership.dc.html"], ["Workplace Wellness", "Workplace Wellness.dc.html"], ["In The Press", "In The Press.dc.html"], ["Careers", "Careers.dc.html"], ["Contact Us", "Contact Us.dc.html"]];
+        const S = [
+          { label: "Services", href: "", cta: "", meta: svc.reduce((n, c) => n + c.links.length, 0) + " services", groups: svc.map(c => ({ label: c.label, links: c.links })),
+            feat: { eyebrow: "Membership", title: "Become a Member for just $17 a month.", href: "Membership.dc.html", img: "photos/unified/exam-room.png" } },
+          { label: "Baker Studio", href: "", cta: "", meta: "Classes & community", groups: [{ label: "", links: [["Studio Home", "Baker Studio.dc.html"], ["Class Schedule", "[class-schedule-URL]"], ["Events", "Baker Studio Events.dc.html"], ["Virtual Classes", "Baker Studio.dc.html#virtual-classes"]] }],
+            btn: { label: "Begin Your Complimentary Month", href: "[sign-up-form-URL]?source=menu&studio=unselected" },
+            feat: { eyebrow: "Baker Studio", title: "Yoga, Pilates, meditation and more, in the same place as your doctor.", href: "Baker Studio.dc.html", img: "photos/unified/studio-yoga.png" } },
+          { label: "Locations", loc: true, href: "Homepage.dc.html", cta: "All locations", meta: "8 locations", groups: P.locations.columns.filter(c => !/also/i.test(c.label)).map(c => ({ label: c.label, links: c.links })),
+            feat: { eyebrow: "8 locations", title: "New York & New Jersey, open 365 days a year.", href: "Homepage.dc.html", img: "photos/unified/exterior-ny.png" } },
+          { label: "Primary doctors", href: "Primary Care Service.dc.html", cta: "Primary care", meta: primary.length + " doctors", groups: chunk(primary, 3).map(links => ({ label: "", links })), flat: primary,
+            feat: { eyebrow: "Same day reservations", title: "See your doctor today, in person or virtually.", href: "Contact Us.dc.html", img: "photos/unified/clinic-wide.png" } },
+          { label: "Pediatric doctors", href: "Pediatric Care Service.dc.html", cta: "Pediatric care", meta: pediatric.length + " doctors", groups: chunk(pediatric, 2).map(links => ({ label: "", links })), flat: pediatric,
+            feat: { eyebrow: "Pediatric care", title: "Care for every stage of childhood.", href: "Pediatric Care Service.dc.html", img: "photos/unified/hero-nowait.png" } },
+          { label: "About", href: "Our Story.dc.html", cta: "Our story", meta: "Baker Health", groups: chunk(about, 2).map(links => ({ label: "", links })), flat: about,
+            feat: { eyebrow: "Our story", title: "Healthcare, reimagined.", href: "Our Story.dc.html", img: "photos/unified/hrt-reception.png" } }
+        ];
+        const ai = Math.min(this.state.menuSec, S.length - 1);
+        const num = (i) => String(i + 1).padStart(2, "0");
+        return {
+          showFeature: this.state.tall !== false,
+          drawerSections: S.map((s, i) => ({ num: num(i), label: s.label, select: () => { if (this.state.menuSec !== i) this.setState({ menuSec: i }); }, color: i === ai ? "#FFFFFF" : "rgba(255,255,255,0.4)", numColor: i === ai ? "rgba(255,255,255,0.7)" : "rgba(255,255,255,0.3)", arrow: i === ai ? 1 : 0, shift: i === ai ? "0px" : "-10px", delay: (0.06 + i * 0.05).toFixed(2) + "s" })),
+          panes: S.map((s, i) => {
+            let j = 0;
+            const cols = s.groups.map(g => ({ label: g.label, hasLabel: !!g.label, links: g.links.map(l => toLink(l, j++, s.loc)) }));
+            const mcols = s.flat ? [{ label: "", hasLabel: false, links: s.flat.map((l, x) => toLink(l, x)) }] : cols;
+            const open = this.state.mSection === i;
+            return { hasBtn: !!s.btn, btnLabel: s.btn ? s.btn.label : "", btnHref: s.btn ? s.btn.href : "", num: num(i), label: s.label, on: i === ai, meta: s.meta, href: s.href, cta: s.cta, hasCta: !!s.cta, cols, mcols, feat: s.feat, open, sign: open ? "\u2212" : "+", delay: (0.06 + i * 0.05).toFixed(2) + "s", toggle: () => this.setState(st => ({ mSection: st.mSection === i ? null : i })) };
+          })
+        };
+      })(),
+      themePad: mobile ? "0" : "0 14px",
+      menuLabel: menu ? "Close menu" : "Open menu",
+      themeIcon: this.state.theme === "dark" ? "M12 3v2M12 19v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M3 12h2M19 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z" : "M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z",
+      menuBg: menu ? "#FFFFFF" : "transparent", menuFg: menu ? "#000000" : "#FFFFFF",
+      menuTop: menu ? "M4 4l10 10" : "M3 4.5h12", menuMid: "M3 9h12", menuMidOpacity: menu ? 0 : 1, menuBottom: menu ? "M14 4L4 14" : "M3 13.5h12",
+      toggleMenu: () => this.setState(s => ({ menu: !s.menu, open: null })),
+      closeMenu: () => this.setState({ menu: false, mSection: null }),
+      mSections: [["services", "Services"], ["locations", "Locations"], ["doctors", "Doctors"], ["about", "About"]].map(([key, label]) => {
+        const isOpenSec = this.state.mSection === key;
+        return {
+          label, open: isOpenSec, sign: isOpenSec ? "\u2212" : "+", current: active === key,
+          toggle: () => this.setState(s => ({ mSection: s.mSection === key ? null : key })),
+          columns: P[key].columns.map(c => ({ label: c.label, links: c.links.map(l => ({ name: l[0], href: l[1], color: l[1] === here ? M.ink : M.link })) }))
+        };
+      }),
+      themeLabel: this.state.theme === "dark" ? "Light mode" : "Dark mode",
+      toggleTheme: () => {
+        const next = this.state.theme === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-bh-theme", next);
+        try { window.localStorage.setItem("bh-theme", next); } catch (e) {}
+        this.setState({ theme: next });
+        window.dispatchEvent(new CustomEvent("bh-theme", { detail: next }));
+      },
+      onServices: active === "services",
+      onLocations: active === "locations",
+      onDoctors: active === "doctors",
+      onMembership: active === "membership",
+      onAbout: active === "about",
+      bgServices: hi === "services" ? "#FFFFFF" : "transparent",
+      fgServices: hi === "services" ? "#000000" : (active === "services" ? "#FFFFFF" : "#E4E3E0"),
+      bgLocations: hi === "locations" ? "#FFFFFF" : "transparent",
+      fgLocations: hi === "locations" ? "#000000" : (active === "locations" ? "#FFFFFF" : "#E4E3E0"),
+      bgDoctors: hi === "doctors" ? "#FFFFFF" : "transparent",
+      fgDoctors: hi === "doctors" ? "#000000" : (active === "doctors" ? "#FFFFFF" : "#E4E3E0"),
+      bgAbout: hi === "about" ? "#FFFFFF" : "transparent",
+      fgAbout: hi === "about" ? "#000000" : (active === "about" ? "#FFFFFF" : "#E4E3E0"),
+      toggleServices: () => this.toggle("services"),
+      toggleLocations: () => this.toggle("locations"),
+      toggleDoctors: () => this.toggle("doctors"),
+      toggleAbout: () => this.toggle("about"),
+      overServices: () => this.open("services"),
+      overLocations: () => this.open("locations"),
+      overDoctors: () => this.open("doctors"),
+      overAbout: () => this.open("about"),
+      leave: () => this.setState({ open: null, more: false }),
+      isOpen: !!panel,
+      panelKicker: panel ? panel.kicker : "",
+      panelTitle: panel ? panel.title : "",
+      panelBlurb: panel ? panel.blurb : "",
+      panelCta: panel ? panel.cta : "",
+      panelHref: panel ? panel.href : "#",
+      hasMore: !!panel && panel.columns.some(c => c.links.length > 5),
+      moreLabel: this.state.more
+        ? "Show less"
+        : "Show all " + (panel ? panel.columns.reduce((n, c) => n + c.links.length, 0) : 0),
+      toggleMore: () => this.setState(s => ({ more: !s.more })),
+      columns: panel
+        ? panel.columns.map(c => ({
+            label: c.label,
+            links: (this.state.more ? c.links : c.links.slice(0, 5))
+              .map(l => ({ name: l[0], href: l[1], current: l[1] === here }))
+          }))
+        : []
+    };
+  }
+}
+
+</script>
+</body>
+</html>

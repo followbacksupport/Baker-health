@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Baker Health | Locations in New York and New Jersey</title>
+<meta name="description" content="Baker Health primary and pediatric care locations in Manhattan, Williamsburg, Brighton Beach, Edgewater, Paramus, Moonachie, Clifton and Hoboken.">
+<meta property="og:title" content="Baker Health · Excellence made personal">
+<meta property="og:description" content="Concierge primary and pediatric care for under $17 a month, at 8 locations across New York and New Jersey.">
+<meta property="og:image" content="photos/unified/paramus-1.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="f/91c0d8f3e1.css" rel="stylesheet">
+<style>
+  html, body { margin:0; padding:0; background:#000000; }
+  * { box-sizing:border-box; }
+  a { color:inherit; text-decoration:none; }
+  a:hover { color:inherit; }
+  ::selection { background:#697368; color:#FFFFFF; }
+  @keyframes bh-pan { from { transform:scale(1.04) translate(1.5%, 0); } to { transform:scale(1.12) translate(-1.5%, -2%); } }
+  @keyframes bh-kb { from { transform:scale(1.02); } to { transform:scale(1.12) translate(-2%, -1%); } }
+  @keyframes bh-breathe { 0%, 100% { transform:scale(0.82); opacity:0.35; } 50% { transform:scale(1); opacity:0.9; } }
+  @keyframes bh-draw { from { stroke-dashoffset:1200; } to { stroke-dashoffset:0; } }
+  @keyframes bh-drop { 0% { transform:translateY(0); opacity:0; } 15% { opacity:1; } 85% { opacity:1; } 100% { transform:translateY(70px); opacity:0; } }
+  @keyframes bh-glow { 0%, 100% { opacity:0.45; transform:translate(-50%, -50%) scale(0.92); } 50% { opacity:0.85; transform:translate(-50%, -50%) scale(1.05); } }
+  @keyframes bh-marquee { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+  @keyframes bh-in { 0%, 6% { opacity:0; transform:translateY(10px); } 16%, 92% { opacity:1; transform:translateY(0); } 100% { opacity:0; transform:translateY(-6px); } }
+  @keyframes bh-typing { 0%, 100% { opacity:0.25; transform:translateY(0); } 50% { opacity:1; transform:translateY(-2px); } }
+  @keyframes bh-grow { 0% { transform:scaleY(0.06); } 55%, 100% { transform:scaleY(1); } }
+  @keyframes bh-ring { 0% { stroke-dashoffset:151; } 60%, 100% { stroke-dashoffset:41; } }
+  @keyframes bh-sweep { 0% { transform:translateY(-100%); } 100% { transform:translateY(320%); } }
+  @keyframes bh-pulse { 0%, 100% { opacity:0.45; } 50% { opacity:1; } }
+  @keyframes bh-strip { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+  @keyframes bh-dot { 0%, 80%, 100% { opacity:0.3; transform:translateY(0); } 40% { opacity:1; transform:translateY(-3px); } }
+  @keyframes bh-drift { 0% { transform:translate3d(0,0,0); } 50% { transform:translate3d(-14px,-10px,0); } 100% { transform:translate3d(0,0,0); } }
+  @keyframes bh-fill { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+  @keyframes bh-up { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes bh-dropin { from { opacity:0; transform:translateY(-22px) scale(0.5); } to { opacity:1; transform:translateY(0) scale(1); } }
+  @keyframes bh-spin { from { opacity:0; transform:rotate(-10deg) scale(0.8); } to { opacity:1; transform:rotate(0) scale(1); } }
+  @keyframes bh-slide-l { from { opacity:0; transform:translateX(-36px); } to { opacity:1; transform:translateX(0); } }
+  @keyframes bh-slide-r { from { opacity:0; transform:translateX(36px); } to { opacity:1; transform:translateX(0); } }
+  @keyframes bh-pop { 0% { opacity:0; transform:scale(0.6); } 70% { opacity:1; transform:scale(1.06); } 100% { opacity:1; transform:scale(1); } }
+  @keyframes bh-roll { from { transform:translateY(0); } to { transform:translateY(-10em); } }
+  @keyframes bh-rise { from { transform:translateY(0); } to { transform:translateY(-50%); } }
+  @keyframes bh-rotate { to { transform:rotate(360deg); } }
+  @keyframes bh-swing { 0%, 100% { transform:rotate(-2.2deg); } 50% { transform:rotate(2.2deg); } }
+  :root {
+    --bh-bg:#F4F3F1; --bh-surface:#FFFFFF; --bh-panel:#000000;
+    --bh-ink:#000000; --bh-ink-mid:#4A4A4A; --bh-ink-soft:#6B6B6B; --bh-ink-faint:#8B8B8B;
+    --bh-line:#D8D6D2; --bh-ph-a:#E2E0DC; --bh-ph-b:#ECEAE6;
+    --bh-hover-bg:#000000; --bh-hover-ink:#FFFFFF;
+    --bh-hero-bg:var(--bh-bg); --bh-hero-ink:#000000; --bh-hero-sub:#4A4A4A; --bh-hero-muted:#8B8B8B; --bh-hero-line:rgba(0,0,0,0.12); --bh-hero-border:rgba(0,0,0,0.25); --bh-hero-hover-bg:#000000; --bh-hero-hover-ink:#FFFFFF;
+    --bh-logo-ink:block; --bh-logo-pale:none;
+  }
+  [data-bh-theme="dark"] {
+    --bh-bg:#0F100F; --bh-surface:#191B19; --bh-panel:#050605;
+    --bh-ink:#EFEEEA; --bh-ink-mid:#B8B8B2; --bh-ink-soft:#A5A5A0; --bh-ink-faint:#8A8A85;
+    --bh-line:#2C2E2C; --bh-ph-a:#202220; --bh-ph-b:#191B19;
+    --bh-hover-bg:#F4F3F1; --bh-hover-ink:#0F100F;
+    --bh-hero-bg:#0B0B0B; --bh-hero-ink:#FFFFFF; --bh-hero-sub:#DCDCDA; --bh-hero-muted:#8B8B8B; --bh-hero-line:rgba(255,255,255,0.14); --bh-hero-border:rgba(255,255,255,0.3); --bh-hero-hover-bg:#FFFFFF; --bh-hero-hover-ink:#000000;
+    --bh-logo-ink:none; --bh-logo-pale:block;
+  }
+  html, [data-bh-theme] { color-scheme:light dark; }
+
+  @keyframes bhm-draw { 0% { stroke-dashoffset:100; opacity:1; } 55%, 88% { stroke-dashoffset:0; opacity:1; } 100% { stroke-dashoffset:0; opacity:0; } }
+  @keyframes bhm-beat { 0%, 50% { opacity:0; transform:scale(0.4); } 58% { opacity:1; transform:scale(1.4); } 70%, 88% { opacity:1; transform:scale(1); } 100% { opacity:0; transform:scale(1); } }
+  @keyframes bhm-pop { 0%, 6% { opacity:0; transform:scale(0.5); } 18%, 88% { opacity:1; transform:scale(1); } 100% { opacity:0; transform:scale(1); } }
+  @keyframes bhm-late { 0%, 38% { opacity:0; transform:scale(0.6); } 48%, 88% { opacity:1; transform:scale(1); } 100% { opacity:0; transform:scale(1); } }
+  @keyframes bhm-dot { 0%, 80%, 100% { opacity:0.3; transform:translateY(0); } 40% { opacity:1; transform:translateY(-3px); } }
+  @keyframes bhm-bar { 0% { transform:scaleY(0.12); } 40%, 85% { transform:scaleY(1); } 100% { transform:scaleY(0.12); } }
+  @keyframes bhm-spin { 0% { transform:rotate(-300deg); } 55%, 100% { transform:rotate(0deg); } }
+  @keyframes bhm-breathe { 0%, 100% { transform:scale(0.72); opacity:0.3; } 50% { transform:scale(1); opacity:1; } }
+  @keyframes bhm-pin { 0%, 50% { transform:translateY(-14px); opacity:0; } 64%, 88% { transform:translateY(0); opacity:1; } 100% { opacity:0; } }
+  @keyframes bhm-fall { 0% { transform:translateY(-12px); opacity:0; } 20% { opacity:1; } 80% { transform:translateY(24px); opacity:1; } 100% { transform:translateY(28px); opacity:0; } }
+  @keyframes bhm-line { 0% { transform:scaleX(0); } 40%, 85% { transform:scaleX(1); } 100% { transform:scaleX(0); } }
+  @media (prefers-reduced-motion: reduce) { .bh-motion, .bh-motion * { animation:none !important; stroke-dashoffset:0 !important; opacity:1 !important; transform:none !important; } }
+  @keyframes bh-draw100 { from { stroke-dashoffset:100; } to { stroke-dashoffset:0; } }
+  @keyframes bh-glow-ring { 0% { transform:scale(1); opacity:0.9; } 100% { transform:scale(3.2); opacity:0; } }
+</style>
+</helmet>
+<div style="background:var(--bh-bg); color:var(--bh-ink); font-family:'Instrument Sans', Helvetica, Arial, sans-serif; -webkit-font-smoothing:antialiased; overflow-x:clip;">
+  <dc-import name="SiteNav" active="locations" current="Locations.dc.html" style="position:sticky; top:0; z-index:60;" hint-size="100%,64px"></dc-import>
+
+  <section id="top" data-screen-label="Locations hero" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(32px, 5vw, 80px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px); display:flex; flex-direction:column; gap:clamp(22px, 2.8vw, 36px);">
+      <div style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:20px 40px;">
+        <h1 style="font-size:clamp(52px, 9vw, 148px); font-weight:600; letter-spacing:-0.06em; line-height:0.86; margin:0;">Healthcare <em style="font-style:italic; font-weight:400; color:#906F54;">Reimagined</em></h1>
+        <div style="display:flex; flex-direction:column; align-items:flex-start; gap:16px; max-width:420px; padding-bottom:6px;">
+          <p style="font-size:clamp(16px, 1.3vw, 18px); line-height:1.55; color:var(--bh-ink-soft); margin:0; text-wrap:pretty;">The only practice in New York or New Jersey, you can text your doctor directly and get a reply in minutes, with same-day, no-wait Reservations available 365 days a year. Our onsite lab, free yoga classes, and discounts on vitamin infusions support your health beyond the exam room — all powered by our Baker Health app and delivered by award-winning doctors.</p>
+          <a href="Contact Us.dc.html" style="display:inline-flex; align-items:center; gap:10px; height:54px; padding:0 26px; border-radius:999px; background:#000000; color:#FFFFFF; font-size:15px; font-weight:600;" style-hover="background:#906F54;">Make a Reservation<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+        </div>
+      </div>
+      <div style="display:grid; grid-template-columns:{{ fourCols }}; gap:14px;">
+        <div style="border-radius:26px; background:#697368; color:#FFFFFF; padding:clamp(22px, 2.4vw, 32px); display:flex; flex-direction:column; justify-content:space-between; gap:40px; min-height:220px;">
+          <span style="font-size:clamp(26px, 2.4vw, 36px); font-weight:600; letter-spacing:-0.04em; line-height:1;">Primary Care</span>
+          <span style="font-size:15px; line-height:1.5; color:rgba(255,255,255,0.86); text-wrap:pretty;">World-class doctors who deliver personalized, integrative care focused on prevention.</span>
+        </div>
+        <div style="border-radius:26px; background:#000000; color:#FFFFFF; padding:clamp(22px, 2.4vw, 32px); display:flex; flex-direction:column; justify-content:space-between; gap:40px; min-height:220px;">
+          <span style="font-size:clamp(26px, 2.4vw, 36px); font-weight:600; letter-spacing:-0.04em; line-height:1;">Pediatric Care</span>
+          <span style="font-size:15px; line-height:1.5; color:#ACABAB; text-wrap:pretty;">Award winning Pediatricians who focus on optimal physical and emotional development.</span>
+        </div>
+        <div style="border-radius:26px; background:var(--bh-surface); color:var(--bh-ink); padding:clamp(22px, 2.4vw, 32px); display:flex; flex-direction:column; justify-content:space-between; gap:40px; min-height:220px; border:1px solid var(--bh-line);">
+          <span style="font-size:clamp(26px, 2.4vw, 36px); font-weight:600; letter-spacing:-0.04em; line-height:1;">Holistic Health</span>
+          <span style="font-size:15px; line-height:1.5; color:var(--bh-ink-soft); text-wrap:pretty;">Nutrition, movement, and mental health professionals embedded into your care team.</span>
+        </div>
+        <div style="border-radius:26px; background:#906F54; color:#FFFFFF; padding:clamp(22px, 2.4vw, 32px); display:flex; flex-direction:column; justify-content:space-between; gap:40px; min-height:220px;">
+          <span style="font-size:clamp(26px, 2.4vw, 36px); font-weight:600; letter-spacing:-0.04em; line-height:1;">Technology</span>
+          <span style="font-size:15px; line-height:1.5; color:rgba(255,255,255,0.88); text-wrap:pretty;">The first of its kind healthcare super app that is the centrepiece of your wellness journey.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="locations" data-screen-label="Our locations" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--bh-line); padding-bottom:20px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 24%;"><h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1; text-wrap:balance;">Our <em style="font-style:italic; font-weight:400; color:#906F54;">Locations</em></h2><div style="display:flex; gap:6px; padding:5px; border-radius:999px; background:var(--bh-surface); border:1px solid var(--bh-line);"><button onClick="{{ tabAll }}" style="height:42px; padding:0 20px; border-radius:999px; border:0; cursor:pointer; font-family:inherit; font-size:14px; font-weight:600; background:{{ tabABg }}; color:{{ tabAFg }};">All</button><button onClick="{{ tabNY }}" style="height:42px; padding:0 20px; border-radius:999px; border:0; cursor:pointer; font-family:inherit; font-size:14px; font-weight:600; background:{{ tabNBg }}; color:{{ tabNFg }};">New York</button><button onClick="{{ tabNJ }}" style="height:42px; padding:0 20px; border-radius:999px; border:0; cursor:pointer; font-family:inherit; font-size:14px; font-weight:600; background:{{ tabJBg }}; color:{{ tabJFg }};">New Jersey</button></div></div>
+      <p style="font-size:clamp(16px, 1.3vw, 18px); line-height:1.55; color:var(--bh-ink-soft); margin:24px 0 0; max-width:720px; text-wrap:pretty;">We proudly serve the New York area with locations in Manhattan, Williamsburg, and Brighton Beach and the New Jersey area in Edgewater, Paramus, Moonachie, and Clifton.</p>
+      <div style="display:grid; grid-template-columns:{{ locCols }}; gap:14px; margin-top:clamp(24px, 3vw, 40px);">
+        <sc-for list="{{ locs }}" as="l" hint-placeholder-count="8">
+          <div style="display:flex; flex-direction:column; border-radius:26px; overflow:hidden; background:var(--bh-surface); border:1px solid var(--bh-line); animation:bh-up 0.45s ease-out both;">
+            <a href="{{ l.href }}" style="position:relative; display:block; aspect-ratio:4 / 3; background:#E7E4DF; overflow:hidden;"><img src="{{ l.img }}" alt="{{ l.name }}" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block;"><span style="position:absolute; left:14px; top:14px; display:inline-flex; align-items:center; height:30px; padding:0 12px; border-radius:999px; background:#FFFFFF; color:#000000; font-size:11.5px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase;">{{ l.state }}</span></a>
+            <div style="display:flex; flex-direction:column; gap:14px; padding:clamp(20px, 2vw, 26px); flex:1;">
+              <a href="{{ l.href }}" style="font-size:clamp(24px, 2.2vw, 32px); font-weight:600; letter-spacing:-0.04em; line-height:1;" style-hover="color:#906F54;">{{ l.name }}</a>
+              <p style="margin:0; font-size:15px; line-height:1.55; color:var(--bh-ink-soft); text-wrap:pretty; flex:1;">{{ l.blurb }}</p>
+              <span style="display:flex; flex-direction:column; gap:2px; padding-top:14px; border-top:1px solid var(--bh-line); font-size:14.5px; font-weight:600;"><span>{{ l.addr1 }}</span><span style="color:var(--bh-ink-soft); font-weight:500;">{{ l.addr2 }}</span></span>
+              <span style="display:flex; flex-wrap:wrap; gap:8px;">
+                <a href="{{ l.href }}" style="display:inline-flex; align-items:center; gap:8px; height:42px; padding:0 18px; border-radius:999px; background:#000000; color:#FFFFFF; font-size:13.5px; font-weight:600;" style-hover="background:#906F54;">View location<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+                <a href="{{ l.tel }}" style="display:inline-flex; align-items:center; height:42px; padding:0 18px; border-radius:999px; border:1px solid var(--bh-line); font-size:13.5px; font-weight:600;" style-hover="border-color:#906F54;">{{ l.phone }}</a>
+              </span>
+            </div>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="why" data-screen-label="Why members choose" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--bh-line); padding-bottom:20px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 24%;"><h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1; text-wrap:balance;">Why Members Choose <em style="font-style:italic; font-weight:400; color:#906F54;">Baker Health</em></h2><a href="Membership.dc.html" style="display:inline-flex; align-items:center; gap:10px; height:48px; padding:0 22px; border-radius:999px; background:#000000; color:#FFFFFF; font-size:14.5px; font-weight:600;" style-hover="background:#906F54;">Become a Member<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a></div>
+      <p style="font-size:clamp(16px, 1.3vw, 18px); line-height:1.55; color:var(--bh-ink-soft); margin:24px 0 0; max-width:720px; text-wrap:pretty;">All for under $17/month: a holistic model uniting primary care, technology, &amp; hospitality to deliver a singular wellness experience.</p>
+      <div style="display:grid; grid-template-columns:{{ twoCols }}; column-gap:clamp(28px, 4vw, 64px); margin-top:clamp(8px, 1.4vw, 16px);">
+        <div style="display:grid; grid-template-columns:44px minmax(0, 1fr); gap:16px; align-items:baseline; padding:22px 0; border-bottom:1px solid var(--bh-line);"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">01</span><span style="font-size:clamp(22px, 2.1vw, 30px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">Adult &amp; Pediatric Care</span></div>
+        <div style="display:grid; grid-template-columns:44px minmax(0, 1fr); gap:16px; align-items:baseline; padding:22px 0; border-bottom:1px solid var(--bh-line);"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">02</span><span style="font-size:clamp(22px, 2.1vw, 30px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">24/7 Doctor Chat</span></div>
+        <div style="display:grid; grid-template-columns:44px minmax(0, 1fr); gap:16px; align-items:baseline; padding:22px 0; border-bottom:1px solid var(--bh-line);"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">03</span><span style="font-size:clamp(22px, 2.1vw, 30px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">No Wait Times</span></div>
+        <div style="display:grid; grid-template-columns:44px minmax(0, 1fr); gap:16px; align-items:baseline; padding:22px 0; border-bottom:1px solid var(--bh-line);"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">04</span><span style="font-size:clamp(22px, 2.1vw, 30px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">On-Site Testing</span></div>
+        <div style="display:grid; grid-template-columns:44px minmax(0, 1fr); gap:16px; align-items:baseline; padding:22px 0; border-bottom:1px solid var(--bh-line);"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">05</span><span style="font-size:clamp(22px, 2.1vw, 30px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">Free Yoga &amp; Pilates Classes</span></div>
+        <div style="display:grid; grid-template-columns:44px minmax(0, 1fr); gap:16px; align-items:baseline; padding:22px 0; border-bottom:1px solid var(--bh-line);"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">06</span><span style="font-size:clamp(22px, 2.1vw, 30px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">Nutrition</span></div>
+        <div style="display:grid; grid-template-columns:44px minmax(0, 1fr); gap:16px; align-items:baseline; padding:22px 0; border-bottom:1px solid var(--bh-line);"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">07</span><span style="font-size:clamp(22px, 2.1vw, 30px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">Mental Wellness</span></div>
+        <div style="display:grid; grid-template-columns:44px minmax(0, 1fr); gap:16px; align-items:baseline; padding:22px 0; border-bottom:1px solid var(--bh-line);"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">08</span><span style="font-size:clamp(22px, 2.1vw, 30px); font-weight:600; letter-spacing:-0.035em; line-height:1.05;">Fitness Assessment</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--bh-line); padding-bottom:20px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 24%;"><h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1; text-wrap:balance;">Questions, <em style="font-style:italic; font-weight:400; color:#906F54;">answered.</em></h2><span aria-hidden="true" style="display:flex; align-items:center; color:var(--bh-ink);"><svg class="bh-motion" aria-hidden="true" width="38" height="38" viewBox="0 0 48 48" fill="none" style="display:block; flex-shrink:0; overflow:visible;"><circle cx="24" cy="24" r="21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></circle><path d="M24 6 V9" stroke="#906F54" stroke-width="2.4" stroke-linecap="round"></path><path d="M24 24 V10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" style="transform-box:view-box; transform-origin:24px 24px; animation:bhm-spin 3.6s cubic-bezier(.2,.8,.2,1) infinite;"></path><circle cx="24" cy="24" r="3" fill="#906F54"></circle></svg></span></div>
+      <div style="display:flex; flex-direction:column; margin-top:8px;">
+        <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="8">
+          <div style="border-bottom:1px solid var(--bh-line);">
+            <button onClick="{{ f.toggle }}" aria-expanded="{{ f.open }}" style="width:100%; display:grid; grid-template-columns:40px minmax(0, 1fr) 40px; gap:16px; align-items:center; padding:24px 0; background:transparent; border:0; cursor:pointer; font-family:inherit; color:var(--bh-ink); text-align:left;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">{{ f.num }}</span><span style="font-size:clamp(18px, 1.7vw, 24px); font-weight:600; letter-spacing:-0.025em; line-height:1.2;">{{ f.q }}</span><span style="width:40px; height:40px; border-radius:50%; border:1px solid var(--bh-line); display:flex; align-items:center; justify-content:center; font-size:18px;">{{ f.sign }}</span></button>
+            <sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}"><p style="margin:0; padding:0 56px 26px 56px; font-size:16.5px; line-height:1.6; color:var(--bh-ink-soft); max-width:72ch; text-wrap:pretty;">{{ f.a }}</p></sc-if>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+  </section>
+
+  <section id="book" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 clamp(64px, 7vw, 112px);">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="position:relative; border-radius:26px; overflow:hidden; min-height:clamp(380px, 40vw, 520px); background:#000000; color:#FFFFFF; display:flex; align-items:flex-end;">
+        <span style="position:absolute; inset:-5%; background-image:url('photos/unified/manhattan-2.png'); background-size:cover; background-position:center; display:block; animation:bh-pan 24s ease-in-out infinite alternate;"></span><span style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(244,243,241,0) 55%, rgba(0,0,0,0.22) 100%), rgba(144,111,84,0.06); display:block; pointer-events:none;"></span>
+        <span style="position:absolute; inset:0; background:linear-gradient(180deg, rgba(0,0,0,0.1) 10%, rgba(0,0,0,0.78) 100%); display:block;"></span>
+        <div style="position:relative; width:100%; padding:clamp(28px, 4.6vw, 64px); display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:24px;">
+          <div style="display:flex; flex-direction:column; gap:16px; max-width:640px;">
+            <h2 style="font-size:clamp(40px, 6.4vw, 104px); font-weight:600; letter-spacing:-0.05em; line-height:0.9; margin:0;">Excellence Made <em style="white-space:nowrap; font-style:italic; font-weight:400; color:#C4A68C;">Personal</em></h2>
+            <p style="font-size:17px; line-height:1.55; color:#E7E4DF; margin:0; max-width:44ch;">Your health is our top priority every day of the week.</p>
+          </div>
+          <div style="display:flex; gap:10px; flex-wrap:wrap;">
+            <a href="Contact Us.dc.html" style="display:inline-flex; align-items:center; gap:10px; height:54px; padding:0 26px; border-radius:999px; background:#FFFFFF; color:#000000; font-size:15px; font-weight:600;" style-hover="background:#906F54; color:#FFFFFF;">Make a Reservation<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></a>
+            <a href="Membership.dc.html" style="display:inline-flex; align-items:center; height:54px; padding:0 24px; border-radius:999px; border:1px solid rgba(255,255,255,0.45); color:#FFFFFF; font-size:15px; font-weight:600;" style-hover="background:#FFFFFF; color:#000000;">Become a Member</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <footer style="background:#000000; color:#FFFFFF; padding:clamp(40px, 7vw, 96px) 0 28px;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; flex-direction:column; gap:18px; padding-bottom:clamp(28px, 5vw, 72px); margin-bottom:clamp(28px, 5vw, 72px); border-bottom:1px solid #262626;">
+        <span style="display:flex; align-items:center; gap:12px; font-size:12px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;"><span style="width:34px; height:1px; background:#906F54; display:block;"></span>Our promise</span>
+        <p style="font-size:clamp(40px, 9.4vw, 160px); font-weight:600; letter-spacing:-0.06em; line-height:0.9; margin:0; color:#FFFFFF; text-wrap:balance;">Always at <em style="font-style:italic; font-weight:400; color:#906F54;">your service.</em></p>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap:36px 24px; align-items:start;">
+        <div style="grid-column:1 / -1;">
+          <div style="display:flex; align-items:center; gap:10px; flex-shrink:0;">
+            <span style="width:28px; height:28px; border-radius:50%; background:#FFFFFF; display:flex; align-items:center; justify-content:center; flex-shrink:0;"><img src="assets/bh-ring-black.png" alt="" style="width:18px; height:18px; display:block; object-fit:contain;"></span>
+            <span style="font-size:19px; font-weight:600; letter-spacing:-0.03em; white-space:nowrap;">Baker Health</span>
+          </div>
+          <p style="font-size:15.5px; line-height:1.55; color:var(--bh-ink-faint); margin:16px 0 0; max-width:32ch;">Excellence made personal. Primary and pediatric care across New York and New Jersey.</p><div style="display:flex; gap:10px; margin-top:22px; flex-wrap:wrap;"><a href="https://www.instagram.com/bakerhealth_/" target="_blank" rel="noopener" aria-label="Baker Health on Instagram" style="width:44px; height:44px; border-radius:50%; border:1px solid #333333; display:flex; align-items:center; justify-content:center; color:#FFFFFF;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg></a><a href="https://www.facebook.com/BakerHealthHQ/" target="_blank" rel="noopener" aria-label="Baker Health on Facebook" style="width:44px; height:44px; border-radius:50%; border:1px solid #333333; display:flex; align-items:center; justify-content:center; color:#FFFFFF;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 21v-8h3l.5-3.5H14V7.6c0-1 .3-1.7 1.8-1.7h1.8V2.8A24 24 0 0 0 15 2.6c-2.6 0-4.4 1.6-4.4 4.5v2.4H7.6V13h3v8"></path></svg></a><a href="https://www.youtube.com/@BakerHealth" target="_blank" rel="noopener" aria-label="Baker Health on YouTube" style="width:44px; height:44px; border-radius:50%; border:1px solid #333333; display:flex; align-items:center; justify-content:center; color:#FFFFFF;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"></rect><path d="M10 9.2v5.6l5-2.8z" fill="currentColor" stroke="none"></path></svg></a><a href="https://www.linkedin.com/company/baker-health/" target="_blank" rel="noopener" aria-label="Baker Health on LinkedIn" style="width:44px; height:44px; border-radius:50%; border:1px solid #333333; display:flex; align-items:center; justify-content:center; color:#FFFFFF;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M7.5 10v6.5M7.5 7.3v.2M11 16.5V10m0 3c0-2 1.2-3 2.6-3s2.4.9 2.4 2.9v3.6"></path></svg></a></div></div>
+        <div style="grid-column:1 / -1; display:grid; grid-template-columns:{{ footCols }}; gap:{{ footGap }}; align-items:start;">
+          <sc-for list="{{ footGroups }}" as="g" hint-placeholder-count="4">
+            <div style="display:flex; flex-direction:column; min-width:0; border-top:{{ g.border }};">
+              <button onClick="{{ g.toggle }}" aria-expanded="{{ g.open }}" style="display:flex; align-items:center; justify-content:space-between; gap:12px; width:100%; padding:{{ g.pad }}; background:transparent; border:0; cursor:{{ g.cursor }}; color:#6B6B6B; font-family:inherit; font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; text-align:left;">{{ g.label }}<span style="display:{{ g.signDisplay }}; font-size:18px; line-height:1; color:#FFFFFF;">{{ g.sign }}</span></button>
+              <sc-if value="{{ g.open }}" hint-placeholder-val="{{ true }}">
+                <div style="display:flex; flex-direction:column; gap:12px; padding:{{ g.listPad }};">
+                  <sc-for list="{{ g.links }}" as="l" hint-placeholder-count="5">
+                    <a href="{{ l.href }}" style="font-size:16px; color:#CFCFCF; line-height:1.3;" style-hover="color:#FFFFFF;">{{ l.name }}</a>
+                  </sc-for>
+                </div>
+              </sc-if>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px 28px; margin-top:clamp(48px, 6vw, 72px); padding-top:24px; border-top:1px solid #262626; font-size:14px; color:#6B6B6B;">
+        <span>© 2026 Baker Health. All rights reserved.</span>
+        <span style="display:flex; flex-wrap:wrap; gap:14px 24px;"><a href="Contact Us.dc.html" style-hover="color:#FFFFFF;">Privacy Policy</a><a href="Contact Us.dc.html" style-hover="color:#FFFFFF;">Terms of Service</a><a href="Careers.dc.html" style-hover="color:#FFFFFF;">Careers</a></span>
+      </div>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{}">
+class Component extends DCLogic {
+  state = { open: 0, mobile: false, small: false, wide: true, footOpen: null, region: "all" };
+  componentDidMount() { this.onR = () => { const m = window.innerWidth < 760, s = window.innerWidth < 560, w = window.innerWidth >= 1100; if (m !== this.state.mobile || s !== this.state.small || w !== this.state.wide) this.setState({ mobile: m, small: s, wide: w }); }; this.onR(); window.addEventListener("resize", this.onR); }
+  componentWillUnmount() { window.removeEventListener("resize", this.onR); }
+  renderVals() {
+    const data = [["What type of testing does Baker Health offer?","We offer hearing tests for both adults and children, vision screenings, and a full spectrum of lab tests, including blood counts, hormone levels, vitamins, minerals, and more. Rapid molecular testing for COVID, flu, RSV, and strep delivers results in minutes. Additionally, we provide STI testing, EKGs, and much more to meet your health needs."],["Is Baker Health in-network with my insurance?","Baker Health is in-network with most commercial insurances and Medicare."],["Should I bring any medical records with me?","We suggest emailing your medical records prior to your Reservation. If that’s not feasible, you can also fax them or bring them with you from your doctor or specialist."],["Do I always see the same doctor?","Our approach is centered on fostering consistent, ongoing relationships that collaborate with you on your health and wellness journey. You can always choose to see the same doctor."],["Is Baker Health open on holidays and weekends?","Your health is our top priority every day of the week. Our commitment to accessibility means you can avoid the ER and urgent care, as we're here for you 365 days a year, both in person and virtually."],["What do I do if there is an emergency after hours?","Baker Health has no “after-hours” — we're available year-round, 7 days a week, with in-person visits and 24/7 virtual care. No matter the time of day, whether you're abroad or on vacation, you'll have direct access to your Doctor and care team for guidance in any emergency."],["What do I do if I need to see a specialist?","Whether it’s a dermatologist, cardiologist, or gastroenterologist, the Baker Health network of specialists is composed of high-quality, in-network experts we know and trust with immediate access."],["Do I have to be a Member to join Baker Health?","Yes. After a free 1-month trial that enables you to make sure we are the right medical home for you and/or your family. As a Member of Baker Health, you are privy to all the differentiated features that solve the broken aspects of the present healthcare experience."],["Do I have to be a Member to use the Baker Health App?","Yes. The Baker Health App is a comprehensive healthcare platform that includes fitness, medication, yoga content, seamless scheduling, and, most importantly, provides direct 24/7 access to your doctor, helping to alleviate anxiety. As a result, the app is exclusively available to Members."],["How much is Baker Health membership?","Baker Health's membership program is designed to offer significant savings and uninterrupted access to Baker Health's unique concierge and membership services for the entire year. At only $200 per year for each member, you and your family will enjoy the full range of features Baker Health membership offers, ensuring your health goals are always within reach. Start your journey today with Baker Health!"]];
+    const LOCS = [["Upper West Side, New York","NY","Manhattan.dc.html","photos/unified/manhattan-1.png","Located on West End Avenue near Columbus Circle, Baker Health’s Upper West Side location provides comprehensive primary care for individuals and families across New York City. Our team combines personalized, compassionate care with guidance on wellness, prevention, and lifestyle, ensuring every Member feels supported and empowered.","21 West End Avenue,","Manhattan, NY 10023","(212) 315-8233"],["Williamsburg, New York","NY","Williamsburg.dc.html","photos/unified/williamsburg-1.png","Located just off Bedford Avenue, Baker Health’s Williamsburg location offers accessible, holistic primary care in the heart of Brooklyn. Designed to support overall wellness, our team partners with each Member to create personalized health plans that address prevention, lifestyle, and ongoing care.","510 Driggs Avenue","Brooklyn, NY 11211","(551) 355-1200"],["Brighton Beach, New York","NY","Brighton Beach.dc.html","photos/unified/brighton-1.png","Located just off Ocean Parkway in Brighton Beach, our Baker Health office offers comprehensive primary care and wellness services tailored to the community’s needs. Combining personalized, compassionate care with modern medical expertise, we focus on prevention, nutrition, and holistic support for every Member.","70 West Brighton Avenue,","Brooklyn, NY 11224","(347) 333-7008"],["Edgewater, New Jersey","NJ","Edgewater.dc.html","photos/unified/edgewater-1.png","Located along the scenic Hudson River, Baker Health’s Edgewater office is designed to support your health and wellness every day. We provide comprehensive primary and pediatric care for individuals and families, combining personalized medical expertise with integrative, lifestyle-focused services.","34 The Promenade","Edgewater NJ 07020","(551) 355-1200"],["Paramus, New Jersey","NJ","Paramus.dc.html","photos/unified/paramus-1.png","Located at the crossroads of Route 17 and Route 4, Baker Health’s Paramus office serves as a central hub for healthcare in Bergen County. With free parking and easy access, the clinic offers comprehensive primary care alongside wellness-focused services, including a yoga studio and a dedicated Vitamin Infusion space.","142 Route 17 North","Paramus, NJ 07020 Floor 2","(551) 355-1220"],["Moonachie, New Jersey","NJ","Moonachie.dc.html","photos/unified/moonachie-1.png","Conveniently located near MetLife Stadium and Paterson Plank Road, our Moonachie office serves the local community and neighboring areas, from Rutherford to Ridgefield Park. With accessible public transit options in Secaucus and free parking, the Moonachie office offers comprehensive primary care and a specialized Baker Health Yoga Studio.","250 Moonachie Road,","Moonachie NJ 07074 Suite 100","(201) 596-6262"],["Clifton, New Jersey","NJ","Clifton.dc.html","photos/unified/clifton-3.png","Located on Route 3 our Clifton location provides comprehensive primary care designed to support your overall wellness. Our team takes a personalized, holistic approach, combining medical expertise with guidance on nutrition, lifestyle, and preventive health.","855 Valley Road,","Clifton, NJ Suite 112","(201) 296-3330"],["Hoboken, New Jersey","NJ","Hoboken.dc.html","photos/unified/hoboken-1.png","Our Hoboken location offers convenient, personalized care for individuals and families in a welcoming, modern setting. With a compassionate multilingual team, access to trusted in-network specialists, and advanced healthcare technology, Baker Health makes it easier to stay connected to your care and confident in your health journey.","1450 Garden St,","Hoboken, NJ 07030","(551) 212-4150"]];
+    const rg = this.state.region;
+    const tab = k => ({ bg: rg === k ? "#000000" : "transparent", fg: rg === k ? "#FFFFFF" : "var(--bh-ink)" });
+    const A = tab("all"), N = tab("NY"), J = tab("NJ");
+    return {
+      fourCols: this.state.wide ? "repeat(4, minmax(0, 1fr))" : (this.state.small ? "minmax(0, 1fr)" : "repeat(2, minmax(0, 1fr))"),
+      locCols: this.state.wide ? "repeat(4, minmax(0, 1fr))" : (this.state.small ? "minmax(0, 1fr)" : "repeat(2, minmax(0, 1fr))"),
+      twoCols: this.state.small ? "minmax(0, 1fr)" : "repeat(2, minmax(0, 1fr))",
+      locs: LOCS.filter(l => rg === "all" || l[1] === rg).map(l => ({ name: l[0], state: l[1] === "NY" ? "New York" : "New Jersey", href: l[2], img: l[3], blurb: l[4], addr1: l[5], addr2: l[6], phone: l[7], tel: "tel:+1" + l[7].replace(/\D/g, "") })),
+      tabAll: () => this.setState({ region: "all" }), tabNY: () => this.setState({ region: "NY" }), tabNJ: () => this.setState({ region: "NJ" }),
+      tabABg: A.bg, tabAFg: A.fg, tabNBg: N.bg, tabNFg: N.fg, tabJBg: J.bg, tabJFg: J.fg,
+      faqs: data.map((d, i) => ({ q: d[0], a: d[1], num: String(i + 1).padStart(2, "0"), open: this.state.open === i, sign: this.state.open === i ? "\u2212" : "+", toggle: () => this.setState(s => ({ open: s.open === i ? -1 : i })) })),
+      footCols: this.state.mobile ? "minmax(0, 1fr)" : "repeat(auto-fit, minmax(min(100%, 150px), 1fr))",
+      footGap: this.state.mobile ? "0" : "32px 20px",
+      footGroups: [{"label":"Care","links":[{"name":"Primary Care","href":"Primary Care Service.dc.html"},{"name":"Pediatric Care","href":"Pediatric Care Service.dc.html"},{"name":"Holistic Care","href":"Holistic Care Service.dc.html"},{"name":"Women's HRT","href":"Womens HRT Page v2.dc.html"},{"name":"Mental Health","href":"Mental Health Service.dc.html"},{"name":"Nutrition","href":"Nutrition Service.dc.html"},{"name":"Weight Loss","href":"Weight Loss Service.dc.html"},{"name":"Geriatric Care","href":"Geriatric Care Service.dc.html"},{"name":"Vitamin Infusions","href":"Vitamin Infusions Service.dc.html"},{"name":"Red Light Therapy","href":"Red Light Therapy Service.dc.html"},{"name":"Baker Studio","href":"Baker Studio Service.dc.html"}]},{"label":"Locations","links":[{"name":"Manhattan, NY","href":"Manhattan Location.dc.html"},{"name":"Williamsburg, NY","href":"Williamsburg Location.dc.html"},{"name":"Brighton Beach, NY","href":"Brighton Beach Location.dc.html"},{"name":"Edgewater, NJ","href":"Edgewater Location.dc.html"},{"name":"Paramus, NJ","href":"Paramus Location.dc.html"},{"name":"Hoboken, NJ","href":"Hoboken Location.dc.html"},{"name":"Clifton, NJ","href":"Clifton Location.dc.html"},{"name":"Moonachie, NJ","href":"Moonachie Location.dc.html"},{"name":"All locations","href":"Locations.dc.html"}]},{"label":"Company","links":[{"name":"Our Story","href":"Our Story.dc.html"},{"name":"Membership","href":"Membership.dc.html"},{"name":"Workplace Wellness","href":"Workplace Wellness.dc.html"},{"name":"In The Press","href":"In The Press.dc.html"},{"name":"Careers","href":"Careers.dc.html"},{"name":"Baker Vitamins","href":"Baker Vitamins.dc.html"},{"name":"Contact us","href":"Contact Us.dc.html"}]},{"label":"Get started","links":[{"name":"Become a Member","href":"Membership.dc.html"},{"name":"Make a Reservation","href":"Contact Us.dc.html"}]}].map((g, i) => { const mob = this.state.mobile, open = mob ? this.state.footOpen === i : true; return { label: g.label, links: g.links, open, border: mob ? "1px solid #262626" : "0", pad: mob ? "18px 0" : "0 0 14px", listPad: mob ? "0 0 20px" : "0", cursor: mob ? "pointer" : "default", sign: open ? "\u2212" : "+", signDisplay: mob ? "block" : "none", toggle: () => { if (mob) this.setState(s => ({ footOpen: s.footOpen === i ? null : i })); } }; }),
+    };
+  }
+}
+</script>
+</body>
+</html>

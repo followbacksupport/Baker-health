@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Baker Health · Design System</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="f/717983a1b6.css" rel="stylesheet">
+<style>
+  html, body { margin:0; padding:0; background:#F4F3F1; }
+  a { color:inherit; text-decoration:none; }
+  a:hover { color:#906F54; }
+  ::selection { background:#697368; color:#FFFFFF; }
+  @keyframes bh-pan { from { transform:scale(1.04) translate(1.5%, 0); } to { transform:scale(1.12) translate(-1.5%, -2%); } }
+  @keyframes bhm-draw { 0% { stroke-dashoffset:100; opacity:1; } 55%, 88% { stroke-dashoffset:0; opacity:1; } 100% { stroke-dashoffset:0; opacity:0; } }
+  @keyframes bhm-beat { 0%, 50% { opacity:0; transform:scale(0.4); } 58% { opacity:1; transform:scale(1.4); } 70%, 88% { opacity:1; transform:scale(1); } 100% { opacity:0; transform:scale(1); } }
+  @keyframes bhm-breathe { 0%, 100% { transform:scale(0.72); opacity:0.3; } 50% { transform:scale(1); opacity:1; } }
+  @keyframes bhm-dot { 0%, 80%, 100% { opacity:0.3; transform:translateY(0); } 40% { opacity:1; transform:translateY(-3px); } }
+  @keyframes bhm-pin { 0%, 50% { transform:translateY(-14px); opacity:0; } 64%, 88% { transform:translateY(0); opacity:1; } 100% { opacity:0; } }
+  @keyframes bh-pulse { 0%, 100% { opacity:0.45; } 50% { opacity:1; } }
+  @keyframes bh-pop { 0% { opacity:0; transform:scale(0.6); } 70% { opacity:1; transform:scale(1.06); } 100% { opacity:1; transform:scale(1); } }
+  @media (prefers-reduced-motion: reduce) { .bh-motion, .bh-motion * { animation:none !important; stroke-dashoffset:0 !important; opacity:1 !important; transform:none !important; } }
+</style>
+</helmet>
+
+<div style="background:#F4F3F1; color:#000000; font-family:'Instrument Sans', Helvetica, Arial, sans-serif; -webkit-font-smoothing:antialiased; min-height:100vh; padding-bottom:clamp(64px, 8vw, 120px);">
+
+  <header style="position:sticky; top:0; z-index:20; background:rgba(244,243,241,0.92); -webkit-backdrop-filter:blur(14px); backdrop-filter:blur(14px); border-bottom:1px solid #D8D6D2;">
+    <div style="max-width:1440px; margin:0 auto; padding:14px clamp(16px, 3vw, 32px); display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap;">
+      <a href="Homepage.dc.html" style="display:flex; align-items:center; gap:10px; font-size:12px; font-weight:700; letter-spacing:0.18em;"><img src="assets/bh-ring-black.png" alt="" style="width:24px; height:24px; object-fit:contain; display:block;">BAKER HEALTH<span style="font-weight:500; letter-spacing:0.06em; color:#6B6B6B;">Design System</span></a>
+      <nav style="display:flex; flex-wrap:wrap; gap:4px 18px; font-size:13.5px; font-weight:600;">
+        <a href="#logo">Logo</a><a href="#color">Colour</a><a href="#type">Type</a><a href="#shape">Shape</a><a href="#buttons">Buttons</a><a href="#icons">Icons</a><a href="#components">Components</a><a href="#photo">Photography</a><a href="#motion">Motion</a><a href="#voice">Voice</a><a href="#app" style="color:#906F54;">App</a>
+      </nav>
+    </div>
+  </header>
+
+  <section style="max-width:1440px; margin:0 auto; padding:clamp(48px, 6vw, 96px) clamp(16px, 3vw, 32px) 0;">
+    <div style="display:flex; flex-direction:column; gap:24px; padding-bottom:clamp(32px, 4vw, 56px); border-bottom:1px solid #D8D6D2;">
+      <span style="display:flex; align-items:center; gap:12px; font-size:12px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;"><span style="width:34px; height:1px; background:#906F54; display:block;"></span>Version 1.0 · November 2026</span>
+      <h1 style="font-size:clamp(56px, 9vw, 152px); font-weight:600; letter-spacing:-0.06em; line-height:0.86; margin:0;">Design <em style="font-family:'Instrument Serif', Georgia, serif; font-style:italic; font-weight:400; color:#906F54;">system.</em></h1>
+      <p style="font-size:clamp(17px, 1.4vw, 21px); line-height:1.55; color:#4A4A4A; margin:0; max-width:56ch; text-wrap:pretty;">The rules behind every Baker Health page. Calm, warm and confident: four brand colours, one typeface, rounded panels, real office photography and quiet line motion. If something isn't on this page, it isn't part of the brand.</p>
+    </div>
+  </section>
+
+  <section id="logo" style="max-width:1440px; margin:0 auto; padding:clamp(56px, 7vw, 112px) clamp(16px, 3vw, 32px) 0; scroll-margin-top:72px;">
+    <div style="display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; border-bottom:1px solid #D8D6D2; padding-bottom:18px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">01</span><h2 style="font-size:clamp(32px, 4.4vw, 64px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1;">Logo.</h2><span style="font-size:14px; color:#6B6B6B;">Brush ring + wordmark</span></div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap:14px; margin-top:28px;">
+      <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; min-height:260px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px; padding:28px;"><img src="assets/bh-ring-black.png" alt="Baker Health ring, black" style="width:88px; height:88px; object-fit:contain; display:block;"><span style="font-size:15px; font-weight:700; letter-spacing:0.22em;">BAKER HEALTH</span></div>
+      <div style="border-radius:26px; background:#000000; color:#FFFFFF; min-height:260px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:16px; padding:28px;"><img src="assets/bh-ring-white.png" alt="Baker Health ring, white" style="width:88px; height:88px; object-fit:contain; display:block;"><span style="font-size:15px; font-weight:700; letter-spacing:0.22em;">BAKER HEALTH</span></div>
+      <div style="border-radius:26px; background:#697368; color:#FFFFFF; min-height:260px; display:flex; flex-direction:column; justify-content:space-between; gap:20px; padding:28px;">
+        <span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase;">Rules</span>
+        <ul style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:10px; font-size:15px; line-height:1.45;">
+          <li>Black ring on light grounds, white ring on black, bronze, sage or photos.</li>
+          <li>Wordmark set in Instrument Sans 700, tracking 0.18–0.22em, all caps.</li>
+          <li>Clear space equal to the ring's height on all sides. Never recolour, stretch or add effects.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="color" style="max-width:1440px; margin:0 auto; padding:clamp(56px, 7vw, 112px) clamp(16px, 3vw, 32px) 0; scroll-margin-top:72px;">
+    <div style="display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; border-bottom:1px solid #D8D6D2; padding-bottom:18px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">02</span><h2 style="font-size:clamp(32px, 4.4vw, 64px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1;">Colour.</h2><span style="font-size:14px; color:#6B6B6B;">Four brand colours, never more</span></div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap:14px; margin-top:28px;">
+      <sc-for list="{{ brand }}" as="c" hint-placeholder-count="4">
+        <div style="border-radius:26px; background:{{ c.hex }}; color:{{ c.ink }}; min-height:240px; padding:26px; display:flex; flex-direction:column; justify-content:space-between; gap:20px;">
+          <span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase;">{{ c.name }}</span>
+          <span style="display:flex; flex-direction:column; gap:4px;"><span style="font-size:clamp(28px, 2.6vw, 38px); font-weight:600; letter-spacing:-0.04em;">{{ c.hex }}</span><span style="font-size:14px; line-height:1.45; opacity:0.88;">{{ c.use }}</span></span>
+        </div>
+      </sc-for>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 150px), 1fr)); gap:10px; margin-top:14px;">
+      <sc-for list="{{ neutrals }}" as="n" hint-placeholder-count="7">
+        <div style="border-radius:18px; background:#FFFFFF; border:1px solid #D8D6D2; padding:10px; display:flex; flex-direction:column; gap:10px;">
+          <span style="display:block; height:64px; border-radius:12px; background:{{ n.hex }}; border:1px solid #ECEAE6;"></span>
+          <span style="display:flex; flex-direction:column; gap:2px; padding:0 4px 4px;"><span style="font-size:13.5px; font-weight:600;">{{ n.name }}</span><span style="font-size:12px; color:#6B6B6B;">{{ n.hex }} · {{ n.token }}</span></span>
+        </div>
+      </sc-for>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap:14px; margin-top:14px;">
+      <div style="border-radius:26px; background:#0F100F; color:#EFEEEA; padding:26px; display:flex; flex-direction:column; gap:16px;">
+        <span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#906F54;">Dark mode</span>
+        <span style="display:flex; gap:8px; flex-wrap:wrap;"><span style="width:44px; height:44px; border-radius:12px; background:#0F100F; border:1px solid #2C2E2C; display:block;"></span><span style="width:44px; height:44px; border-radius:12px; background:#191B19; display:block;"></span><span style="width:44px; height:44px; border-radius:12px; background:#2C2E2C; display:block;"></span><span style="width:44px; height:44px; border-radius:12px; background:#A5A5A0; display:block;"></span><span style="width:44px; height:44px; border-radius:12px; background:#EFEEEA; display:block;"></span></span>
+        <span style="font-size:14.5px; line-height:1.5; color:#B8B8B2;">Background #0F100F, surface #191B19, line #2C2E2C, ink #EFEEEA. Brand colours stay the same; black buttons flip to white.</span>
+      </div>
+      <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:26px; display:flex; flex-direction:column; gap:12px;">
+        <span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#906F54;">Rules</span>
+        <ul style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:9px; font-size:15px; line-height:1.45; color:#4A4A4A;">
+          <li>Bronze is the accent: one italic word per heading, eyebrow rules, ticks.</li>
+          <li>Never place two panels of the same colour next to each other.</li>
+          <li>Text on bronze, sage and black is white; on grey it's black.</li>
+          <li>No gradients, no tints of brand colours, no new hues.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="type" style="max-width:1440px; margin:0 auto; padding:clamp(56px, 7vw, 112px) clamp(16px, 3vw, 32px) 0; scroll-margin-top:72px;">
+    <div style="display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; border-bottom:1px solid #D8D6D2; padding-bottom:18px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">03</span><h2 style="font-size:clamp(32px, 4.4vw, 64px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1;">Type.</h2><span style="font-size:14px; color:#6B6B6B;">Instrument Sans + Instrument Serif italic</span></div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap:14px; margin-top:28px;">
+      <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(24px, 3vw, 40px); display:flex; flex-direction:column; gap:18px;">
+        <span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;">Primary · Instrument Sans</span>
+        <span style="font-size:clamp(72px, 8vw, 128px); font-weight:600; letter-spacing:-0.06em; line-height:0.85;">Aa</span>
+        <span style="font-size:15px; line-height:1.5; color:#4A4A4A;">400 Regular · 500 Medium · 600 Semibold · 700 Bold. Headlines are always 600 with tight negative tracking.</span>
+      </div>
+      <div style="border-radius:26px; background:#000000; color:#FFFFFF; padding:clamp(24px, 3vw, 40px); display:flex; flex-direction:column; gap:18px;">
+        <span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#ACABAB;">Accent · Instrument Serif Italic</span>
+        <span style="font-family:'Instrument Serif', Georgia, serif; font-style:italic; font-size:clamp(72px, 8vw, 128px); line-height:0.85; color:#906F54;">Aa</span>
+        <span style="font-size:15px; line-height:1.5; color:#ACABAB;">Only for the one bronze word that ends a headline: "Your doctor, on call." Never for body copy or full sentences.</span>
+      </div>
+    </div>
+    <div style="display:flex; flex-direction:column; margin-top:14px; border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:8px clamp(20px, 3vw, 40px);">
+      <sc-for list="{{ scale }}" as="t" hint-placeholder-count="7">
+        <div style="display:grid; grid-template-columns:minmax(120px, 180px) minmax(0, 1fr); gap:20px; align-items:baseline; padding:20px 0; border-bottom:1px solid #ECEAE6;">
+          <span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:13.5px; font-weight:600;">{{ t.name }}</span><span style="font-size:12px; color:#6B6B6B;">{{ t.spec }}</span></span>
+          <span style="font-size:{{ t.size }}; font-weight:{{ t.weight }}; letter-spacing:{{ t.track }}; line-height:{{ t.lh }}; text-transform:{{ t.case }}; color:{{ t.color }}; text-wrap:pretty;">{{ t.sample }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section id="shape" style="max-width:1440px; margin:0 auto; padding:clamp(56px, 7vw, 112px) clamp(16px, 3vw, 32px) 0; scroll-margin-top:72px;">
+    <div style="display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; border-bottom:1px solid #D8D6D2; padding-bottom:18px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">04</span><h2 style="font-size:clamp(32px, 4.4vw, 64px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1;">Shape &amp; space.</h2><span style="font-size:14px; color:#6B6B6B;">Soft corners, generous gaps</span></div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap:14px; margin-top:28px;">
+      <sc-for list="{{ radii }}" as="r" hint-placeholder-count="5">
+        <div style="display:flex; flex-direction:column; gap:12px;">
+          <span style="display:block; height:150px; border-radius:{{ r.r }}; background:{{ r.bg }}; border:1px solid #D8D6D2;"></span>
+          <span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:15px; font-weight:600;">{{ r.r }}</span><span style="font-size:13px; color:#6B6B6B; line-height:1.4;">{{ r.use }}</span></span>
+        </div>
+      </sc-for>
+    </div>
+    <div style="margin-top:14px; border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(20px, 3vw, 36px); display:flex; flex-direction:column; gap:18px;">
+      <span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;">Spacing scale</span>
+      <div style="display:flex; flex-direction:column; gap:10px;">
+        <sc-for list="{{ space }}" as="s" hint-placeholder-count="7">
+          <div style="display:grid; grid-template-columns:minmax(150px, 220px) minmax(0, 1fr); gap:16px; align-items:center;"><span style="font-size:13.5px;"><span style="font-weight:600;">{{ s.px }}</span><span style="color:#6B6B6B;"> · {{ s.use }}</span></span><span style="display:block; height:12px; width:{{ s.px }}; max-width:100%; border-radius:999px; background:#906F54;"></span></div>
+        </sc-for>
+      </div>
+      <span style="font-size:14px; line-height:1.5; color:#4A4A4A; padding-top:14px; border-top:1px solid #ECEAE6;">Content max width 1440px with 16–32px side padding. Panels in a row sit 14px apart. Sections are separated by 88–160px, never by divider rules.</span>
+    </div>
+  </section>
+
+  <section id="buttons" style="max-width:1440px; margin:0 auto; padding:clamp(56px, 7vw, 112px) clamp(16px, 3vw, 32px) 0; scroll-margin-top:72px;">
+    <div style="display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; border-bottom:1px solid #D8D6D2; padding-bottom:18px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">05</span><h2 style="font-size:clamp(32px, 4.4vw, 64px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1;">Buttons &amp; links.</h2><span style="font-size:14px; color:#6B6B6B;">Always pills, always with intent</span></div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap:14px; margin-top:28px;">
+      <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:28px; display:flex; flex-direction:column; gap:16px; align-items:flex-start;">
+        <span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;">On light</span>
+        <a href="#buttons" style="display:inline-flex; align-items:center; gap:10px; height:56px; padding:0 28px; border-radius:999px; background:#000000; color:#FFFFFF; font-size:15px; font-weight:600;" style-hover="background:#906F54; color:#FFFFFF;">Primary · Make a Reservation<span>→</span></a>
+        <a href="#buttons" style="display:inline-flex; align-items:center; height:56px; padding:0 26px; border-radius:999px; border:1px solid #D8D6D2; background:#FFFFFF; color:#000000; font-size:15px; font-weight:600;" style-hover="border-color:#000000; color:#000000;">Secondary · Learn more</a>
+        <a href="#buttons" style="font-size:14px; font-weight:600; border-bottom:1px solid currentColor; padding-bottom:2px;">Text link · All coverage</a>
+      </div>
+      <div style="border-radius:26px; background:#000000; color:#FFFFFF; padding:28px; display:flex; flex-direction:column; gap:16px; align-items:flex-start;">
+        <span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#ACABAB;">On dark &amp; colour</span>
+        <a href="#buttons" style="display:inline-flex; align-items:center; gap:10px; height:56px; padding:0 28px; border-radius:999px; background:#FFFFFF; color:#000000; font-size:15px; font-weight:600;" style-hover="background:#906F54; color:#FFFFFF;">Primary · Directions<span>→</span></a>
+        <a href="#buttons" style="display:inline-flex; align-items:center; height:56px; padding:0 26px; border-radius:999px; border:1px solid #4A4A4A; color:#FFFFFF; font-size:15px; font-weight:600;" style-hover="border-color:#FFFFFF; color:#FFFFFF;">Secondary · (212) 315-8233</a>
+        <a href="#buttons" style="display:inline-flex; align-items:center; gap:10px; height:44px; padding:0 20px; border-radius:999px; background:#697368; color:#FFFFFF; font-size:14px; font-weight:600;" style-hover="background:#FFFFFF; color:#000000;">Nav CTA · Make a Reservation</a>
+      </div>
+      <div style="border-radius:26px; background:#906F54; color:#FFFFFF; padding:28px; display:flex; flex-direction:column; gap:12px;">
+        <span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase;">Rules</span>
+        <ul style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:9px; font-size:15px; line-height:1.45;">
+          <li>Heights: 56–58px main, 44px compact, 42px in panels. Fully round.</li>
+          <li>One primary per view. Hover turns primary buttons bronze.</li>
+          <li>Arrow → only on forward actions. Labels in sentence case.</li>
+          <li>Tap targets never below 44px.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="icons" style="max-width:1440px; margin:0 auto; padding:clamp(56px, 7vw, 112px) clamp(16px, 3vw, 32px) 0; scroll-margin-top:72px;">
+    <div style="display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; border-bottom:1px solid #D8D6D2; padding-bottom:18px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">06</span><h2 style="font-size:clamp(32px, 4.4vw, 64px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1;">Icons.</h2><span style="font-size:14px; color:#6B6B6B;">24px grid · 1.8px stroke · round caps</span></div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fill, minmax(118px, 1fr)); gap:10px; margin-top:28px;">
+      <sc-for list="{{ icons }}" as="i" hint-placeholder-count="16">
+        <div style="border-radius:18px; background:#FFFFFF; border:1px solid #D8D6D2; aspect-ratio:1; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px;">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#000000" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="{{ i.d }}"></path></svg>
+          <span style="font-size:12px; color:#6B6B6B;">{{ i.name }}</span>
+        </div>
+      </sc-for>
+    </div>
+    <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:14px;">
+      <span style="display:inline-flex; align-items:center; gap:12px; padding:10px 16px 10px 10px; border-radius:18px; background:#FFFFFF; border:1px solid #D8D6D2;"><span style="width:40px; height:40px; border-radius:12px; background:#697368; color:#FFFFFF; display:flex; align-items:center; justify-content:center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"></path></svg></span><span style="font-size:14px; font-weight:600;">Icon tile · 40px, 12px radius</span></span>
+      <span style="display:inline-flex; align-items:center; padding:10px 16px; border-radius:18px; background:#FFFFFF; border:1px solid #D8D6D2; font-size:14px; color:#4A4A4A;">White on brand-colour tiles, black on light. Never filled, never two-tone, no emoji.</span>
+    </div>
+  </section>
+
+  <section id="components" style="max-width:1440px; margin:0 auto; padding:clamp(56px, 7vw, 112px) clamp(16px, 3vw, 32px) 0; scroll-margin-top:72px;">
+    <div style="display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; border-bottom:1px solid #D8D6D2; padding-bottom:18px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">07</span><h2 style="font-size:clamp(32px, 4.4vw, 64px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1;">Components.</h2><span style="font-size:14px; color:#6B6B6B;">The building blocks every page uses</span></div>
+
+    <div style="margin-top:28px; border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(22px, 3vw, 36px); display:flex; flex-direction:column; gap:18px;">
+      <span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#906F54;">Section header</span>
+      <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid #D8D6D2; padding-bottom:20px;"><h3 style="font-size:clamp(30px, 4vw, 60px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1;">What primary care <em style="font-family:'Instrument Serif', Georgia, serif; font-style:italic; font-weight:400; color:#906F54;">covers.</em></h3><span style="font-size:14px; font-weight:500; color:#6B6B6B;">12 services · all included</span></div>
+      <span style="display:flex; align-items:center; gap:12px; font-size:12px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;"><span style="width:34px; height:1px; background:#906F54; display:block;"></span>Eyebrow · bronze rule, 12px caps</span>
+    </div>
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap:14px; margin-top:14px;">
+      <div style="border-radius:26px; background:#906F54; color:#FFFFFF; padding:26px; min-height:240px; display:flex; flex-direction:column; justify-content:space-between; gap:20px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase;">Colour tile</span><span style="display:flex; flex-direction:column; gap:6px;"><span style="font-size:clamp(40px, 4vw, 60px); font-weight:600; letter-spacing:-0.06em; line-height:0.86;">24/7</span><span style="font-size:14.5px; opacity:0.88;">One stat, one line. Tiles run in rows of 2 or 4.</span></span></div>
+      <article style="display:flex; flex-direction:column; gap:14px;"><div style="position:relative; aspect-ratio:4/3; border-radius:22px; overflow:hidden; background:#E7E4DF;"><span style="position:absolute; inset:-4%; background-image:url('photos/unified/manhattan-2.png'); background-size:cover; background-position:center; display:block; animation:bh-pan 24s ease-in-out infinite alternate;"></span></div><span style="display:flex; flex-direction:column; gap:6px; padding:0 4px;"><span style="font-size:20px; font-weight:600; letter-spacing:-0.03em;">Photo card</span><span style="font-size:14.5px; line-height:1.5; color:#6B6B6B;">22px radius, slow pan, title and text below the photo, never on it.</span></span></article>
+      <div style="border-radius:26px; background:#E7E4DF; padding:26px; min-height:240px; display:flex; flex-direction:column; justify-content:center; gap:10px;">
+        <span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;">Notification chip</span>
+        <span style="display:flex; align-items:center; gap:12px; padding:12px 16px 12px 12px; border-radius:18px; background:#FFFFFF; box-shadow:0 18px 44px rgba(0,0,0,0.12); animation:bh-pop 0.6s ease-out both;"><span style="width:38px; height:38px; border-radius:12px; background:#000000; color:#FFFFFF; display:flex; align-items:center; justify-content:center; flex-shrink:0;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"></path></svg></span><span style="display:flex; flex-direction:column; gap:1px;"><span style="font-size:14px; font-weight:600;">Your doctor replied</span><span style="font-size:12.5px; color:#6B6B6B;">2 min · 2:14 AM</span></span></span>
+        <span style="display:inline-flex; align-self:flex-start; align-items:center; gap:8px; padding:7px 14px; border-radius:999px; background:#FFFFFF; font-size:12px; font-weight:700; letter-spacing:0.1em; text-transform:uppercase;"><span style="width:7px; height:7px; border-radius:50%; background:#697368; display:block; animation:bh-pulse 1.8s ease-in-out infinite;"></span>Status pill</span>
+      </div>
+    </div>
+
+    <div style="margin-top:14px; border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:8px clamp(22px, 3vw, 36px);">
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:20px; padding:22px 0; border-bottom:1px solid #ECEAE6;"><span style="font-size:clamp(18px, 1.6vw, 22px); font-weight:600; letter-spacing:-0.02em;">FAQ row · Is Baker Health in-network?</span><span style="width:36px; height:36px; border-radius:50%; border:1px solid #D8D6D2; display:flex; align-items:center; justify-content:center; font-size:18px; flex-shrink:0;">+</span></div>
+      <div style="display:flex; justify-content:space-between; align-items:center; gap:20px; padding:22px 0;"><span style="font-size:clamp(18px, 1.6vw, 22px); font-weight:600; letter-spacing:-0.02em;">Five questions per page, open one at a time</span><span style="width:36px; height:36px; border-radius:50%; background:#000000; color:#FFFFFF; display:flex; align-items:center; justify-content:center; font-size:18px; flex-shrink:0;">–</span></div>
+    </div>
+  </section>
+
+  <section id="photo" style="max-width:1440px; margin:0 auto; padding:clamp(56px, 7vw, 112px) clamp(16px, 3vw, 32px) 0; scroll-margin-top:72px;">
+    <div style="display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; border-bottom:1px solid #D8D6D2; padding-bottom:18px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">08</span><h2 style="font-size:clamp(32px, 4.4vw, 64px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1;">Photography.</h2><span style="font-size:14px; color:#6B6B6B;">Real offices, one photographer</span></div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap:14px; margin-top:28px;">
+      <sc-for list="{{ photos }}" as="p" hint-placeholder-count="4">
+        <div style="position:relative; aspect-ratio:4/5; border-radius:22px; overflow:hidden; background:#E7E4DF;"><span style="position:absolute; inset:0; background-image:url('{{ p.src }}'); background-size:cover; background-position:center; display:block;"></span><span style="position:absolute; left:12px; bottom:12px; padding:6px 12px; border-radius:999px; background:#FFFFFF; font-size:12px; font-weight:600;">{{ p.label }}</span></div>
+      </sc-for>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap:14px; margin-top:14px;">
+      <div style="border-radius:26px; background:#697368; color:#FFFFFF; padding:26px; display:flex; flex-direction:column; gap:12px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase;">Do</span><ul style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:9px; font-size:15px; line-height:1.45;"><li>Use real Baker Health offices, from the graded set only.</li><li>Soft daylight, warm neutrals, eye-level angles, slight grain.</li><li>Show oak slats, bone plaster, linen and greenery.</li><li>Let photos sit bright and clean, with a slow 24s pan.</li></ul></div>
+      <div style="border-radius:26px; background:#000000; color:#FFFFFF; padding:26px; display:flex; flex-direction:column; gap:12px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#906F54;">Don't</span><ul style="list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:9px; font-size:15px; line-height:1.45; color:#ACABAB;"><li>No dark washes, vignettes or gradients over photos.</li><li>No AI faces passed off as real doctors or staff.</li><li>No stock clinical scenes, blue light or saturated colour.</li><li>No text over a photo, except a small white label pill.</li></ul></div>
+    </div>
+  </section>
+
+  <section id="motion" style="max-width:1440px; margin:0 auto; padding:clamp(56px, 7vw, 112px) clamp(16px, 3vw, 32px) 0; scroll-margin-top:72px;">
+    <div style="display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; border-bottom:1px solid #D8D6D2; padding-bottom:18px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">09</span><h2 style="font-size:clamp(32px, 4.4vw, 64px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1;">Motion.</h2><span style="font-size:14px; color:#6B6B6B;">Line art that means something</span></div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap:14px; margin-top:28px;">
+      <div style="border-radius:22px; background:#FFFFFF; border:1px solid #D8D6D2; padding:24px; display:flex; flex-direction:column; gap:18px;"><svg class="bh-motion" width="100%" height="48" viewBox="0 0 240 48" fill="none" style="display:block; overflow:visible;"><path d="M0 24 H78 L86 24 L94 10 L102 40 L110 4 L118 32 L124 24 H170 L178 24 L184 16 L190 30 L196 24 H232" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" pathLength="100" stroke-dasharray="100" style="animation:bhm-draw 3.4s ease-in-out infinite;"></path><circle cx="232" cy="24" r="5" fill="#906F54" style="transform-box:fill-box; transform-origin:center; animation:bhm-beat 3.4s ease-in-out infinite;"></circle></svg><span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:15px; font-weight:600;">Heartbeat</span><span style="font-size:13px; color:#6B6B6B;">Care and services</span></span></div>
+      <div style="border-radius:22px; background:#FFFFFF; border:1px solid #D8D6D2; padding:24px; display:flex; flex-direction:column; gap:18px;"><svg class="bh-motion" width="100%" height="48" viewBox="0 0 240 48" fill="none" style="display:block; overflow:visible;"><path d="M4 42 C56 42 70 14 118 24 S182 42 206 36" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-dasharray="3 7"></path><path d="M206 32 C206 32 195 20 195 12 a11 11 0 0 1 22 0 C217 20 206 32 206 32Z" fill="#906F54" style="animation:bhm-pin 4s ease-out infinite;"></path></svg><span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:15px; font-weight:600;">Map pin</span><span style="font-size:13px; color:#6B6B6B;">Locations and visits</span></span></div>
+      <div style="border-radius:22px; background:#FFFFFF; border:1px solid #D8D6D2; padding:24px; display:flex; flex-direction:column; gap:18px;"><svg class="bh-motion" width="100%" height="48" viewBox="0 0 240 48" fill="none" style="display:block; overflow:visible;"><rect x="70" y="8" width="100" height="30" rx="15" stroke="#000000" stroke-width="2"></rect><circle cx="103" cy="23" r="3.5" fill="#000000" style="animation:bhm-dot 1.2s ease-in-out infinite;"></circle><circle cx="120" cy="23" r="3.5" fill="#000000" style="animation:bhm-dot 1.2s ease-in-out 0.15s infinite;"></circle><circle cx="137" cy="23" r="3.5" fill="#906F54" style="animation:bhm-dot 1.2s ease-in-out 0.3s infinite;"></circle></svg><span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:15px; font-weight:600;">Typing</span><span style="font-size:13px; color:#6B6B6B;">Doctor chat</span></span></div>
+      <div style="border-radius:22px; background:#FFFFFF; border:1px solid #D8D6D2; padding:24px; display:flex; flex-direction:column; gap:18px;"><svg class="bh-motion" width="100%" height="48" viewBox="0 0 240 48" fill="none" style="display:block; overflow:visible;"><circle cx="120" cy="24" r="22" stroke="#000000" stroke-width="2" style="transform-box:fill-box; transform-origin:center; animation:bhm-breathe 4s ease-in-out infinite;"></circle><circle cx="120" cy="24" r="14" stroke="#000000" stroke-width="2" style="transform-box:fill-box; transform-origin:center; animation:bhm-breathe 4s ease-in-out 0.4s infinite;"></circle><circle cx="120" cy="24" r="4" fill="#906F54"></circle></svg><span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:15px; font-weight:600;">Breathing rings</span><span style="font-size:13px; color:#6B6B6B;">Wellness and calm</span></span></div>
+    </div>
+    <div style="margin-top:14px; border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(22px, 3vw, 36px); display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap:18px 32px;">
+      <sc-for list="{{ motionRules }}" as="m" hint-placeholder-count="4">
+        <span style="display:flex; flex-direction:column; gap:6px; padding-top:14px; border-top:1px solid #000000;"><span style="font-size:15px; font-weight:600;">{{ m.t }}</span><span style="font-size:14px; line-height:1.5; color:#6B6B6B;">{{ m.d }}</span></span>
+      </sc-for>
+    </div>
+  </section>
+
+  <section id="voice" style="max-width:1440px; margin:0 auto; padding:clamp(56px, 7vw, 112px) clamp(16px, 3vw, 32px) 0; scroll-margin-top:72px;">
+    <div style="display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; border-bottom:1px solid #D8D6D2; padding-bottom:18px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">10</span><h2 style="font-size:clamp(32px, 4.4vw, 64px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1;">Voice.</h2><span style="font-size:14px; color:#6B6B6B;">Always at your service</span></div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap:14px; margin-top:28px;">
+      <sc-for list="{{ voice }}" as="v" hint-placeholder-count="4">
+        <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:26px; display:flex; flex-direction:column; gap:14px;">
+          <span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#906F54;">{{ v.t }}</span>
+          <span style="font-size:clamp(20px, 1.8vw, 24px); font-weight:600; letter-spacing:-0.025em; line-height:1.2;">{{ v.yes }}</span>
+          <span style="font-size:14px; color:#8B8B8B; text-decoration:line-through; text-decoration-color:#906F54;">{{ v.no }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </section>
+
+  <section id="app" style="max-width:1440px; margin:0 auto; padding:clamp(72px, 9vw, 144px) clamp(16px, 3vw, 32px) 0; scroll-margin-top:72px;">
+    <div style="border-radius:28px; background:#000000; color:#FFFFFF; padding:clamp(28px, 5vw, 72px) clamp(22px, 4.4vw, 64px); display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap:clamp(20px, 4vw, 64px); align-items:end;">
+      <div style="display:flex; flex-direction:column; gap:20px;"><span style="display:flex; align-items:center; gap:12px; font-size:12px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#ACABAB;"><span style="width:34px; height:1px; background:#906F54; display:block;"></span>Part two · iOS and Android</span><h2 style="font-size:clamp(44px, 7vw, 112px); font-weight:600; letter-spacing:-0.06em; line-height:0.88; margin:0;">The <em style="font-family:'Instrument Serif', Georgia, serif; font-style:italic; font-weight:400; color:#906F54;">app.</em></h2></div>
+      <p style="margin:0; font-size:clamp(16px, 1.3vw, 19px); line-height:1.55; color:#ACABAB; max-width:44ch; text-wrap:pretty;">Same colours, type, corners and voice as the website, sized for a phone. Everything below is drawn at 1x on a 390px wide screen. See the five reference screens in <a href="Baker Health App Screens.dc.html" style="color:#FFFFFF; border-bottom:1px solid #906F54;">Baker Health App Screens</a>.</p>
+    </div>
+  </section>
+  <section id="app-type" style="max-width:1440px; margin:0 auto; padding:clamp(56px, 7vw, 112px) clamp(16px, 3vw, 32px) 0; scroll-margin-top:72px;">
+    <div style="display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; border-bottom:1px solid #D8D6D2; padding-bottom:18px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">11</span><h2 style="font-size:clamp(32px, 4.4vw, 64px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1;">App type scale.</h2><span style="font-size:14px; color:#6B6B6B;">Fixed sizes, no fluid scaling</span></div>
+    <div style="display:flex; flex-direction:column; margin-top:28px; border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(22px, 2.6vw, 32px); padding-top:8px; padding-bottom:8px;">
+      <sc-for list="{{ appScale }}" as="t" hint-placeholder-count="8">
+        <div style="display:grid; grid-template-columns:minmax(120px, 200px) minmax(0, 1fr); gap:20px; align-items:baseline; padding:16px 0; border-bottom:1px solid #ECEAE6;">
+          <span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:13.5px; font-weight:600;">{{ t.name }}</span><span style="font-size:12px; color:#6B6B6B;">{{ t.spec }}</span></span>
+          <span style="font-size:{{ t.size }}; font-weight:{{ t.weight }}; letter-spacing:{{ t.track }}; line-height:{{ t.lh }}; text-transform:{{ t.case }}; color:{{ t.color }};">{{ t.sample }}</span>
+        </div>
+      </sc-for>
+    </div>
+    <p style="margin:14px 4px 0; font-size:14px; line-height:1.5; color:#6B6B6B;">The serif italic accent is used once per screen title, in bronze, exactly as on the web. Support Dynamic Type and Android font scaling up to 130% without truncating titles.</p>
+  </section>
+  <section id="app-components" style="max-width:1440px; margin:0 auto; padding:clamp(56px, 7vw, 112px) clamp(16px, 3vw, 32px) 0; scroll-margin-top:72px;">
+    <div style="display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; border-bottom:1px solid #D8D6D2; padding-bottom:18px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">12</span><h2 style="font-size:clamp(32px, 4.4vw, 64px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1;">App components.</h2><span style="font-size:14px; color:#6B6B6B;">390px reference width</span></div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 380px), 1fr)); gap:14px; margin-top:28px;">
+      <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(22px, 2.6vw, 32px); display:flex; flex-direction:column; gap:16px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;">Top bar · 54px status + 56px bar</span>
+        <div style="border-radius:18px; background:#F4F3F1; padding:10px 16px; display:flex; align-items:center; justify-content:space-between;"><span style="display:flex; flex-direction:column; gap:2px;"><span style="font-size:12px; color:#6B6B6B;">Welcome back</span><span style="font-size:22px; font-weight:600; letter-spacing:-0.03em;">Ocean Pourkanan</span></span><span style="width:44px; height:44px; display:flex; flex-direction:column; align-items:center; justify-content:center; gap:6px;"><span style="width:22px; height:1.8px; background:#000; display:block;"></span><span style="width:22px; height:1.8px; background:#000; display:block;"></span></span></div>
+        <div style="border-radius:18px; background:#F4F3F1; padding:6px 8px; display:flex; align-items:center; justify-content:space-between;"><span style="width:44px; height:44px; display:flex; align-items:center; justify-content:center;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 18l-6-6 6-6"></path></svg></span><span style="display:flex; gap:6px;"><span style="width:56px; height:4px; border-radius:2px; background:#000; display:block;"></span><span style="width:18px; height:4px; border-radius:2px; background:#D8D6D2; display:block;"></span></span><span style="width:44px; text-align:center; font-size:13px; font-weight:600; color:#6B6B6B;">1 / 2</span></div>
+        <span style="font-size:13.5px; line-height:1.5; color:#6B6B6B;">Home bar: greeting 12px over name 22px. Flow bar: back arrow, step bar, count. Background matches the screen, no shadow.</span>
+      </div>
+      <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(22px, 2.6vw, 32px); display:flex; flex-direction:column; gap:16px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;">Tab bar · 83px with home indicator</span>
+        <div style="border-radius:18px; background:#F4F3F1; padding:18px 0 0; overflow:hidden;">
+          <div style="position:relative; background:#FFFFFF; border-top:1px solid #D8D6D2; padding:14px 10px 34px; display:grid; grid-template-columns:repeat(5, minmax(0, 1fr)); align-items:start;">
+            <span style="display:flex; flex-direction:column; align-items:center; gap:7px; min-width:0; font-size:11px; font-weight:500; color:#000000;"><span style="position:relative; display:flex;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-8 9 8v9a2 2 0 0 1-2 2h-4v-7h-6v7H5a2 2 0 0 1-2-2z"></path></svg></span>Home</span><span style="display:flex; flex-direction:column; align-items:center; gap:7px; min-width:0; font-size:11px; font-weight:500; color:#8B8B8B;"><span style="position:relative; display:flex;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18v16H3zM3 10h18M8 3v4M16 3v4"></path></svg></span>Visits</span><span style="display:flex; flex-direction:column; align-items:center; gap:7px; min-width:0; font-size:11px; font-weight:500; color:#8B8B8B;"><span style="position:relative; display:flex;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"></path></svg><span style="position:absolute; top:-2px; right:-4px; width:8px; height:8px; border-radius:50%; background:#906F54; border:2px solid #FFFFFF; display:block;"></span></span>Chat</span><span style="display:flex; flex-direction:column; align-items:center; gap:7px; min-width:0; font-size:11px; font-weight:500; color:#8B8B8B;"><span style="position:relative; display:flex;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a2 2 0 1 0 0 4 2 2 0 1 0 0-4M12 8v6M5 19c2.5-4 4.5-5 7-5s4.5 1 7 5"></path></svg></span>Studio</span><span style="display:flex; flex-direction:column; align-items:center; gap:7px; min-width:0; font-size:11px; font-weight:500; color:#8B8B8B;"><span style="position:relative; display:flex;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 6h13v12H3zM16 10l5-3v10l-5-3z"></path></svg></span>Learn</span>
+            <span style="position:absolute; left:50%; bottom:8px; width:120px; height:5px; margin-left:-60px; border-radius:3px; background:#000000; display:block;"></span>
+          </div>
+        </div>
+        <span style="font-size:13.5px; line-height:1.5; color:#6B6B6B;">A standard bottom tab bar: white, one hairline on top, five equal tabs with icon and a one-word label (Home, Visits, Chat, Studio, Learn). Active is black, inactive #8B8B8B. A bronze dot on Chat marks an unread reply. 83px tall including the home indicator.</span>
+      </div>
+      <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(22px, 2.6vw, 32px); display:flex; flex-direction:column; gap:12px; background:#F4F3F1;"><span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;">Chat bubbles</span>
+        <span style="align-self:center; padding:5px 12px; border-radius:999px; background:#E7E4DF; font-size:11.5px; font-weight:600; color:#4A4A4A;">Sat, Oct 10</span>
+        <span style="align-self:flex-start; max-width:82%; padding:11px 14px; border-radius:20px; background:#FFFFFF; border:1px solid #D8D6D2; font-size:14.5px; line-height:1.4;">Of course, what location works best for you?</span>
+        <span style="align-self:flex-end; max-width:82%; padding:11px 14px; border-radius:20px; background:#000000; color:#FFFFFF; font-size:14.5px; line-height:1.4;">Dr. Baker tomorrow, Edgewater</span>
+        <span style="display:flex; align-items:center; gap:12px; padding:12px 14px; border-radius:18px; background:#FFFFFF; border:1px solid #000000;"><span style="display:flex; flex-direction:column; align-items:center; justify-content:center; width:48px; height:48px; border-radius:14px; background:#000; color:#FFF; flex-shrink:0;"><span style="font-size:10px; font-weight:700; letter-spacing:0.1em;">SUN</span><span style="font-size:18px; font-weight:600; line-height:1;">11</span></span><span style="display:flex; flex-direction:column; gap:2px; flex:1; min-width:0;"><span style="font-size:14px; font-weight:600;">11:00 AM · Dr. Zeyad Baker</span><span style="font-size:12px; color:#6B6B6B;">Held for 10 min</span></span><span style="padding:8px 12px; border-radius:999px; background:#697368; color:#FFF; font-size:12px; font-weight:600;">Confirm</span></span>
+        <span style="display:flex; gap:8px; justify-content:flex-end; flex-wrap:wrap;"><span style="padding:9px 14px; border-radius:999px; border:1px solid #000; font-size:13px; font-weight:600; background:#FFFFFF;">We'll be there</span><span style="padding:9px 14px; border-radius:999px; border:1px solid #000; font-size:13px; font-weight:600; background:#FFFFFF;">Running late</span></span>
+        <span style="font-size:13.5px; line-height:1.5; color:#6B6B6B;">Fully round bubbles, 20px on every corner, no tails. Team is white with a line on the left; Member is black on the right. Hold card and quick replies live in the thread.</span>
+      </div>
+      <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(22px, 2.6vw, 32px); display:flex; flex-direction:column; gap:12px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;">Cards and list rows</span>
+        <div style="background:#000000; color:#FFFFFF; border-radius:26px; padding:18px; display:flex; flex-direction:column; gap:12px;"><span style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#906F54;">Next reservation · Sun, Oct 11</span><span style="font-size:38px; font-weight:600; letter-spacing:-0.045em; line-height:0.9;">11:00 <span style="font-size:18px;">AM</span></span><span style="display:flex; gap:8px;"><span style="flex:1; display:flex; align-items:center; justify-content:center; height:42px; border-radius:999px; background:#FFFFFF; color:#000000; font-size:13.5px; font-weight:600;">Directions</span><span style="flex:1; display:flex; align-items:center; justify-content:center; height:42px; border-radius:999px; border:1px solid #4A4A4A; font-size:13.5px; font-weight:600;">Reschedule</span></span></div>
+        <div style="display:flex; gap:12px; align-items:center; background:#FFFFFF; border:1px solid #D8D6D2; border-radius:20px; padding:10px;"><span style="width:92px; height:68px; border-radius:14px; flex-shrink:0; background-color:#E7E4DF; background-image:url('photos/unified/studio-yoga.png'); background-size:cover; background-position:center; display:block;"></span><span style="display:flex; flex-direction:column; gap:4px; min-width:0;"><span style="font-size:15px; font-weight:600; letter-spacing:-0.02em;">List row with thumbnail</span><span style="font-size:12.5px; color:#6B6B6B;">20px radius · 14px thumb radius</span></span></div>
+        <span style="font-size:13.5px; line-height:1.5; color:#6B6B6B;">One black hero card per screen at most. Everything else is white with a 1px line, 20–26px radius, 14px apart.</span>
+      </div>
+      <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(22px, 2.6vw, 32px); display:flex; flex-direction:column; gap:14px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;">Calendar and time chips</span>
+        <div style="display:grid; grid-template-columns:repeat(7, 1fr); gap:4px;">
+          <sc-for list="{{ appDays }}" as="d" hint-placeholder-count="7"><span style="position:relative; display:flex; flex-direction:column; align-items:center; gap:4px; padding:10px 0; border-radius:16px; background:{{ d.bg }}; color:{{ d.fg }};"><span style="font-size:16px; font-weight:600;">{{ d.n }}</span><span style="font-size:11px;">{{ d.w }}</span><span style="position:absolute; bottom:3px; width:5px; height:5px; border-radius:50%; background:#906F54; display:block; opacity:{{ d.dot }};"></span></span></sc-for>
+        </div>
+        <div style="display:grid; grid-template-columns:repeat(3, 1fr); gap:8px;"><span style="height:42px; border-radius:999px; border:1px solid #D8D6D2; display:flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:600;">9:30 AM</span><span style="height:42px; border-radius:999px; background:#000000; color:#FFFFFF; display:flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:600;">10:15 AM</span><span style="height:42px; border-radius:999px; border:1px solid #ECEAE6; color:#C9C7C2; display:flex; align-items:center; justify-content:center; font-size:13.5px; font-weight:600;">11:00 AM</span></div>
+        <span style="font-size:13.5px; line-height:1.5; color:#6B6B6B;">Selected is solid black. A bronze dot marks days with openings or classes. Unavailable is #C9C7C2 and not tappable.</span>
+      </div>
+      <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(22px, 2.6vw, 32px); display:flex; flex-direction:column; gap:14px; background:#E7E4DF;"><span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;">Bottom sheet</span>
+        <div style="border-radius:28px 28px 0 0; background:#FFFFFF; padding:10px 20px 22px; display:flex; flex-direction:column; gap:14px; box-shadow:0 -12px 40px rgba(0,0,0,0.12); margin-top:auto;"><span style="align-self:center; width:40px; height:5px; border-radius:3px; background:#D8D6D2; display:block;"></span><span style="font-size:22px; font-weight:600; letter-spacing:-0.03em;">Reschedule <em style="font-family:'Instrument Serif', Georgia, serif; font-style:italic; font-weight:400; color:#906F54;">visit?</em></span><span style="font-size:15px; line-height:1.5; color:#6B6B6B;">We'll hold your 11:00 AM slot until you pick a new time.</span><span style="display:flex; align-items:center; justify-content:center; height:54px; border-radius:999px; background:#000000; color:#FFFFFF; font-size:15px; font-weight:600;">Choose a new time</span><span style="display:flex; align-items:center; justify-content:center; height:44px; font-size:15px; font-weight:600;">Keep my reservation</span></div>
+        <span style="font-size:13.5px; line-height:1.5; color:#6B6B6B;">28px top corners, 40×5 grabber, one black primary and one text action. Scrim is black at 40%.</span>
+      </div>
+    </div>
+  </section>
+  <section id="app-forms" style="max-width:1440px; margin:0 auto; padding:clamp(56px, 7vw, 112px) clamp(16px, 3vw, 32px) 0; scroll-margin-top:72px;">
+    <div style="display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; border-bottom:1px solid #D8D6D2; padding-bottom:18px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">13</span><h2 style="font-size:clamp(32px, 4.4vw, 64px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1;">Inputs &amp; states.</h2><span style="font-size:14px; color:#6B6B6B;">Every control, every condition</span></div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap:14px; margin-top:28px;">
+      <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(22px, 2.6vw, 32px); display:flex; flex-direction:column; gap:16px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;">Text fields · 52px, 16px radius</span>
+        <label style="display:flex; flex-direction:column; gap:8px;"><span style="font-size:13px; font-weight:600;">Default</span><span style="display:flex; align-items:center; gap:10px; height:52px; padding:0 16px; border-radius:16px; background:#FFFFFF; border:1.5px solid #D8D6D2; font-size:16px;"><span style="color:#8B8B8B;">Email address</span></span></label>
+        <label style="display:flex; flex-direction:column; gap:8px;"><span style="font-size:13px; font-weight:600;">Focused</span><span style="display:flex; align-items:center; gap:10px; height:52px; padding:0 16px; border-radius:16px; background:#FFFFFF; border:1.5px solid #000000; font-size:16px;"><span>ocean@email.com</span><span style="width:1.5px; height:20px; background:#000; display:block;"></span></span></label>
+        <label style="display:flex; flex-direction:column; gap:8px;"><span style="font-size:13px; font-weight:600;">Error</span><span style="display:flex; align-items:center; gap:10px; height:52px; padding:0 16px; border-radius:16px; background:#FFFFFF; border:1.5px solid #9A3B2E; font-size:16px;"><span>ocean@</span></span><span style="font-size:12.5px; color:#9A3B2E; font-weight:500;">Enter a full email address.</span></label>
+        <label style="display:flex; flex-direction:column; gap:8px;"><span style="font-size:13px; font-weight:600;">Disabled</span><span style="display:flex; align-items:center; gap:10px; height:52px; padding:0 16px; border-radius:16px; background:#FFFFFF; border:1.5px solid #ECEAE6; font-size:16px;"><span style="color:#C9C7C2;">Member ID</span></span></label>
+      </div>
+      <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(22px, 2.6vw, 32px); display:flex; flex-direction:column; gap:16px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;">Search, toggles, selection</span>
+        <span style="display:flex; align-items:center; gap:12px; height:50px; padding:0 8px 0 18px; border-radius:999px; background:#FFFFFF; border:1px solid #D8D6D2;"><span style="color:#6B6B6B; display:flex;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a7 7 0 1 0 14 0 7 7 0 1 0-14 0M20 20l-3.5-3.5"></path></svg></span><span style="flex:1; font-size:15px; color:#8B8B8B;">Search health topics</span></span>
+        <span style="display:flex; align-items:center; justify-content:space-between; min-height:44px;"><span style="font-size:15px; font-weight:500;">Appointment reminders</span><span style="width:52px; height:32px; border-radius:999px; background:#697368; padding:3px; box-sizing:border-box; display:flex; justify-content:flex-end;"><span style="width:26px; height:26px; border-radius:50%; background:#FFFFFF; display:block;"></span></span></span>
+        <span style="display:flex; align-items:center; justify-content:space-between; min-height:44px;"><span style="font-size:15px; font-weight:500;">Marketing emails</span><span style="width:52px; height:32px; border-radius:999px; background:#D8D6D2; padding:3px; box-sizing:border-box; display:flex;"><span style="width:26px; height:26px; border-radius:50%; background:#FFFFFF; display:block;"></span></span></span>
+        <span style="display:flex; align-items:center; gap:12px; min-height:44px;"><span style="width:24px; height:24px; border-radius:8px; background:#000000; color:#FFFFFF; display:flex; align-items:center; justify-content:center;"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"></path></svg></span><span style="font-size:15px;">Checkbox, selected</span></span>
+        <span style="display:flex; align-items:center; gap:12px; min-height:44px;"><span style="width:24px; height:24px; border-radius:50%; border:1.5px solid #000000; display:flex; align-items:center; justify-content:center; box-sizing:border-box;"><span style="width:12px; height:12px; border-radius:50%; background:#000000; display:block;"></span></span><span style="font-size:15px;">Radio, selected</span></span>
+        <span style="display:flex; gap:8px; flex-wrap:wrap;"><span style="height:38px; padding:0 16px; border-radius:999px; background:#000000; color:#FFFFFF; display:inline-flex; align-items:center; font-size:13.5px; font-weight:600;">All</span><span style="height:38px; padding:0 16px; border-radius:999px; border:1px solid #D8D6D2; display:inline-flex; align-items:center; font-size:13.5px; font-weight:600;">Mental health</span><span style="height:38px; padding:0 16px; border-radius:999px; border:1px solid #D8D6D2; display:inline-flex; align-items:center; font-size:13.5px; font-weight:600;">Pediatrics</span></span>
+      </div>
+      <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(22px, 2.6vw, 32px); display:flex; flex-direction:column; gap:12px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;">Button states · 54px</span>
+        <span style="display:flex; align-items:center; justify-content:center; height:54px; border-radius:999px; background:#000000; color:#FFFFFF; font-size:15px; font-weight:600;">Default</span>
+        <span style="display:flex; align-items:center; justify-content:center; height:54px; border-radius:999px; background:#4A4A4A; color:#FFFFFF; font-size:15px; font-weight:600; transform:scale(0.98);">Pressed · 98% scale</span>
+        <span style="display:flex; align-items:center; justify-content:center; gap:6px; height:54px; border-radius:999px; background:#000000; color:#FFFFFF;"><span style="width:6px; height:6px; border-radius:50%; background:#FFFFFF; display:block; animation:bhm-dot 1.2s ease-in-out infinite;"></span><span style="width:6px; height:6px; border-radius:50%; background:#FFFFFF; display:block; animation:bhm-dot 1.2s ease-in-out 0.15s infinite;"></span><span style="width:6px; height:6px; border-radius:50%; background:#FFFFFF; display:block; animation:bhm-dot 1.2s ease-in-out 0.3s infinite;"></span></span>
+        <span style="display:flex; align-items:center; justify-content:center; height:54px; border-radius:999px; background:#ECEAE6; color:#8B8B8B; font-size:15px; font-weight:600;">Disabled</span>
+        <span style="display:flex; align-items:center; justify-content:center; height:54px; border-radius:999px; background:#697368; color:#FFFFFF; font-size:15px; font-weight:600;">Success · Confirmed</span>
+      </div>
+      <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(22px, 2.6vw, 32px); display:flex; flex-direction:column; gap:16px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;">Screen states</span>
+        <div style="border-radius:18px; background:#F4F3F1; padding:22px; display:flex; flex-direction:column; align-items:center; text-align:center; gap:10px;"><img src="assets/bh-ring-black.png" alt="" style="width:36px; height:36px; object-fit:contain; display:block; opacity:0.35;"><span style="font-size:17px; font-weight:600; letter-spacing:-0.02em;">No classes today.</span><span style="font-size:14px; color:#6B6B6B;">Your next is Wednesday.</span><span style="margin-top:4px; height:42px; padding:0 20px; border-radius:999px; background:#000; color:#FFF; display:inline-flex; align-items:center; font-size:13.5px; font-weight:600;">Book a class</span></div>
+        <div style="display:flex; flex-direction:column; gap:10px;"><span style="height:16px; width:60%; border-radius:8px; background:#ECEAE6; display:block; animation:bh-pulse 1.6s ease-in-out infinite;"></span><span style="height:12px; width:90%; border-radius:6px; background:#ECEAE6; display:block; animation:bh-pulse 1.6s ease-in-out 0.2s infinite;"></span><span style="height:12px; width:75%; border-radius:6px; background:#ECEAE6; display:block; animation:bh-pulse 1.6s ease-in-out 0.4s infinite;"></span></div>
+        <div style="display:flex; align-items:center; gap:12px; padding:12px 14px; border-radius:16px; background:#FFFFFF; border:1.5px solid #9A3B2E;"><span style="color:#9A3B2E; display:flex;"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8v5M12 16.5v.5M4 12a8 8 0 1 0 16 0 8 8 0 1 0-16 0"></path></svg></span><span style="font-size:14px; line-height:1.4;">We couldn't send that. <span style="font-weight:600; border-bottom:1px solid currentColor;">Try again</span></span></div>
+        <span style="font-size:13.5px; line-height:1.5; color:#6B6B6B;">Empty: faded ring, one line, one action. Loading: pulsing #ECEAE6 bars, never a spinner. Error: #9A3B2E, used only for errors.</span>
+      </div>
+    </div>
+  </section>
+  <section id="app-layout" style="max-width:1440px; margin:0 auto; padding:clamp(56px, 7vw, 112px) clamp(16px, 3vw, 32px) 0; scroll-margin-top:72px;">
+    <div style="display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; border-bottom:1px solid #D8D6D2; padding-bottom:18px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">14</span><h2 style="font-size:clamp(32px, 4.4vw, 64px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1;">Mobile layout.</h2><span style="font-size:14px; color:#6B6B6B;">Margins, targets, safe areas</span></div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap:14px; margin-top:28px; align-items:stretch;">
+      <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(22px, 2.6vw, 32px); display:flex; justify-content:center; background:#E7E4DF;">
+        <div style="position:relative; width:230px; height:470px; border-radius:36px; background:#F4F3F1; border:6px solid #0E0E0E; overflow:hidden; box-sizing:content-box;">
+          <span style="position:absolute; left:0; right:0; top:0; height:32px; background:rgba(144,111,84,0.22); display:flex; align-items:center; justify-content:center; font-size:10px; font-weight:700; color:#906F54;">STATUS · 54</span>
+          <span style="position:absolute; left:0; top:32px; bottom:52px; width:12px; background:rgba(105,115,104,0.25); display:block;"></span>
+          <span style="position:absolute; right:0; top:32px; bottom:52px; width:12px; background:rgba(105,115,104,0.25); display:block;"></span>
+          <span style="position:absolute; left:12px; right:12px; top:44px; height:60px; border-radius:14px; background:#000000; display:block;"></span>
+          <span style="position:absolute; left:12px; right:12px; top:112px; height:60px; border-radius:14px; background:#FFFFFF; border:1px solid #D8D6D2; display:block; box-sizing:border-box;"></span>
+          <span style="position:absolute; left:12px; right:12px; top:180px; height:120px; border-radius:14px; background:#FFFFFF; border:1px solid #D8D6D2; display:block; box-sizing:border-box;"></span>
+          <span style="position:absolute; left:50%; top:104px; margin-left:-16px; font-size:9px; font-weight:700; color:#906F54;">14</span>
+          <span style="position:absolute; left:16px; top:230px; font-size:10px; font-weight:700; color:#697368;">20px margins</span>
+          <span style="position:absolute; left:0; right:0; bottom:0; height:52px; background:rgba(144,111,84,0.22); display:flex; align-items:center; justify-content:center; font-size:10px; font-weight:700; color:#906F54;">TAB BAR · 83</span>
+        </div>
+      </div>
+      <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(22px, 2.6vw, 32px); display:flex; flex-direction:column; gap:4px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;">Rules</span>
+        <sc-for list="{{ appLayout }}" as="r" hint-placeholder-count="7"><span style="display:grid; grid-template-columns:110px minmax(0, 1fr); gap:14px; padding:13px 0; border-bottom:1px solid #ECEAE6; font-size:14.5px; line-height:1.45;"><span style="font-weight:600;">{{ r.k }}</span><span style="color:#4A4A4A;">{{ r.v }}</span></span></sc-for>
+      </div>
+      <div style="grid-column:1 / -1; border-radius:26px; background:#0F100F; color:#EFEEEA; padding:clamp(22px, 2.6vw, 32px); display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap:14px 24px; align-items:center;"><span style="grid-column:1 / -1; font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#906F54;">Dark mode in the app</span>
+        <div style="background:#EFEEEA; color:#0F100F; border-radius:22px; padding:16px; display:flex; flex-direction:column; gap:8px;"><span style="font-size:11px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#906F54;">Hero card flips to light</span><span style="font-size:30px; font-weight:600; letter-spacing:-0.045em; line-height:0.9;">11:00 AM</span></div>
+        <div style="background:#191B19; border:1px solid #2C2E2C; border-radius:18px; padding:14px; display:flex; flex-direction:column; gap:3px;"><span style="font-size:15px; font-weight:600;">Surface card</span><span style="font-size:13px; color:#A5A5A0;">#191B19 with #2C2E2C line</span></div>
+        <span style="display:flex; gap:8px;"><span style="flex:1; height:44px; border-radius:999px; background:#EFEEEA; color:#0F100F; display:flex; align-items:center; justify-content:center; font-size:14px; font-weight:600;">Primary</span><span style="flex:1; height:44px; border-radius:999px; border:1px solid #2C2E2C; display:flex; align-items:center; justify-content:center; font-size:14px; font-weight:600;">Secondary</span></span>
+        <span style="grid-column:1 / -1; font-size:13.5px; line-height:1.5; color:#A5A5A0;">Follow the system setting. Black surfaces become #EFEEEA with dark text. Bronze and sage never change.</span>
+      </div>
+    </div>
+  </section>
+  <section id="handoff" style="max-width:1440px; margin:0 auto; padding:clamp(56px, 7vw, 112px) clamp(16px, 3vw, 32px) 0; scroll-margin-top:72px;">
+    <div style="display:flex; align-items:baseline; gap:16px; flex-wrap:wrap; border-bottom:1px solid #D8D6D2; padding-bottom:18px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">15</span><h2 style="font-size:clamp(32px, 4.4vw, 64px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; flex:1;">Developer handoff.</h2><span style="font-size:14px; color:#6B6B6B;">Copy these values exactly</span></div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap:14px; margin-top:28px;">
+      <div style="border-radius:26px; background:#000000; color:#FFFFFF; padding:clamp(22px, 2.6vw, 32px); display:flex; flex-direction:column; gap:14px;">
+        <span style="display:flex; align-items:center; justify-content:space-between; gap:12px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#906F54;">Design tokens · JSON</span><button onClick="{{ copyTokens }}" style="height:36px; padding:0 16px; border-radius:999px; border:1px solid #4A4A4A; background:transparent; color:#FFFFFF; font-family:inherit; font-size:13px; font-weight:600; cursor:pointer;" style-hover="background:#FFFFFF; color:#000000;">{{ copyLabel }}</button></span>
+        <pre style="margin:0; font-family:ui-monospace, SFMono-Regular, Menlo, monospace; font-size:12.5px; line-height:1.6; color:#EFEEEA; white-space:pre-wrap; word-break:break-word; max-height:520px; overflow:auto;">{{ tokens }}</pre>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:14px;">
+        <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(22px, 2.6vw, 32px); display:flex; flex-direction:column; gap:14px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;">Assets</span>
+          <a href="assets/bh-ring-black.png" download style="display:flex; align-items:center; gap:14px; padding:10px 14px 10px 10px; border-radius:18px; border:1px solid #D8D6D2;" style-hover="border-color:#000000; color:#000000;"><span style="width:48px; height:48px; border-radius:12px; background:#F4F3F1; display:flex; align-items:center; justify-content:center;"><img src="assets/bh-ring-black.png" alt="" style="width:30px; height:30px; object-fit:contain; display:block;"></span><span style="display:flex; flex-direction:column; gap:2px; flex:1;"><span style="font-size:15px; font-weight:600;">Ring, black</span><span style="font-size:12.5px; color:#6B6B6B;">PNG · for light grounds</span></span><span style="font-size:13px; font-weight:600;">Download ↓</span></a>
+          <a href="assets/bh-ring-white.png" download style="display:flex; align-items:center; gap:14px; padding:10px 14px 10px 10px; border-radius:18px; border:1px solid #D8D6D2;" style-hover="border-color:#000000; color:#000000;"><span style="width:48px; height:48px; border-radius:12px; background:#000000; display:flex; align-items:center; justify-content:center;"><img src="assets/bh-ring-white.png" alt="" style="width:30px; height:30px; object-fit:contain; display:block;"></span><span style="display:flex; flex-direction:column; gap:2px; flex:1;"><span style="font-size:15px; font-weight:600;">Ring, white</span><span style="font-size:12.5px; color:#6B6B6B;">PNG · for dark and colour grounds</span></span><span style="font-size:13px; font-weight:600;">Download ↓</span></a>
+          <button onClick="{{ downloadIcons }}" style="display:flex; align-items:center; gap:14px; padding:10px 14px 10px 10px; border-radius:18px; border:1px solid #D8D6D2; background:#FFFFFF; font-family:inherit; text-align:left; cursor:pointer; color:#000000;" style-hover="border-color:#000000;"><span style="width:48px; height:48px; border-radius:12px; background:#697368; color:#FFFFFF; display:flex; align-items:center; justify-content:center;"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"></path></svg></span><span style="display:flex; flex-direction:column; gap:2px; flex:1;"><span style="font-size:15px; font-weight:600;">Icon set, 16 icons</span><span style="font-size:12.5px; color:#6B6B6B;">One SVG sprite · 24px grid · 1.8 stroke</span></span><span style="font-size:13px; font-weight:600;">Download ↓</span></button>
+        </div>
+        <div style="border-radius:26px; background:#FFFFFF; border:1px solid #D8D6D2; padding:clamp(22px, 2.6vw, 32px); display:flex; flex-direction:column; gap:10px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;">Fonts</span>
+          <span style="font-size:15px; line-height:1.5; color:#4A4A4A;"><strong style="color:#000; font-weight:600;">Instrument Sans</strong> 400, 500, 600, 700 and <strong style="color:#000; font-weight:600;">Instrument Serif</strong> Italic 400. Both are free on Google Fonts under the Open Font License, so they can be bundled in the iOS and Android apps.</span>
+          <a href="https://fonts.google.com/specimen/Instrument+Sans" target="_blank" rel="noopener" style="align-self:flex-start; font-size:14px; font-weight:600; border-bottom:1px solid currentColor; padding-bottom:2px;">Instrument Sans on Google Fonts</a>
+          <a href="https://fonts.google.com/specimen/Instrument+Serif" target="_blank" rel="noopener" style="align-self:flex-start; font-size:14px; font-weight:600; border-bottom:1px solid currentColor; padding-bottom:2px;">Instrument Serif on Google Fonts</a>
+        </div>
+        <div style="border-radius:26px; background:#906F54; color:#FFFFFF; padding:clamp(22px, 2.6vw, 32px); display:flex; flex-direction:column; gap:10px;"><span style="font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; color:#FFFFFF;">Still needed from Baker Health</span>
+          <span style="font-size:15px; line-height:1.5;">A vector (SVG) master of the brush ring, the app icon artwork, and real photography for app content. The ring files here are PNG cut from the website logo.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { copied: false };
+  downloadIcons() {
+    const icons = this.renderVals().icons;
+    const body = icons.map(i => '  <symbol id="bh-' + i.name.toLowerCase() + '" viewBox="0 0 24 24"><path d="' + i.d + '" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>').join("\n");
+    const svg = '<svg xmlns="http://www.w3.org/2000/svg">\n' + body + '\n</svg>\n';
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([svg], { type: "image/svg+xml" }));
+    a.download = "baker-health-icons.svg";
+    document.body.appendChild(a); a.click(); a.remove();
+  }
+
+  renderVals() {
+    return {
+      appScale: [
+        { name: "Screen title", spec: "34 / 34 · 600 · −0.04em", size: "34px", weight: 600, track: "-0.04em", lh: "1", case: "none", color: "#000000", sample: "Make a reservation." },
+        { name: "Title", spec: "28 / 30 · 600 · −0.035em", size: "28px", weight: 600, track: "-0.035em", lh: "1.07", case: "none", color: "#000000", sample: "Your class schedule" },
+        { name: "Card title", spec: "22 / 26 · 600 · −0.03em", size: "22px", weight: 600, track: "-0.03em", lh: "1.18", case: "none", color: "#000000", sample: "Ocean Pourkanan" },
+        { name: "Headline", spec: "17 / 22 · 600 · −0.02em", size: "17px", weight: 600, track: "-0.02em", lh: "1.3", case: "none", color: "#000000", sample: "Sensory Friendly Halloween" },
+        { name: "Body", spec: "15 / 21 · 400", size: "15px", weight: 400, track: "0", lh: "1.4", case: "none", color: "#4A4A4A", sample: "Are you still able to make it today at 11:00 AM?" },
+        { name: "Body small", spec: "13 / 18 · 400", size: "13px", weight: 400, track: "0", lh: "1.4", case: "none", color: "#6B6B6B", sample: "Dr. Brian Legg · Clinical Psychologist" },
+        { name: "Eyebrow", spec: "11 / 14 · 700 · 0.14em caps", size: "11px", weight: 700, track: "0.14em", lh: "1.3", case: "uppercase", color: "#906F54", sample: "Next reservation" },
+        { name: "Tab label", spec: "10.5 / 12 · 600", size: "10.5px", weight: 600, track: "0", lh: "1.2", case: "none", color: "#000000", sample: "Reservations" }
+      ],
+      appDays: [["16","Fri"],["17","Sat"],["18","Sun"],["19","Mon"],["20","Tue"],["21","Wed"],["22","Thu"]].map((d, i) => ({ n: d[0], w: d[1], bg: i === 3 ? "#000000" : "transparent", fg: i === 3 ? "#FFFFFF" : (i < 3 ? "#C9C7C2" : "#000000"), dot: i > 4 ? 1 : 0 })),
+      appLayout: [
+        { k: "Side margins", v: "20px on every screen. Carousels bleed to the right edge." },
+        { k: "Tap targets", v: "44 × 44px minimum, even when the icon is 22px." },
+        { k: "Card gap", v: "14px between cards, 16–18px inside." },
+        { k: "Safe areas", v: "54px status bar on top. Tab bar is 83px including the home indicator." },
+        { k: "Pinned action", v: "One 54px black button, 20px from the sides, 30px above the bottom." },
+        { k: "Scrolling", v: "Vertical for the screen, horizontal only for photo and video rows." },
+        { k: "One accent", v: "One bronze italic word per screen title. One black hero card per screen." }
+      ],
+      tokens: "{\n  \"color\": {\n    \"bronze\": \"#906F54\",\n    \"sage\": \"#697368\",\n    \"grey\": \"#ACABAB\",\n    \"black\": \"#000000\",\n    \"error\": \"#9A3B2E\",\n    \"light\": {\n      \"bg\": \"#F4F3F1\",\n      \"surface\": \"#FFFFFF\",\n      \"line\": \"#D8D6D2\",\n      \"lineSoft\": \"#ECEAE6\",\n      \"placeholder\": \"#E7E4DF\",\n      \"ink\": \"#000000\",\n      \"inkMid\": \"#4A4A4A\",\n      \"inkSoft\": \"#6B6B6B\",\n      \"inkFaint\": \"#8B8B8B\",\n      \"disabled\": \"#C9C7C2\"\n    },\n    \"dark\": {\n      \"bg\": \"#0F100F\",\n      \"surface\": \"#191B19\",\n      \"line\": \"#2C2E2C\",\n      \"ink\": \"#EFEEEA\",\n      \"inkMid\": \"#B8B8B2\",\n      \"inkSoft\": \"#A5A5A0\",\n      \"inkFaint\": \"#8A8A85\"\n    }\n  },\n  \"font\": {\n    \"sans\": \"Instrument Sans\",\n    \"serifItalic\": \"Instrument Serif Italic\"\n  },\n  \"appType\": {\n    \"screenTitle\": [\n      34,\n      600,\n      -0.04\n    ],\n    \"title\": [\n      28,\n      600,\n      -0.035\n    ],\n    \"cardTitle\": [\n      22,\n      600,\n      -0.03\n    ],\n    \"headline\": [\n      17,\n      600,\n      -0.02\n    ],\n    \"body\": [\n      15,\n      400,\n      0\n    ],\n    \"bodySmall\": [\n      13,\n      400,\n      0\n    ],\n    \"eyebrow\": [\n      11,\n      700,\n      0.14\n    ],\n    \"tab\": [\n      10.5,\n      600,\n      0\n    ]\n  },\n  \"radius\": {\n    \"phonePanel\": 26,\n    \"sheet\": 28,\n    \"card\": 20,\n    \"chip\": 18,\n    \"field\": 16,\n    \"thumb\": 14,\n    \"iconTile\": 12,\n    \"pill\": 999\n  },\n  \"space\": {\n    \"xs\": 4,\n    \"sm\": 8,\n    \"md\": 14,\n    \"lg\": 20,\n    \"xl\": 24,\n    \"xxl\": 32\n  },\n  \"size\": {\n    \"tapMin\": 44,\n    \"buttonLg\": 54,\n    \"buttonMd\": 42,\n    \"field\": 52,\n    \"chip\": 38,\n    \"tabBar\": 83,\n    \"statusBar\": 54,\n    \"fab\": 56,\n    \"sideMargin\": 20\n  },\n  \"motion\": {\n    \"press\": \"120ms ease-out, scale 0.98\",\n    \"enter\": \"550ms cubic-bezier(.2,.8,.2,1)\",\n    \"sheet\": \"320ms ease-out\",\n    \"typingDot\": \"1200ms\"\n  }\n}",
+      copyLabel: this.state && this.state.copied ? "Copied" : "Copy",
+      copyTokens: () => { try { navigator.clipboard.writeText("{\n  \"color\": {\n    \"bronze\": \"#906F54\",\n    \"sage\": \"#697368\",\n    \"grey\": \"#ACABAB\",\n    \"black\": \"#000000\",\n    \"error\": \"#9A3B2E\",\n    \"light\": {\n      \"bg\": \"#F4F3F1\",\n      \"surface\": \"#FFFFFF\",\n      \"line\": \"#D8D6D2\",\n      \"lineSoft\": \"#ECEAE6\",\n      \"placeholder\": \"#E7E4DF\",\n      \"ink\": \"#000000\",\n      \"inkMid\": \"#4A4A4A\",\n      \"inkSoft\": \"#6B6B6B\",\n      \"inkFaint\": \"#8B8B8B\",\n      \"disabled\": \"#C9C7C2\"\n    },\n    \"dark\": {\n      \"bg\": \"#0F100F\",\n      \"surface\": \"#191B19\",\n      \"line\": \"#2C2E2C\",\n      \"ink\": \"#EFEEEA\",\n      \"inkMid\": \"#B8B8B2\",\n      \"inkSoft\": \"#A5A5A0\",\n      \"inkFaint\": \"#8A8A85\"\n    }\n  },\n  \"font\": {\n    \"sans\": \"Instrument Sans\",\n    \"serifItalic\": \"Instrument Serif Italic\"\n  },\n  \"appType\": {\n    \"screenTitle\": [\n      34,\n      600,\n      -0.04\n    ],\n    \"title\": [\n      28,\n      600,\n      -0.035\n    ],\n    \"cardTitle\": [\n      22,\n      600,\n      -0.03\n    ],\n    \"headline\": [\n      17,\n      600,\n      -0.02\n    ],\n    \"body\": [\n      15,\n      400,\n      0\n    ],\n    \"bodySmall\": [\n      13,\n      400,\n      0\n    ],\n    \"eyebrow\": [\n      11,\n      700,\n      0.14\n    ],\n    \"tab\": [\n      10.5,\n      600,\n      0\n    ]\n  },\n  \"radius\": {\n    \"phonePanel\": 26,\n    \"sheet\": 28,\n    \"card\": 20,\n    \"chip\": 18,\n    \"field\": 16,\n    \"thumb\": 14,\n    \"iconTile\": 12,\n    \"pill\": 999\n  },\n  \"space\": {\n    \"xs\": 4,\n    \"sm\": 8,\n    \"md\": 14,\n    \"lg\": 20,\n    \"xl\": 24,\n    \"xxl\": 32\n  },\n  \"size\": {\n    \"tapMin\": 44,\n    \"buttonLg\": 54,\n    \"buttonMd\": 42,\n    \"field\": 52,\n    \"chip\": 38,\n    \"tabBar\": 83,\n    \"statusBar\": 54,\n    \"fab\": 56,\n    \"sideMargin\": 20\n  },\n  \"motion\": {\n    \"press\": \"120ms ease-out, scale 0.98\",\n    \"enter\": \"550ms cubic-bezier(.2,.8,.2,1)\",\n    \"sheet\": \"320ms ease-out\",\n    \"typingDot\": \"1200ms\"\n  }\n}"); } catch (e) {} this.setState({ copied: true }); setTimeout(() => this.setState({ copied: false }), 1600); },
+      downloadIcons: () => this.downloadIcons(),
+      brand: [
+        { name: "Bronze", hex: "#906F54", ink: "#FFFFFF", use: "The accent. Italic headline word, rules, ticks, hover." },
+        { name: "Sage", hex: "#697368", ink: "#FFFFFF", use: "Status, open now, nav reservation button, calm panels." },
+        { name: "Grey", hex: "#ACABAB", ink: "#000000", use: "Quiet panels and secondary tiles. Black text only." },
+        { name: "Black", hex: "#000000", ink: "#FFFFFF", use: "Primary buttons, nav, footer, statement panels." }
+      ],
+      neutrals: [
+        { name: "Background", hex: "#F4F3F1", token: "--bh-bg" },
+        { name: "Surface", hex: "#FFFFFF", token: "--bh-surface" },
+        { name: "Placeholder", hex: "#E7E4DF", token: "photo ground" },
+        { name: "Line", hex: "#D8D6D2", token: "--bh-line" },
+        { name: "Ink mid", hex: "#4A4A4A", token: "--bh-ink-mid" },
+        { name: "Ink soft", hex: "#6B6B6B", token: "--bh-ink-soft" },
+        { name: "Ink", hex: "#000000", token: "--bh-ink" }
+      ],
+      scale: [
+        { name: "Display", spec: "52–152px · 600 · −0.06em", size: "clamp(48px, 7vw, 112px)", weight: 600, track: "-0.06em", lh: "0.88", case: "none", color: "#000000", sample: "Your doctor, on call." },
+        { name: "Heading 2", spec: "34–88px · 600 · −0.05em", size: "clamp(32px, 4.4vw, 64px)", weight: 600, track: "-0.045em", lh: "0.95", case: "none", color: "#000000", sample: "Everything included." },
+        { name: "Heading 3", spec: "20–28px · 600 · −0.03em", size: "clamp(20px, 2vw, 28px)", weight: 600, track: "-0.03em", lh: "1.1", case: "none", color: "#000000", sample: "Same-day reservations" },
+        { name: "Stat", spec: "40–76px · 600 · −0.06em", size: "clamp(40px, 4.6vw, 76px)", weight: 600, track: "-0.06em", lh: "0.86", case: "none", color: "#906F54", sample: "24/7" },
+        { name: "Lead", spec: "17–21px · 400 · 1.5", size: "clamp(17px, 1.4vw, 21px)", weight: 400, track: "0", lh: "1.5", case: "none", color: "#4A4A4A", sample: "Text your own doctor at any hour, get seen the same day, and never sit in a waiting room." },
+        { name: "Body", spec: "15–16px · 400 · 1.55", size: "15.5px", weight: 400, track: "0", lh: "1.55", case: "none", color: "#6B6B6B", sample: "Clinical visits run through your insurance as usual. Your membership covers everything around them." },
+        { name: "Eyebrow", spec: "12px · 600–700 · 0.16em caps", size: "12px", weight: 700, track: "0.16em", lh: "1.2", case: "uppercase", color: "#906F54", sample: "Baker Health Membership" }
+      ],
+      radii: [
+        { r: "26–28px", use: "Section panels and colour tiles", bg: "#000000" },
+        { r: "22px", use: "Photo cards and media", bg: "#E7E4DF" },
+        { r: "18px", use: "Notification chips, small cards", bg: "#FFFFFF" },
+        { r: "12px", use: "Icon tiles, thumbnails", bg: "#697368" },
+        { r: "999px", use: "Every button, pill and tag", bg: "#906F54" }
+      ],
+      space: [
+        { px: "8px", use: "inline gaps" },
+        { px: "14px", use: "between panels" },
+        { px: "24px", use: "inside chips and cards" },
+        { px: "32px", use: "page side padding" },
+        { px: "48px", use: "header to content" },
+        { px: "88px", use: "section gap, mobile" },
+        { px: "160px", use: "section gap, desktop" }
+      ],
+      icons: [
+        { name: "Chat", d: "M4 5h16v11H9l-5 4z" },
+        { name: "Calendar", d: "M3 5h18v16H3zM3 10h18M8 3v4M16 3v4" },
+        { name: "Booked", d: "M3 5h18v16H3zM3 10h18M8 3v4M16 3v4M9 15l2 2 4-4" },
+        { name: "Clock", d: "M4 12a8 8 0 1 0 16 0 8 8 0 1 0-16 0M12 7v5l3 2" },
+        { name: "Location", d: "M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11zM12 7.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 1 0 0-5" },
+        { name: "Phone", d: "M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2" },
+        { name: "Heart", d: "M12 21s-8-5.5-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.5-8 11-8 11z" },
+        { name: "Pulse", d: "M3 12h4l3-7 4 14 3-7h4" },
+        { name: "Yoga", d: "M12 3a2 2 0 1 0 0 4 2 2 0 1 0 0-4M12 8v6M5 19c2.5-4 4.5-5 7-5s4.5 1 7 5M6 11l6 2 6-2" },
+        { name: "Labs", d: "M9 3h6M10 3v6l-5 9a2 2 0 0 0 2 3h10a2 2 0 0 0 2-3l-5-9V3" },
+        { name: "Home", d: "M3 11l9-8 9 8v9a2 2 0 0 1-2 2h-4v-7h-6v7H5a2 2 0 0 1-2-2z" },
+        { name: "Video", d: "M3 6h13v12H3zM16 10l5-3v10l-5-3z" },
+        { name: "Family", d: "M8 7a2.5 2.5 0 1 0 0 .1M16 8a2 2 0 1 0 0 .1M3 20c0-4 2.5-6 5-6s5 2 5 6M13 20c0-3 1.5-5 3-5s3 2 3 5" },
+        { name: "Shield", d: "M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4" },
+        { name: "Arrow", d: "M5 12h14M13 6l6 6-6 6" },
+        { name: "Plus", d: "M12 5v14M5 12h14" }
+      ],
+      photos: [
+        { src: "photos/unified/paramus-1.png", label: "Reception" },
+        { src: "photos/unified/manhattan-2.png", label: "Lounge" },
+        { src: "photos/unified/studio-yoga.png", label: "Baker Studio" },
+        { src: "photos/unified/edgewater-1.png", label: "Waiting room" }
+      ],
+      motionRules: [
+        { t: "One drawing style", d: "Thin 2px black or white lines with a single bronze accent. No fills, no gradients." },
+        { t: "Motion with a reason", d: "Each animation illustrates what the section says. Nothing floats for decoration." },
+        { t: "Two or three per page", d: "Beside a section heading or inside a colour panel. Never over photos or body text." },
+        { t: "Slow and respectful", d: "Loops of 3 to 5 seconds, 24s photo pans, and everything stops for reduced motion." }
+      ],
+      voice: [
+        { t: "Members, not patients", yes: "Members text their doctor.", no: "Patients can submit a request." },
+        { t: "Plain and warm", yes: "Booked at 9. Seen by 4:30.", no: "Expedited same-day scheduling solutions" },
+        { t: "No dashes, no emoji", yes: "A fever, answered in minutes.", no: "A fever — answered in minutes! 🩺" },
+        { t: "One bronze word", yes: "Your doctor, on call.", no: "YOUR DOCTOR, ON CALL!" }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

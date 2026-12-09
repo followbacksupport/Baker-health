@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<title>Careers · Baker Health</title>
+<meta name="description" content="Why you should not work at Baker Health, unless it is a calling. Clinicians, wellness leaders and builders reimagining what healthcare feels like, across New York and New Jersey.">
+<meta property="og:title" content="Careers · Baker Health">
+<meta property="og:description" content="Concierge primary and pediatric care for under $17 a month, at 8 locations across New York and New Jersey.">
+<meta property="og:image" content="photos/unified/manhattan-1.png">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="f/91c0d8f3e1.css" rel="stylesheet">
+<style>
+  html, body { margin:0; padding:0; background:#000000; }
+  * { box-sizing:border-box; }
+  a { color:inherit; text-decoration:none; }
+  a:hover { color:inherit; }
+  ::selection { background:#697368; color:#FFFFFF; }
+  @keyframes bh-pan { from { transform:scale(1.04) translate(1.5%, 0); } to { transform:scale(1.12) translate(-1.5%, -2%); } }
+  @keyframes bh-kb { from { transform:scale(1.02); } to { transform:scale(1.12) translate(-2%, -1%); } }
+  @keyframes bh-breathe { 0%, 100% { transform:scale(0.82); opacity:0.35; } 50% { transform:scale(1); opacity:0.9; } }
+  @keyframes bh-draw { from { stroke-dashoffset:1200; } to { stroke-dashoffset:0; } }
+  @keyframes bh-drop { 0% { transform:translateY(0); opacity:0; } 15% { opacity:1; } 85% { opacity:1; } 100% { transform:translateY(70px); opacity:0; } }
+  @keyframes bh-glow { 0%, 100% { opacity:0.45; transform:translate(-50%, -50%) scale(0.92); } 50% { opacity:0.85; transform:translate(-50%, -50%) scale(1.05); } }
+  @keyframes bh-marquee { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+  @keyframes bh-in { 0%, 6% { opacity:0; transform:translateY(10px); } 16%, 92% { opacity:1; transform:translateY(0); } 100% { opacity:0; transform:translateY(-6px); } }
+  @keyframes bh-typing { 0%, 100% { opacity:0.25; transform:translateY(0); } 50% { opacity:1; transform:translateY(-2px); } }
+  @keyframes bh-grow { 0% { transform:scaleY(0.06); } 55%, 100% { transform:scaleY(1); } }
+  @keyframes bh-ring { 0% { stroke-dashoffset:151; } 60%, 100% { stroke-dashoffset:41; } }
+  @keyframes bh-sweep { 0% { transform:translateY(-100%); } 100% { transform:translateY(320%); } }
+  @keyframes bh-pulse { 0%, 100% { opacity:0.45; } 50% { opacity:1; } }
+  @keyframes bh-strip { from { transform:translateX(0); } to { transform:translateX(-50%); } }
+  @keyframes bh-dot { 0%, 80%, 100% { opacity:0.3; transform:translateY(0); } 40% { opacity:1; transform:translateY(-3px); } }
+  @keyframes bh-drift { 0% { transform:translate3d(0,0,0); } 50% { transform:translate3d(-14px,-10px,0); } 100% { transform:translate3d(0,0,0); } }
+  @keyframes bh-fill { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+  @keyframes bh-up { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:translateY(0); } }
+  @keyframes bh-dropin { from { opacity:0; transform:translateY(-22px) scale(0.5); } to { opacity:1; transform:translateY(0) scale(1); } }
+  @keyframes bh-spin { from { opacity:0; transform:rotate(-10deg) scale(0.8); } to { opacity:1; transform:rotate(0) scale(1); } }
+  @keyframes bh-slide-l { from { opacity:0; transform:translateX(-36px); } to { opacity:1; transform:translateX(0); } }
+  @keyframes bh-slide-r { from { opacity:0; transform:translateX(36px); } to { opacity:1; transform:translateX(0); } }
+  @keyframes bh-pop { 0% { opacity:0; transform:scale(0.6); } 70% { opacity:1; transform:scale(1.06); } 100% { opacity:1; transform:scale(1); } }
+  @keyframes bh-roll { from { transform:translateY(0); } to { transform:translateY(-10em); } }
+  @keyframes bh-rise { from { transform:translateY(0); } to { transform:translateY(-50%); } }
+  @keyframes bh-rotate { to { transform:rotate(360deg); } }
+  :root {
+    --bh-bg:#F4F3F1; --bh-surface:#FFFFFF; --bh-panel:#000000;
+    --bh-ink:#000000; --bh-ink-mid:#4A4A4A; --bh-ink-soft:#6B6B6B; --bh-ink-faint:#8B8B8B;
+    --bh-line:#D8D6D2; --bh-ph-a:#E2E0DC; --bh-ph-b:#ECEAE6;
+    --bh-hover-bg:#000000; --bh-hover-ink:#FFFFFF;
+    --bh-hero-bg:var(--bh-bg); --bh-hero-ink:#000000; --bh-hero-sub:#4A4A4A; --bh-hero-muted:#8B8B8B; --bh-hero-line:rgba(0,0,0,0.12); --bh-hero-border:rgba(0,0,0,0.25); --bh-hero-hover-bg:#000000; --bh-hero-hover-ink:#FFFFFF;
+    --bh-logo-ink:block; --bh-logo-pale:none;
+  }
+  [data-bh-theme="dark"] {
+    --bh-bg:#0F100F; --bh-surface:#191B19; --bh-panel:#050605;
+    --bh-ink:#EFEEEA; --bh-ink-mid:#B8B8B2; --bh-ink-soft:#A5A5A0; --bh-ink-faint:#8A8A85;
+    --bh-line:#2C2E2C; --bh-ph-a:#202220; --bh-ph-b:#191B19;
+    --bh-hover-bg:#F4F3F1; --bh-hover-ink:#0F100F;
+    --bh-hero-bg:#0B0B0B; --bh-hero-ink:#FFFFFF; --bh-hero-sub:#DCDCDA; --bh-hero-muted:#8B8B8B; --bh-hero-line:rgba(255,255,255,0.14); --bh-hero-border:rgba(255,255,255,0.3); --bh-hero-hover-bg:#FFFFFF; --bh-hero-hover-ink:#000000;
+    --bh-logo-ink:none; --bh-logo-pale:block;
+  }
+  html, [data-bh-theme] { color-scheme:light dark; }
+
+  @keyframes bhm-draw { 0% { stroke-dashoffset:100; opacity:1; } 55%, 88% { stroke-dashoffset:0; opacity:1; } 100% { stroke-dashoffset:0; opacity:0; } }
+  @keyframes bhm-beat { 0%, 50% { opacity:0; transform:scale(0.4); } 58% { opacity:1; transform:scale(1.4); } 70%, 88% { opacity:1; transform:scale(1); } 100% { opacity:0; transform:scale(1); } }
+  @keyframes bhm-pop { 0%, 6% { opacity:0; transform:scale(0.5); } 18%, 88% { opacity:1; transform:scale(1); } 100% { opacity:0; transform:scale(1); } }
+  @keyframes bhm-late { 0%, 38% { opacity:0; transform:scale(0.6); } 48%, 88% { opacity:1; transform:scale(1); } 100% { opacity:0; transform:scale(1); } }
+  @keyframes bhm-dot { 0%, 80%, 100% { opacity:0.3; transform:translateY(0); } 40% { opacity:1; transform:translateY(-3px); } }
+  @keyframes bhm-bar { 0% { transform:scaleY(0.12); } 40%, 85% { transform:scaleY(1); } 100% { transform:scaleY(0.12); } }
+  @keyframes bhm-spin { 0% { transform:rotate(-300deg); } 55%, 100% { transform:rotate(0deg); } }
+  @keyframes bhm-breathe { 0%, 100% { transform:scale(0.72); opacity:0.3; } 50% { transform:scale(1); opacity:1; } }
+  @keyframes bhm-pin { 0%, 50% { transform:translateY(-14px); opacity:0; } 64%, 88% { transform:translateY(0); opacity:1; } 100% { opacity:0; } }
+  @keyframes bhm-fall { 0% { transform:translateY(-12px); opacity:0; } 20% { opacity:1; } 80% { transform:translateY(24px); opacity:1; } 100% { transform:translateY(28px); opacity:0; } }
+  @keyframes bhm-line { 0% { transform:scaleX(0); } 40%, 85% { transform:scaleX(1); } 100% { transform:scaleX(0); } }
+  @media (prefers-reduced-motion: reduce) { .bh-motion, .bh-motion * { animation:none !important; stroke-dashoffset:0 !important; opacity:1 !important; transform:none !important; } }
+</style>
+</helmet>
+
+<div style="background:var(--bh-bg); color:var(--bh-ink); font-family:'Instrument Sans', Helvetica, Arial, sans-serif; -webkit-font-smoothing:antialiased; overflow-x:clip;">
+  <dc-import name="SiteNav" active="careers" current="Careers.dc.html" style="position:sticky; top:0; z-index:60;" hint-size="100%,64px"></dc-import>
+
+  <section id="top" data-screen-label="Careers letter" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(32px, 5vw, 80px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; flex-direction:column; gap:clamp(28px, 4vw, 56px);">
+        <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:12px 24px; padding-bottom:18px; border-bottom:1px solid var(--bh-line); font-size:13px; color:var(--bh-ink-soft);"><span style="display:flex; align-items:center; gap:10px;"><span style="width:8px; height:8px; border-radius:50%; background:#697368; display:block; animation:bh-pulse 1.8s ease-in-out infinite;"></span>An open letter to anyone thinking of applying</span><span>From Drs. Zeyad and Iyad Baker · Edgewater, NJ</span></div>
+        <h1 style="font-size:clamp(56px, 11vw, 196px); font-weight:600; letter-spacing:-0.065em; line-height:0.82; margin:0; text-wrap:balance;">Why you should <em style="font-style:italic; font-weight:400; color:#906F54;">not</em> work here.</h1>
+        <div style="display:grid; grid-template-columns:{{ letterCols }}; gap:clamp(24px, 4vw, 64px); align-items:end;">
+          <div style="display:flex; flex-direction:column; gap:18px;">
+            <p style="margin:0; font-size:clamp(20px, 1.9vw, 28px); font-weight:500; letter-spacing:-0.025em; line-height:1.35; text-wrap:pretty;">We are building a new kind of healthcare experience: traditional medicine joined to modern technology, concierge-level care built entirely around our Members.</p>
+            <p style="margin:0; font-size:clamp(17px, 1.4vw, 20px); line-height:1.55; color:var(--bh-ink-soft); text-wrap:pretty;">If you are looking for a paycheck instead of a purpose, or a job instead of a calling, we are not the right place for you. Here is why, said plainly.</p>
+            <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:6px;"><a href="#apply" style="display:inline-flex; align-items:center; gap:10px; height:54px; padding:0 26px; border-radius:999px; background:#000000; color:#FFFFFF; font-size:15px; font-weight:600;" style-hover="background:#906F54;">Skip to the application<span>→</span></a><a href="#not" style="display:inline-flex; align-items:center; height:54px; padding:0 22px; border-radius:999px; border:1px solid var(--bh-ink); color:var(--bh-ink); font-size:15px; font-weight:600;" style-hover="background:var(--bh-ink); color:var(--bh-bg);">Read the letter</a></div>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:6px; justify-self:end; text-align:right;"><span style="font-family:'Instrument Serif', Georgia, serif; font-style:italic; font-weight:400; font-size:clamp(34px, 3.4vw, 52px); line-height:1; color:var(--bh-ink);">Zeyad &amp; Iyad Baker</span><span style="font-size:13px; color:var(--bh-ink-soft);">Co-founders, Baker Health</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="not" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--bh-line); padding-bottom:20px;"><h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; text-wrap:balance; flex:1;">Three reasons <em style="font-style:italic; font-weight:400; color:#906F54;">not to apply.</em></h2><span style="font-size:14px; font-weight:500; color:var(--bh-ink-soft); white-space:nowrap;">Part one</span></div>
+      <div style="display:flex; flex-direction:column;"><div style="display:grid; grid-template-columns:{{ chapCols }}; gap:12px clamp(24px, 4vw, 64px); align-items:start; padding:clamp(28px, 3.4vw, 48px) 0; border-top:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 24%;"><span style="font-size:clamp(64px, 8vw, 128px); font-weight:600; letter-spacing:-0.06em; line-height:0.8; color:#D8D6D2; font-variant-numeric:tabular-nums;">01</span><span style="display:flex; flex-direction:column; gap:14px; max-width:60ch;"><span style="font-size:clamp(26px, 3vw, 46px); font-weight:600; letter-spacing:-0.04em; line-height:1.05; text-wrap:balance;">You are just looking for a job.</span><span style="font-size:clamp(16px, 1.3vw, 19px); line-height:1.55; color:var(--bh-ink-soft); text-wrap:pretty;">If serving others and making a real impact is not your driving force, this is not for you. We are mission-obsessed, not here to fill seats.</span></span></div><div style="display:grid; grid-template-columns:{{ chapCols }}; gap:12px clamp(24px, 4vw, 64px); align-items:start; padding:clamp(28px, 3.4vw, 48px) 0; border-top:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 24%;"><span style="font-size:clamp(64px, 8vw, 128px); font-weight:600; letter-spacing:-0.06em; line-height:0.8; color:#D8D6D2; font-variant-numeric:tabular-nums;">02</span><span style="display:flex; flex-direction:column; gap:14px; max-width:60ch;"><span style="font-size:clamp(26px, 3vw, 46px); font-weight:600; letter-spacing:-0.04em; line-height:1.05; text-wrap:balance;">You want "traditional" healthcare.</span><span style="font-size:clamp(16px, 1.3vw, 19px); line-height:1.55; color:var(--bh-ink-soft); text-wrap:pretty;">If you are not excited about reimagining healthcare and challenging the old way of doing things, you will not fit in.</span></span></div><div style="display:grid; grid-template-columns:{{ chapCols }}; gap:12px clamp(24px, 4vw, 64px); align-items:start; padding:clamp(28px, 3.4vw, 48px) 0; border-top:1px solid var(--bh-line); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 24%;"><span style="font-size:clamp(64px, 8vw, 128px); font-weight:600; letter-spacing:-0.06em; line-height:0.8; color:#D8D6D2; font-variant-numeric:tabular-nums;">03</span><span style="display:flex; flex-direction:column; gap:14px; max-width:60ch;"><span style="font-size:clamp(26px, 3vw, 46px); font-weight:600; letter-spacing:-0.04em; line-height:1.05; text-wrap:balance;">You only want to treat patients and move on.</span><span style="font-size:clamp(16px, 1.3vw, 19px); line-height:1.55; color:var(--bh-ink-soft); text-wrap:pretty;">At Baker Health we do not just treat patients. We serve our Members, preserve wellness and transform lives.</span></span></div></div>
+    </div>
+  </section>
+
+  <section id="film" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:grid; grid-template-columns:{{ filmCols }}; gap:14px; align-items:stretch;" data-screen-label="Careers film">
+        <div style="display:flex; flex-direction:column; justify-content:space-between; gap:40px; padding:clamp(28px, 4.4vw, 64px); border-radius:26px; background:#000000; color:#FFFFFF;">
+          <span style="display:flex; align-items:center; gap:12px; font-size:12px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#ACABAB;"><span style="width:34px; height:1px; background:#906F54; display:block;"></span>Intermission</span>
+          <div style="display:flex; flex-direction:column; gap:22px;">
+            <h2 style="font-size:clamp(36px, 4.8vw, 76px); font-weight:600; letter-spacing:-0.05em; line-height:0.9; margin:0; text-wrap:balance;">Four minutes inside <em style="font-style:italic; font-weight:400; color:#906F54;">the practice.</em></h2>
+            <p style="margin:0; font-size:clamp(16px, 1.3vw, 19px); line-height:1.55; color:#ACABAB; max-width:40ch; text-wrap:pretty;">The people who work here, on what the work is actually like. Then part two of the letter.</p>
+            <button onClick="{{ filmPlay }}" style="align-self:flex-start; display:inline-flex; align-items:center; gap:12px; height:54px; padding:0 22px 0 8px; border-radius:999px; border:0; background:#FFFFFF; color:#000000; font-family:inherit; font-size:15px; font-weight:600; cursor:pointer;" style-hover="background:#906F54; color:#FFFFFF;"><span style="width:40px; height:40px; border-radius:50%; background:#000000; color:#FFFFFF; display:flex; align-items:center; justify-content:center;"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"></path></svg></span>Watch with sound</button>
+          </div>
+        </div>
+        <div style="position:relative; border-radius:26px; overflow:hidden; background:#0E0E0E; aspect-ratio:9/16; max-height:min(760px, 82vh); width:100%; justify-self:center;">
+          <video src="x/02fe/wp-content/uploads/2026/02/Career-_-Baker-Health_2_2.mp4" autoplay muted loop playsInline preload="metadata" poster="photos/unified/clinic-wide.png" style="position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:50% 50%; display:block;"></video>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="should" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="padding:clamp(28px, 5vw, 72px) clamp(22px, 4.4vw, 64px) clamp(8px, 1vw, 16px); border-radius:26px; background:#697368; color:#FFFFFF;">
+        <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid rgba(255,255,255,0.3); padding-bottom:20px;"><h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; text-wrap:balance; flex:1;">And three reasons you <em style="font-style:italic; font-weight:400; color:#FFFFFF;">should.</em></h2><span style="font-size:14px; font-weight:500; color:rgba(255,255,255,0.8); white-space:nowrap;">Part two</span></div>
+        <div style="display:flex; flex-direction:column;"><div style="display:grid; grid-template-columns:{{ chapCols }}; gap:12px clamp(24px, 4vw, 64px); align-items:start; padding:clamp(28px, 3.4vw, 48px) 0; border-top:1px solid rgba(255,255,255,0.3); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 24%;"><span style="font-size:clamp(64px, 8vw, 128px); font-weight:600; letter-spacing:-0.06em; line-height:0.8; color:rgba(255,255,255,0.35); font-variant-numeric:tabular-nums;">01</span><span style="display:flex; flex-direction:column; gap:14px; max-width:60ch;"><span style="font-size:clamp(26px, 3vw, 46px); font-weight:600; letter-spacing:-0.04em; line-height:1.05; text-wrap:balance;">Join a team disrupting healthcare.</span><span style="font-size:clamp(16px, 1.3vw, 19px); line-height:1.55; color:rgba(255,255,255,0.86); text-wrap:pretty;">We are redefining what is possible in primary and pediatric care, and we are doing it one Member at a time.</span></span></div><div style="display:grid; grid-template-columns:{{ chapCols }}; gap:12px clamp(24px, 4vw, 64px); align-items:start; padding:clamp(28px, 3.4vw, 48px) 0; border-top:1px solid rgba(255,255,255,0.3); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 24%;"><span style="font-size:clamp(64px, 8vw, 128px); font-weight:600; letter-spacing:-0.06em; line-height:0.8; color:rgba(255,255,255,0.35); font-variant-numeric:tabular-nums;">02</span><span style="display:flex; flex-direction:column; gap:14px; max-width:60ch;"><span style="font-size:clamp(26px, 3vw, 46px); font-weight:600; letter-spacing:-0.04em; line-height:1.05; text-wrap:balance;">Serve people, not visits.</span><span style="font-size:clamp(16px, 1.3vw, 19px); line-height:1.55; color:rgba(255,255,255,0.86); text-wrap:pretty;">Personalized, integrative care that prioritizes long-term wellness over the next appointment slot.</span></span></div><div style="display:grid; grid-template-columns:{{ chapCols }}; gap:12px clamp(24px, 4vw, 64px); align-items:start; padding:clamp(28px, 3.4vw, 48px) 0; border-top:1px solid rgba(255,255,255,0.3); animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 24%;"><span style="font-size:clamp(64px, 8vw, 128px); font-weight:600; letter-spacing:-0.06em; line-height:0.8; color:rgba(255,255,255,0.35); font-variant-numeric:tabular-nums;">03</span><span style="display:flex; flex-direction:column; gap:14px; max-width:60ch;"><span style="font-size:clamp(26px, 3vw, 46px); font-weight:600; letter-spacing:-0.04em; line-height:1.05; text-wrap:balance;">Be part of healthcare reimagined.</span><span style="font-size:clamp(16px, 1.3vw, 19px); line-height:1.55; color:rgba(255,255,255,0.86); text-wrap:pretty;">A practice where innovation, empathy and impact intersect, and where your judgment is trusted.</span></span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="day" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; align-items:baseline; gap:12px 24px; flex-wrap:wrap; border-bottom:1px solid var(--bh-line); padding-bottom:20px;"><h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.95; margin:0; text-wrap:balance; flex:1;">A Tuesday <em style="font-style:italic; font-weight:400; color:#906F54;">here.</em></h2><span style="font-size:14px; font-weight:500; color:var(--bh-ink-soft); white-space:nowrap;">Illustrative, but not by much</span></div>
+      <div style="display:grid; grid-template-columns:{{ dayCols }}; gap:28px 0; margin-top:clamp(28px, 3.4vw, 48px);"><div style="display:flex; flex-direction:column; gap:14px; padding-right:24px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 24%;"><span style="position:relative; display:flex; align-items:center; height:14px;"><span style="position:absolute; left:0; right:0; top:6px; height:1px; background:var(--bh-line); display:block;"></span><span style="position:relative; width:14px; height:14px; border-radius:50%; background:var(--bh-bg); border:1.5px solid var(--bh-ink); display:block;"></span></span><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">7:45</span><span style="font-size:clamp(20px, 1.8vw, 26px); font-weight:600; letter-spacing:-0.03em; line-height:1.1;">Huddle</span><span style="font-size:15px; line-height:1.5; color:var(--bh-ink-soft); text-wrap:pretty;">The whole team, every office, fifteen minutes.</span></div><div style="display:flex; flex-direction:column; gap:14px; padding-right:24px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 24%;"><span style="position:relative; display:flex; align-items:center; height:14px;"><span style="position:absolute; left:0; right:0; top:6px; height:1px; background:var(--bh-line); display:block;"></span><span style="position:relative; width:14px; height:14px; border-radius:50%; background:var(--bh-bg); border:1.5px solid var(--bh-ink); display:block;"></span></span><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">8:00</span><span style="font-size:clamp(20px, 1.8vw, 26px); font-weight:600; letter-spacing:-0.03em; line-height:1.1;">First Member</span><span style="font-size:15px; line-height:1.5; color:var(--bh-ink-soft); text-wrap:pretty;">Forty minutes if they need forty minutes.</span></div><div style="display:flex; flex-direction:column; gap:14px; padding-right:24px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 24%;"><span style="position:relative; display:flex; align-items:center; height:14px;"><span style="position:absolute; left:0; right:0; top:6px; height:1px; background:var(--bh-line); display:block;"></span><span style="position:relative; width:14px; height:14px; border-radius:50%; background:var(--bh-bg); border:1.5px solid var(--bh-ink); display:block;"></span></span><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">11:30</span><span style="font-size:clamp(20px, 1.8vw, 26px); font-weight:600; letter-spacing:-0.03em; line-height:1.1;">Studio</span><span style="font-size:15px; line-height:1.5; color:var(--bh-ink-soft); text-wrap:pretty;">A yoga class upstairs, open to staff too.</span></div><div style="display:flex; flex-direction:column; gap:14px; padding-right:24px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 24%;"><span style="position:relative; display:flex; align-items:center; height:14px;"><span style="position:absolute; left:0; right:0; top:6px; height:1px; background:var(--bh-line); display:block;"></span><span style="position:relative; width:14px; height:14px; border-radius:50%; background:var(--bh-bg); border:1.5px solid var(--bh-ink); display:block;"></span></span><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">1:00</span><span style="font-size:clamp(20px, 1.8vw, 26px); font-weight:600; letter-spacing:-0.03em; line-height:1.1;">Lunch together</span><span style="font-size:15px; line-height:1.5; color:var(--bh-ink-soft); text-wrap:pretty;">Not at your desk. Ever.</span></div><div style="display:flex; flex-direction:column; gap:14px; padding-right:24px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 24%;"><span style="position:relative; display:flex; align-items:center; height:14px;"><span style="position:absolute; left:0; right:0; top:6px; height:1px; background:var(--bh-line); display:block;"></span><span style="position:relative; width:14px; height:14px; border-radius:50%; background:var(--bh-bg); border:1.5px solid var(--bh-ink); display:block;"></span></span><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">2:30</span><span style="font-size:clamp(20px, 1.8vw, 26px); font-weight:600; letter-spacing:-0.03em; line-height:1.1;">Chat shift</span><span style="font-size:15px; line-height:1.5; color:var(--bh-ink-soft); text-wrap:pretty;">Members message, a doctor answers.</span></div><div style="display:flex; flex-direction:column; gap:14px; padding-right:24px; animation:bh-up linear both; animation-timeline:view(); animation-range:entry 0% cover 24%;"><span style="position:relative; display:flex; align-items:center; height:14px;"><span style="position:absolute; left:0; right:0; top:6px; height:1px; background:var(--bh-line); display:block;"></span><span style="position:relative; width:14px; height:14px; border-radius:50%; background:#906F54; border:1.5px solid #906F54; display:block;"></span></span><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; color:#906F54;">5:30</span><span style="font-size:clamp(20px, 1.8vw, 26px); font-weight:600; letter-spacing:-0.03em; line-height:1.1;">Home</span><span style="font-size:15px; line-height:1.5; color:var(--bh-ink-soft); text-wrap:pretty;">Charts closed. Phones go to the on-call team.</span></div></div>
+    </div>
+  </section>
+
+  <section id="process" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 0;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; flex-direction:column; gap:clamp(32px, 4vw, 56px); padding:clamp(28px, 5vw, 72px) clamp(22px, 4.4vw, 64px); border-radius:26px; background:#906F54; color:#FFFFFF;">
+        <div style="display:grid; grid-template-columns:{{ heroCols }}; gap:20px clamp(24px, 4vw, 64px); align-items:end;">
+          <div style="display:flex; flex-direction:column; gap:20px;"><span style="display:flex; align-items:center; gap:12px; font-size:12px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:rgba(255,255,255,0.8);"><span style="width:34px; height:1px; background:#FFFFFF; display:block;"></span>How hiring runs</span><h2 style="font-size:clamp(36px, 5vw, 80px); font-weight:600; letter-spacing:-0.05em; line-height:0.92; margin:0; text-wrap:balance;">Fewer than one in ten who apply <em style="font-style:italic; font-weight:400; color:#FFFFFF;">are hired.</em></h2></div>
+          <p style="margin:0; font-size:clamp(16px, 1.3vw, 19px); line-height:1.55; color:rgba(255,255,255,0.88); max-width:44ch; text-wrap:pretty;">Former Chief Residents, Ivy League faculty and national authorities, chosen for compassion and hospitality as much as clinical skill.</p>
+        </div>
+        <div style="display:grid; grid-template-columns:{{ cols4 }}; gap:0 clamp(20px, 3vw, 36px);"><div style="display:flex; flex-direction:column; gap:8px; padding:18px 0; border-top:1px solid rgba(255,255,255,0.45);"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.8);">Day 1</span><span style="font-size:clamp(18px, 1.5vw, 22px); font-weight:600; letter-spacing:-0.025em; line-height:1.15;">Application read by a human</span><span style="font-size:14.5px; color:rgba(255,255,255,0.82);">No keyword filter, no bot.</span></div><div style="display:flex; flex-direction:column; gap:8px; padding:18px 0; border-top:1px solid rgba(255,255,255,0.45);"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.8);">Day 3</span><span style="font-size:clamp(18px, 1.5vw, 22px); font-weight:600; letter-spacing:-0.025em; line-height:1.15;">Call with the hiring physician</span><span style="font-size:14.5px; color:rgba(255,255,255,0.82);">Thirty minutes, not a screen.</span></div><div style="display:flex; flex-direction:column; gap:8px; padding:18px 0; border-top:1px solid rgba(255,255,255,0.45);"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.8);">Day 7</span><span style="font-size:clamp(18px, 1.5vw, 22px); font-weight:600; letter-spacing:-0.025em; line-height:1.15;">A morning inside the practice</span><span style="font-size:14.5px; color:rgba(255,255,255,0.82);">You see how care runs here.</span></div><div style="display:flex; flex-direction:column; gap:8px; padding:18px 0; border-top:1px solid rgba(255,255,255,0.45);"><span style="font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:rgba(255,255,255,0.8);">Day 11</span><span style="font-size:clamp(18px, 1.5vw, 22px); font-weight:600; letter-spacing:-0.025em; line-height:1.15;">Decision either way</span><span style="font-size:14.5px; color:rgba(255,255,255,0.82);">With the reason, in writing.</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="apply" data-screen-label="Apply" style="background:var(--bh-bg); color:var(--bh-ink); padding:clamp(64px, 7vw, 112px) 0 clamp(64px, 7vw, 112px); scroll-margin-top:120px;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:grid; grid-template-columns:{{ formCols }}; gap:14px; align-items:stretch;">
+        <div style="display:flex; flex-direction:column; justify-content:space-between; gap:40px; padding:clamp(28px, 4vw, 56px); border-radius:26px; background:#697368; color:#FFFFFF;">
+          <div style="display:flex; flex-direction:column; gap:22px;">
+            <span style="display:flex; align-items:center; gap:12px; font-size:12px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:rgba(255,255,255,0.78);"><span style="width:34px; height:1px; background:rgba(255,255,255,0.6); display:block;"></span>If you are still reading</span>
+            <h2 style="font-size:clamp(34px, 4.8vw, 72px); font-weight:600; letter-spacing:-0.045em; line-height:0.92; margin:0; text-wrap:balance;">We would like to <em style="font-style:italic; font-weight:400;">meet you.</em></h2>
+            <p style="margin:0; font-size:clamp(15.5px, 1.2vw, 18px); line-height:1.55; color:rgba(255,255,255,0.88); max-width:42ch; text-wrap:pretty;">Tell us who you are and where you want to practice. A physician, not a recruiter, reads every application.</p>
+          </div>
+          <div style="display:flex; flex-direction:column; gap:12px; padding-top:22px; border-top:1px solid rgba(255,255,255,0.28); font-size:15px;">
+            <span style="display:flex; justify-content:space-between; gap:12px;"><span style="color:rgba(255,255,255,0.8);">Phone</span><a href="tel:+15513551200" style="font-weight:600;">(551) 355-1200</a></span>
+            <span style="display:flex; justify-content:space-between; gap:12px;"><span style="color:rgba(255,255,255,0.8);">Offices</span><span style="font-weight:600;">8 across NY and NJ</span></span>
+            <span style="display:flex; justify-content:space-between; gap:12px;"><span style="color:rgba(255,255,255,0.8);">Reply</span><span style="font-weight:600;">Within the week</span></span>
+          </div>
+        </div>
+        <form onSubmit="{{ submit }}" style="display:flex; flex-direction:column; gap:16px; padding:clamp(24px, 3vw, 40px); border-radius:26px; background:var(--bh-surface); border:1px solid var(--bh-line);">
+          <span style="font-size:12px; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:#906F54;">Apply now</span>
+          <div style="display:grid; grid-template-columns:{{ fieldCols }}; gap:12px;">
+            <label style="display:flex; flex-direction:column; gap:6px; font-size:13px; font-weight:600; color:var(--bh-ink-soft);">First name<input type="text" name="first" required style="width:100%; height:54px; padding:0 18px; border-radius:14px; border:1px solid var(--bh-line); background:var(--bh-bg); color:var(--bh-ink); font-family:inherit; font-size:15.5px; outline:none;"></label>
+            <label style="display:flex; flex-direction:column; gap:6px; font-size:13px; font-weight:600; color:var(--bh-ink-soft);">Last name<input type="text" name="last" required style="width:100%; height:54px; padding:0 18px; border-radius:14px; border:1px solid var(--bh-line); background:var(--bh-bg); color:var(--bh-ink); font-family:inherit; font-size:15.5px; outline:none;"></label>
+          </div>
+          <div style="display:grid; grid-template-columns:{{ fieldCols }}; gap:12px;">
+            <label style="display:flex; flex-direction:column; gap:6px; font-size:13px; font-weight:600; color:var(--bh-ink-soft);">Contact number<input type="tel" name="phone" required style="width:100%; height:54px; padding:0 18px; border-radius:14px; border:1px solid var(--bh-line); background:var(--bh-bg); color:var(--bh-ink); font-family:inherit; font-size:15.5px; outline:none;"></label>
+            <label style="display:flex; flex-direction:column; gap:6px; font-size:13px; font-weight:600; color:var(--bh-ink-soft);">Email<input type="email" name="email" required style="width:100%; height:54px; padding:0 18px; border-radius:14px; border:1px solid var(--bh-line); background:var(--bh-bg); color:var(--bh-ink); font-family:inherit; font-size:15.5px; outline:none;"></label>
+          </div>
+          <div style="display:grid; grid-template-columns:{{ fieldCols }}; gap:12px;">
+            <label style="display:flex; flex-direction:column; gap:6px; font-size:13px; font-weight:600; color:var(--bh-ink-soft);">Role you are interested in<select name="role" style="width:100%; height:54px; padding:0 18px; border-radius:14px; border:1px solid var(--bh-line); background:var(--bh-bg); color:var(--bh-ink); font-family:inherit; font-size:15.5px; outline:none; appearance:none; -webkit-appearance:none; background-image:url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2214%22 height=%2214%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><path d=%22M6 9l6 6 6-6%22/></svg>'); background-repeat:no-repeat; background-position:right 16px center;"><option>Physician</option><option>Nurse practitioner or PA</option><option>Medical assistant</option><option>Therapist or mental health</option><option>Nutrition</option><option>Yoga and wellness</option><option>Member experience and operations</option><option>Other</option></select></label>
+            <label style="display:flex; flex-direction:column; gap:6px; font-size:13px; font-weight:600; color:var(--bh-ink-soft);">How did you hear about us?<select name="source" required style="width:100%; height:54px; padding:0 18px; border-radius:14px; border:1px solid var(--bh-line); background:var(--bh-bg); color:var(--bh-ink); font-family:inherit; font-size:15.5px; outline:none; appearance:none; -webkit-appearance:none; background-image:url('data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%2214%22 height=%2214%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%222%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22><path d=%22M6 9l6 6 6-6%22/></svg>'); background-repeat:no-repeat; background-position:right 16px center;"><option>Instagram</option><option>Facebook</option><option>Google</option><option>Friends or Family</option><option>ChatGPT</option><option>TikTok</option><option>YouTube</option><option>Blog or Article</option><option>Online Forum or Community</option><option>Email Newsletter</option><option>Walk-in / Saw Location</option><option>Referral from Another Business</option><option>Other</option></select></label>
+          </div>
+          <label style="display:flex; flex-direction:column; gap:6px; font-size:13px; font-weight:600; color:var(--bh-ink-soft);">Message<textarea name="message" rows="5" required placeholder="Who you are, where you want to practice, and why this is a calling." style="width:100%; height:54px; padding:0 18px; border-radius:14px; border:1px solid var(--bh-line); background:var(--bh-bg); color:var(--bh-ink); font-family:inherit; font-size:15.5px; outline:none; height:auto; padding:14px 18px; line-height:1.5; resize:vertical;"></textarea></label>
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px; padding-top:4px;">
+            <span style="font-size:12.5px; color:var(--bh-ink-faint);">We read every application. No keyword filter.</span>
+            <button type="submit" style="display:inline-flex; align-items:center; gap:10px; height:54px; padding:0 26px; border-radius:999px; border:0; background:{{ sendBg }}; color:#FFFFFF; font-family:inherit; font-size:15px; font-weight:600; cursor:pointer;" style-hover="background:#906F54;">{{ sendLabel }}<span>→</span></button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer style="background:#000000; color:#FFFFFF; padding:clamp(40px, 7vw, 96px) 0 28px;">
+    <div style="max-width:1440px; margin:0 auto; padding:0 clamp(16px, 3vw, 32px);">
+      <div style="display:flex; flex-direction:column; gap:18px; padding-bottom:clamp(28px, 5vw, 72px); margin-bottom:clamp(28px, 5vw, 72px); border-bottom:1px solid #262626;">
+        <span style="display:flex; align-items:center; gap:12px; font-size:12px; font-weight:600; letter-spacing:0.16em; text-transform:uppercase; color:#6B6B6B;"><span style="width:34px; height:1px; background:#906F54; display:block;"></span>Our promise</span>
+        <p style="font-size:clamp(40px, 9.4vw, 160px); font-weight:600; letter-spacing:-0.06em; line-height:0.9; margin:0; color:#FFFFFF; text-wrap:balance;">Always at <em style="font-style:italic; font-weight:400; color:#906F54;">your service.</em></p>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap:36px 24px; align-items:start;">
+        <div style="grid-column:1 / -1;">
+          <div style="display:flex; align-items:center; gap:10px; flex-shrink:0;">
+            <span style="width:28px; height:28px; border-radius:50%; background:#FFFFFF; display:flex; align-items:center; justify-content:center; flex-shrink:0;"><img src="assets/bh-ring-black.png" alt="" style="width:18px; height:18px; display:block; object-fit:contain;"></span>
+            <span style="font-size:19px; font-weight:600; letter-spacing:-0.03em; white-space:nowrap;">Baker Health</span>
+          </div>
+          <p style="font-size:15.5px; line-height:1.55; color:var(--bh-ink-faint); margin:16px 0 0; max-width:32ch;">Excellence made personal. Primary and pediatric care across New York and New Jersey.</p><div style="display:flex; gap:10px; margin-top:22px; flex-wrap:wrap;"><a href="https://www.instagram.com/bakerhealth_/" target="_blank" rel="noopener" aria-label="Baker Health on Instagram" style="width:44px; height:44px; border-radius:50%; border:1px solid #333333; display:flex; align-items:center; justify-content:center; color:#FFFFFF;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"></circle></svg></a><a href="https://www.facebook.com/BakerHealthHQ/" target="_blank" rel="noopener" aria-label="Baker Health on Facebook" style="width:44px; height:44px; border-radius:50%; border:1px solid #333333; display:flex; align-items:center; justify-content:center; color:#FFFFFF;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M14 21v-8h3l.5-3.5H14V7.6c0-1 .3-1.7 1.8-1.7h1.8V2.8A24 24 0 0 0 15 2.6c-2.6 0-4.4 1.6-4.4 4.5v2.4H7.6V13h3v8"></path></svg></a><a href="https://www.youtube.com/@BakerHealth" target="_blank" rel="noopener" aria-label="Baker Health on YouTube" style="width:44px; height:44px; border-radius:50%; border:1px solid #333333; display:flex; align-items:center; justify-content:center; color:#FFFFFF;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5.5" width="19" height="13" rx="4"></rect><path d="M10 9.2v5.6l5-2.8z" fill="currentColor" stroke="none"></path></svg></a><a href="https://www.linkedin.com/company/baker-health/" target="_blank" rel="noopener" aria-label="Baker Health on LinkedIn" style="width:44px; height:44px; border-radius:50%; border:1px solid #333333; display:flex; align-items:center; justify-content:center; color:#FFFFFF;" style-hover="background:#FFFFFF; color:#000000; border-color:#FFFFFF;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"></rect><path d="M7.5 10v6.5M7.5 7.3v.2M11 16.5V10m0 3c0-2 1.2-3 2.6-3s2.4.9 2.4 2.9v3.6"></path></svg></a></div></div>
+        <div style="grid-column:1 / -1; display:grid; grid-template-columns:{{ footCols }}; gap:{{ footGap }}; align-items:start;">
+          <sc-for list="{{ footGroups }}" as="g" hint-placeholder-count="4">
+            <div style="display:flex; flex-direction:column; min-width:0; border-top:{{ g.border }};">
+              <button onClick="{{ g.toggle }}" aria-expanded="{{ g.open }}" style="display:flex; align-items:center; justify-content:space-between; gap:12px; width:100%; padding:{{ g.pad }}; background:transparent; border:0; cursor:{{ g.cursor }}; color:#6B6B6B; font-family:inherit; font-size:12px; font-weight:700; letter-spacing:0.16em; text-transform:uppercase; text-align:left;">{{ g.label }}<span style="display:{{ g.signDisplay }}; font-size:18px; line-height:1; color:#FFFFFF;">{{ g.sign }}</span></button>
+              <sc-if value="{{ g.open }}" hint-placeholder-val="{{ true }}">
+                <div style="display:flex; flex-direction:column; gap:12px; padding:{{ g.listPad }};">
+                  <sc-for list="{{ g.links }}" as="l" hint-placeholder-count="5">
+                    <a href="{{ l.href }}" style="font-size:16px; color:#CFCFCF; line-height:1.3;" style-hover="color:#FFFFFF;">{{ l.name }}</a>
+                  </sc-for>
+                </div>
+              </sc-if>
+            </div>
+          </sc-for>
+        </div>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; justify-content:space-between; gap:14px 28px; margin-top:clamp(48px, 6vw, 72px); padding-top:24px; border-top:1px solid #262626; font-size:14px; color:#6B6B6B;">
+        <span>© 2026 Baker Health. All rights reserved.</span>
+        <span style="display:flex; flex-wrap:wrap; gap:14px 24px;"><a href="Contact Us.dc.html" style-hover="color:#FFFFFF;">Privacy Policy</a><a href="Contact Us.dc.html" style-hover="color:#FFFFFF;">Terms of Service</a><a href="Careers.dc.html" style-hover="color:#FFFFFF;">Careers</a></span>
+      </div>
+    </div>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  startFilm() { const v = document.querySelector('section#film video'); if (!v || this.filmStarted) return; v.muted = true; v.defaultMuted = true; v.setAttribute('muted', ''); const p = v.play(); if (p && p.catch) p.catch(() => {}); this.filmStarted = true; }
+  state = { sent: false, mobile: false, small: false, wide: true, footOpen: null };
+  componentDidMount() {
+    setTimeout(() => this.startFilm(), 50);
+    this.onR = () => { const m = window.innerWidth < 760, s = window.innerWidth < 560, w = window.innerWidth >= 1000; if (m !== this.state.mobile || s !== this.state.small || w !== this.state.wide) this.setState({ mobile: m, small: s, wide: w }); };
+    this.onR(); window.addEventListener("resize", this.onR);
+  }
+  componentWillUnmount() { window.removeEventListener("resize", this.onR); }
+  renderVals() {
+    if (!this._rz && typeof window !== "undefined") { this._rz = () => this.forceUpdate(); window.addEventListener("resize", this._rz); }
+    const _vw = typeof window !== "undefined" ? window.innerWidth : 1440;
+    const { wide, small, mobile: mob, sent } = this.state;
+    return {
+      filmCols: _vw >= 900 ? "minmax(0, 1.3fr) minmax(280px, 0.7fr)" : "minmax(0, 1fr)",
+      letterCols: _vw >= 900 ? "minmax(0, 1.4fr) minmax(0, 0.8fr)" : "minmax(0, 1fr)",
+      chapCols: _vw >= 700 ? "minmax(120px, 0.35fr) minmax(0, 1fr)" : "minmax(0, 1fr)",
+      dayCols: _vw >= 1100 ? "repeat(6, minmax(0, 1fr))" : (_vw >= 700 ? "repeat(3, minmax(0, 1fr))" : "repeat(2, minmax(0, 1fr))"),
+      filmPlay: (e) => { const v = e.currentTarget.closest('section').querySelector('video'); if (!v) return; v.muted = false; v.loop = false; v.controls = true; v.currentTime = 0; v.play(); e.currentTarget.style.display = 'none'; },
+      whoCols: _vw >= 1100 ? "repeat(3, minmax(0, 1fr))" : (_vw >= 700 ? "repeat(2, minmax(0, 1fr))" : "minmax(0, 1fr)"),
+      heroCols: _vw >= 900 ? "minmax(0, 1.25fr) minmax(0, 1fr)" : "minmax(0, 1fr)",
+      stepCols: _vw >= 560 ? "repeat(2, minmax(0, 1fr))" : "minmax(0, 1fr)",
+      cols3: _vw >= 900 ? "repeat(3, minmax(0, 1fr))" : "minmax(0, 1fr)",
+      cols4: _vw >= 1100 ? "repeat(4, minmax(0, 1fr))" : (_vw >= 560 ? "repeat(2, minmax(0, 1fr))" : "minmax(0, 1fr)"),
+      submit: (e) => { e.preventDefault(); this.setState({ sent: true }); setTimeout(() => this.setState({ sent: false }), 4000); },
+      sendLabel: sent ? "Sent. We will be in touch." : "Apply now",
+      sendBg: sent ? "#697368" : "#000000",
+      notCols: wide ? "52px minmax(0, 1.1fr) minmax(0, 1fr)" : "52px minmax(0, 1fr)",
+      notSubCol: wide ? "auto" : "2",
+      threeCols: wide ? "repeat(3, minmax(0, 1fr))" : "minmax(0, 1fr)",
+      procCols: wide ? "minmax(0, 1.5fr) minmax(0, 1fr)" : "minmax(0, 1fr)",
+      stepCols: small ? "minmax(0, 1fr)" : "repeat(2, minmax(0, 1fr))",
+      storyCols: wide ? "minmax(0, 1.4fr) minmax(0, 1fr)" : "minmax(0, 1fr)",
+      formCols: wide ? "minmax(0, 0.9fr) minmax(0, 1.3fr)" : "minmax(0, 1fr)",
+      fieldCols: small ? "minmax(0, 1fr)" : "repeat(2, minmax(0, 1fr))",
+      footCols: mob ? "minmax(0, 1fr)" : "repeat(auto-fit, minmax(min(100%, 150px), 1fr))",
+      footGap: mob ? "0" : "32px 20px",
+      footGroups: [{"label":"Care","links":[{"name":"Primary Care","href":"Primary Care Service.dc.html"},{"name":"Pediatric Care","href":"Pediatric Care Service.dc.html"},{"name":"Holistic Care","href":"Holistic Care Service.dc.html"},{"name":"Women's HRT","href":"Womens HRT Page v2.dc.html"},{"name":"Mental Health","href":"Mental Health Service.dc.html"},{"name":"Nutrition","href":"Nutrition Service.dc.html"},{"name":"Weight Loss","href":"Weight Loss Service.dc.html"},{"name":"Geriatric Care","href":"Geriatric Care Service.dc.html"},{"name":"Vitamin Infusions","href":"Vitamin Infusions Service.dc.html"},{"name":"Red Light Therapy","href":"Red Light Therapy Service.dc.html"},{"name":"Baker Studio","href":"Baker Studio Service.dc.html"}]},{"label":"Locations","links":[{"name":"Manhattan, NY","href":"Manhattan Location.dc.html"},{"name":"Williamsburg, NY","href":"Williamsburg Location.dc.html"},{"name":"Brighton Beach, NY","href":"Brighton Beach Location.dc.html"},{"name":"Edgewater, NJ","href":"Edgewater Location.dc.html"},{"name":"Paramus, NJ","href":"Paramus Location.dc.html"},{"name":"Hoboken, NJ","href":"Hoboken Location.dc.html"},{"name":"Clifton, NJ","href":"Clifton Location.dc.html"},{"name":"Moonachie, NJ","href":"Moonachie Location.dc.html"},{"name":"All locations","href":"Locations.dc.html"}]},{"label":"Company","links":[{"name":"Our Story","href":"Our Story.dc.html"},{"name":"Membership","href":"Membership.dc.html"},{"name":"Workplace Wellness","href":"Workplace Wellness.dc.html"},{"name":"In The Press","href":"In The Press.dc.html"},{"name":"Careers","href":"Careers.dc.html"},{"name":"Baker Vitamins","href":"Baker Vitamins.dc.html"},{"name":"Contact us","href":"Contact Us.dc.html"}]},{"label":"Get started","links":[{"name":"Become a Member","href":"Membership.dc.html"},{"name":"Make a Reservation","href":"Contact Us.dc.html"}]}].map((g, i) => {
+        const o = mob ? this.state.footOpen === i : true;
+        return { label: g.label, links: g.links, open: o, border: mob ? "1px solid #262626" : "0", pad: mob ? "18px 0" : "0 0 14px", listPad: mob ? "0 0 20px" : "0", cursor: mob ? "pointer" : "default", sign: o ? "\u2212" : "+", signDisplay: mob ? "block" : "none", toggle: () => { if (mob) this.setState(s => ({ footOpen: s.footOpen === i ? null : i })); } };
+      })
+    };
+  }
+}
+</script>
+</body>
+</html>

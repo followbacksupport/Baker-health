@@ -1,0 +1,17 @@
+/* Copied from design/Homepage.dc.html */
+:root {
+    --bh-bg:#F4F3F1; --bh-surface:#FFFFFF; --bh-panel:#000000;
+    --bh-ink:#000000; --bh-ink-mid:#4A4A4A; --bh-ink-soft:#6B6B6B; --bh-ink-faint:#8B8B8B;
+    --bh-line:#D8D6D2; --bh-ph-a:#E2E0DC; --bh-ph-b:#ECEAE6;
+    --bh-hover-bg:#000000; --bh-hover-ink:#FFFFFF;
+    --bh-hero-bg:var(--bh-bg); --bh-hero-ink:#000000; --bh-hero-sub:#4A4A4A; --bh-hero-muted:#8B8B8B; --bh-hero-line:rgba(0,0,0,0.12); --bh-hero-border:rgba(0,0,0,0.25); --bh-hero-hover-bg:#000000; --bh-hero-hover-ink:#FFFFFF;
+    --bh-logo-ink:block; --bh-logo-pale:none;
+  }
+[data-bh-theme="dark"] {
+    --bh-bg:#0F100F; --bh-surface:#191B19; --bh-panel:#050605;
+    --bh-ink:#EFEEEA; --bh-ink-mid:#B8B8B2; --bh-ink-soft:#A5A5A0; --bh-ink-faint:#8A8A85;
+    --bh-line:#2C2E2C; --bh-ph-a:#202220; --bh-ph-b:#191B19;
+    --bh-hover-bg:#F4F3F1; --bh-hover-ink:#0F100F;
+    --bh-hero-bg:#0B0B0B; --bh-hero-ink:#FFFFFF; --bh-hero-sub:#DCDCDA; --bh-hero-muted:#8B8B8B; --bh-hero-line:rgba(255,255,255,0.14); --bh-hero-border:rgba(255,255,255,0.3); --bh-hero-hover-bg:#FFFFFF; --bh-hero-hover-ink:#000000;
+    --bh-logo-ink:none; --bh-logo-pale:block;
+  }
