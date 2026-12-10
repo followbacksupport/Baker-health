@@ -252,5 +252,24 @@ What still differs, and why:
 | Page | Difference | Why |
 |---|---|---|
 | 65 menu: Primary doctors, Pediatric doctors | The design lists one doctor in each (Dr. Iyad Baker; Dr. Zeyad Baker, "1 doctors"). Staging lists all 19 primary and 12 pediatric doctors, in the design's 3 and 2 columns. | The design's menu code reads "Primary" and "Pediatric" doctor columns that its data never defines, so only the two "Leadership" names come through. Copying that would drop the menu links to 29 doctor pages. |
-| 65 header | The round dark-mode button next to "Become a Member" (and "Dark mode" in the mobile menu) is not on staging. | Left out on purpose since the first build: the site has no dark theme. |
 | All | The round accessibility button at the left edge. | A site plugin the design does not have. |
+
+## Dark mode (66)
+
+The header now has the design's dark-mode button (moon/sun) next to "Become a Member", and a "Dark mode" / "Light mode" button in the mobile menu. It switches the whole site to the dark palette in `tokens.css` and back. The choice is saved per visitor in the browser; the default is light, and the computer's own dark setting is ignored (the design does the same).
+
+The closed header bar (65 above) now matches the design pixel for pixel, at 1440 and 390, in both light and dark.
+
+Dark mode, design vs staging (both switched to dark):
+
+| # | Design | Staging | 1440 | 390 |
+|---|---|---|---|---|
+| 66 (01) | `Homepage.dc.html` | `/` | matches ([design](66-dark-home-design-1440.jpg), [staging](66-dark-home-staging-1440.jpg), [diff](diff/66-dark-home-1440.jpg)) | matches ([design](66-dark-home-design-390.jpg), [staging](66-dark-home-staging-390.jpg), [diff](diff/66-dark-home-390.jpg)) |
+| 66 (03) | `Manhattan.dc.html` | `/locations/manhattan/` | matches ([design](66-dark-loc-manhattan-design-1440.jpg), [staging](66-dark-loc-manhattan-staging-1440.jpg), [diff](diff/66-dark-loc-manhattan-1440.jpg)) | matches ([design](66-dark-loc-manhattan-design-390.jpg), [staging](66-dark-loc-manhattan-staging-390.jpg), [diff](diff/66-dark-loc-manhattan-390.jpg)) |
+| 66 (12) | `Dr. Iyad Baker v2.dc.html` | `/provider/dr-iyad-baker/` | matches ([design](66-dark-dr-iyad-baker-design-1440.jpg), [staging](66-dark-dr-iyad-baker-staging-1440.jpg), [diff](diff/66-dark-dr-iyad-baker-1440.jpg)) | matches ([design](66-dark-dr-iyad-baker-design-390.jpg), [staging](66-dark-dr-iyad-baker-staging-390.jpg), [diff](diff/66-dark-dr-iyad-baker-390.jpg)) |
+| 66 (14) | `Primary Care.dc.html` | `/services/primary-care/` | matches ([design](66-dark-svc-primary-care-design-1440.jpg), [staging](66-dark-svc-primary-care-staging-1440.jpg), [diff](diff/66-dark-svc-primary-care-1440.jpg)) | matches ([design](66-dark-svc-primary-care-design-390.jpg), [staging](66-dark-svc-primary-care-staging-390.jpg), [diff](diff/66-dark-svc-primary-care-390.jpg)) |
+| 66 (27) | `Contact Us Live Text.dc.html` | `/contact-us/` | matches; form plugin rows as in light mode (page 27) ([design](66-dark-contact-us-design-1440.jpg), [staging](66-dark-contact-us-staging-1440.jpg), [diff](diff/66-dark-contact-us-1440.jpg)) | matches; form plugin rows as in light mode (page 27) ([design](66-dark-contact-us-design-390.jpg), [staging](66-dark-contact-us-staging-390.jpg), [diff](diff/66-dark-contact-us-390.jpg)) |
+
+Also checked in dark, with no colour differences from the design: the locations index, the Women's HRT service, Our Story, Membership, Workplace Wellness, Careers, In The Press, Baker Studio, Edgewater studio, Events, the open menu (all 6 sections), and the footer.
+
+Pages with no design file: the blog, blog posts, search and 404 pages use the dark palette. The older Beaver Builder pages (for example `/privacy-policy/`, `/services/annual-physical-exam/`, `/near/doctor-near-me-in-hoboken-nj/`) keep their content as a light block in dark mode, because their rows have fixed white backgrounds that would otherwise make the headings unreadable. Only the header and footer switch on those pages.
