@@ -196,7 +196,6 @@ What still differs, and why:
 | Page | Difference | Why |
 |---|---|---|
 | 04 Williamsburg | Dr. Toya George is listed under Pediatric Care (the design lists her under Adult Care), so the doctor columns and everything below them move. | Kept on purpose, as decided earlier. |
-| 26–29 form pages | The reCAPTCHA checkbox adds about 94px under the message field; everything below it moves down by that much. | The design has no visible captcha. The current site key does not allow the invisible type; new keys are needed. |
 | Location pages | The live clock in the hours card ("Open now · 4:32 PM") shows the time of the shot. | It is the visitor's current time in the design too. |
 
 ## Pixel pass, part 2 (pages 36–65)
@@ -268,8 +267,34 @@ Dark mode, design vs staging (both switched to dark):
 | 66 (03) | `Manhattan.dc.html` | `/locations/manhattan/` | matches ([design](66-dark-loc-manhattan-design-1440.jpg), [staging](66-dark-loc-manhattan-staging-1440.jpg), [diff](diff/66-dark-loc-manhattan-1440.jpg)) | matches ([design](66-dark-loc-manhattan-design-390.jpg), [staging](66-dark-loc-manhattan-staging-390.jpg), [diff](diff/66-dark-loc-manhattan-390.jpg)) |
 | 66 (12) | `Dr. Iyad Baker v2.dc.html` | `/provider/dr-iyad-baker/` | matches ([design](66-dark-dr-iyad-baker-design-1440.jpg), [staging](66-dark-dr-iyad-baker-staging-1440.jpg), [diff](diff/66-dark-dr-iyad-baker-1440.jpg)) | matches ([design](66-dark-dr-iyad-baker-design-390.jpg), [staging](66-dark-dr-iyad-baker-staging-390.jpg), [diff](diff/66-dark-dr-iyad-baker-390.jpg)) |
 | 66 (14) | `Primary Care.dc.html` | `/services/primary-care/` | matches ([design](66-dark-svc-primary-care-design-1440.jpg), [staging](66-dark-svc-primary-care-staging-1440.jpg), [diff](diff/66-dark-svc-primary-care-1440.jpg)) | matches ([design](66-dark-svc-primary-care-design-390.jpg), [staging](66-dark-svc-primary-care-staging-390.jpg), [diff](diff/66-dark-svc-primary-care-390.jpg)) |
-| 66 (27) | `Contact Us Live Text.dc.html` | `/contact-us/` | matches; form plugin rows as in light mode (page 27) ([design](66-dark-contact-us-design-1440.jpg), [staging](66-dark-contact-us-staging-1440.jpg), [diff](diff/66-dark-contact-us-1440.jpg)) | matches; form plugin rows as in light mode (page 27) ([design](66-dark-contact-us-design-390.jpg), [staging](66-dark-contact-us-staging-390.jpg), [diff](diff/66-dark-contact-us-390.jpg)) |
+| 66 (27) | `Contact Us Live Text.dc.html` | `/contact-us/` | matches ([design](66-dark-contact-us-design-1440.jpg), [staging](66-dark-contact-us-staging-1440.jpg), [diff](diff/66-dark-contact-us-1440.jpg)) | matches ([design](66-dark-contact-us-design-390.jpg), [staging](66-dark-contact-us-staging-390.jpg), [diff](diff/66-dark-contact-us-390.jpg)) |
 
 Also checked in dark, with no colour differences from the design: the locations index, the Women's HRT service, Our Story, Membership, Workplace Wellness, Careers, In The Press, Baker Studio, Edgewater studio, Events, the open menu (all 6 sections), and the footer.
 
 Pages with no design file: the blog, blog posts, search and 404 pages use the dark palette. The older Beaver Builder pages (for example `/privacy-policy/`, `/services/annual-physical-exam/`, `/near/doctor-near-me-in-hoboken-nj/`) keep their content as a light block in dark mode, because their rows have fixed white backgrounds that would otherwise make the headings unreadable. Only the header and footer switch on those pages.
+
+## Forms with Turnstile (26–29, 66 dark)
+
+The 4 forms now use Cloudflare Turnstile in invisible mode instead of the reCAPTCHA checkbox. No captcha box or reCAPTCHA script is left on these pages, and nothing visible takes its place. The captcha field takes no space unless Formidable shows a captcha error in it.
+
+Two small fixes made the forms match exactly:
+- The message box is 146.25px tall, as in the design (it was 146px, which moved everything below it by 1px at 390).
+- The note next to the submit button ("Select all that apply.", "Purpose") is centred on the button, as in the design (it was 2px high).
+
+Page heights now equal the design at both widths, in light and dark, with no shifted elements. Pixels that differ, out of the whole page:
+
+| # | Design | Staging | 1440 | 390 |
+|---|---|---|---|---|
+| 26 | `Workplace Wellness Live Text.dc.html` | `/workplace-wellness/` | matches, 0.033% ([design](26-workplace-wellness-design-1440.jpg), [staging](26-workplace-wellness-staging-1440.jpg), [diff](diff/26-workplace-wellness-1440.jpg)) | matches, 0.114% ([design](26-workplace-wellness-design-390.jpg), [staging](26-workplace-wellness-staging-390.jpg), [diff](diff/26-workplace-wellness-390.jpg)) |
+| 27 | `Contact Us Live Text.dc.html` | `/contact-us/` | matches, 0.047% ([design](27-contact-us-design-1440.jpg), [staging](27-contact-us-staging-1440.jpg), [diff](diff/27-contact-us-1440.jpg)) | matches, 0.166% ([design](27-contact-us-design-390.jpg), [staging](27-contact-us-staging-390.jpg), [diff](diff/27-contact-us-390.jpg)) |
+| 28 | `Careers Live Text.dc.html` | `/career/` | matches, 0.032% ([design](28-careers-design-1440.jpg), [staging](28-careers-staging-1440.jpg), [diff](diff/28-careers-1440.jpg)) | matches, 0.099% ([design](28-careers-design-390.jpg), [staging](28-careers-staging-390.jpg), [diff](diff/28-careers-390.jpg)) |
+| 29 | `In The Press Live Text.dc.html` | `/in-the-press/` | matches, 0.041% ([design](29-in-the-press-design-1440.jpg), [staging](29-in-the-press-staging-1440.jpg), [diff](diff/29-in-the-press-1440.jpg)) | matches, 0.116% ([design](29-in-the-press-design-390.jpg), [staging](29-in-the-press-staging-390.jpg), [diff](diff/29-in-the-press-390.jpg)) |
+| 66 | `Contact Us Live Text.dc.html` (dark) | `/contact-us/` | matches, 0.001% ([design](66-dark-contact-us-design-1440.jpg), [staging](66-dark-contact-us-staging-1440.jpg), [diff](diff/66-dark-contact-us-1440.jpg)) | matches, 0.101% ([design](66-dark-contact-us-design-390.jpg), [staging](66-dark-contact-us-staging-390.jpg), [diff](diff/66-dark-contact-us-390.jpg)) |
+
+What is left in those small numbers:
+- The thin line under the header bar, on every page.
+- The accessibility button at 390 (a site plugin).
+- The live clock on Contact Us ("· 3:00 PM ET"), which shows the time of the shot.
+- Sub-pixel text smoothing.
+
+The Careers video card is now paused on the same frame on both sides before the shot. Earlier Careers shots caught the video at different frames, which showed up as a large difference on that card.
