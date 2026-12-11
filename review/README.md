@@ -298,3 +298,21 @@ What is left in those small numbers:
 - Sub-pixel text smoothing.
 
 The Careers video card is now paused on the same frame on both sides before the shot. Earlier Careers shots caught the video at different frames, which showed up as a large difference on that card.
+
+## Form success state (67)
+
+After a successful submit, the message now fills the form card instead of sitting as a small line at the top:
+- **Layout:** centred both ways in the card. The card's eyebrow ("Apply Now", "Contact Us - Workplace Wellness") stays at the top. The helper text beside the submit button is hidden, since the button is gone.
+- **Type:** the "Thank you" sentence uses the design's H2 style (Instrument Sans 600, 69.12px at 1440 and 34px at 390, with the italic brown accent on the last word). The rest of the message uses the design's paragraph style (17.28px / 15.5px).
+- **Colours:** the card's own colours, in light mode, dark mode and on the black Workplace Wellness card.
+- **Messages:** unchanged in Formidable. In The Press says "Your responses were successfully submitted. Thank you!", so its heading is "Thank you!" and the first sentence becomes the body.
+- **Height:** the card keeps its height, so the page does not move. Measured on all 4 forms, at 1440 and 390, light and dark: card height, card position and page height are identical before and after the submit. That includes In The Press, which reloads the page.
+
+Shots are the card after a real submit on staging (Cloudflare test keys, swapped in briefly; the test entries were deleted):
+
+| Form | Page | Light 1440 | Light 390 | Dark 1440 | Dark 390 |
+|---|---|---|---|---|---|
+| Contact Us | `/contact-us/` | [shot](67-form-success-contact-us-light-1440.jpg) | [shot](67-form-success-contact-us-light-390.jpg) | [shot](67-form-success-contact-us-dark-1440.jpg) | [shot](67-form-success-contact-us-dark-390.jpg) |
+| Workplace Wellness | `/workplace-wellness/` | [shot](67-form-success-workplace-wellness-light-1440.jpg) | [shot](67-form-success-workplace-wellness-light-390.jpg) | [shot](67-form-success-workplace-wellness-dark-1440.jpg) | [shot](67-form-success-workplace-wellness-dark-390.jpg) |
+| Careers | `/career/` | [shot](67-form-success-careers-light-1440.jpg) | [shot](67-form-success-careers-light-390.jpg) | [shot](67-form-success-careers-dark-1440.jpg) | [shot](67-form-success-careers-dark-390.jpg) |
+| In The Press | `/in-the-press/` | [shot](67-form-success-in-the-press-light-1440.jpg) | [shot](67-form-success-in-the-press-light-390.jpg) | [shot](67-form-success-in-the-press-dark-1440.jpg) | [shot](67-form-success-in-the-press-dark-390.jpg) |
