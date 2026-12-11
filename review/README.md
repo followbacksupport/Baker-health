@@ -316,3 +316,67 @@ Shots are the card after a real submit on staging (Cloudflare test keys, swapped
 | Workplace Wellness | `/workplace-wellness/` | [shot](67-form-success-workplace-wellness-light-1440.jpg) | [shot](67-form-success-workplace-wellness-light-390.jpg) | [shot](67-form-success-workplace-wellness-dark-1440.jpg) | [shot](67-form-success-workplace-wellness-dark-390.jpg) |
 | Careers | `/career/` | [shot](67-form-success-careers-light-1440.jpg) | [shot](67-form-success-careers-light-390.jpg) | [shot](67-form-success-careers-dark-1440.jpg) | [shot](67-form-success-careers-dark-390.jpg) |
 | In The Press | `/in-the-press/` | [shot](67-form-success-in-the-press-light-1440.jpg) | [shot](67-form-success-in-the-press-light-390.jpg) | [shot](67-form-success-in-the-press-dark-1440.jpg) | [shot](67-form-success-in-the-press-dark-390.jpg) |
+
+## Responsive sweep (68)
+
+**What was tested (staging only).** All 65 reviewed pages, plus `/blog/`, search (`/?s=doctor`), the 404 page and `/privacy-policy/`: 67 URLs.
+- **Devices:** 20 device setups with touch, device pixel ratio and user agent emulated.
+  - Phones (portrait): iPhone SE 320, Galaxy S8 360, Galaxy S20 360, iPhone SE 3 375, iPhone 14 390, iPhone 15 393, Pixel 7 412, iPhone 15 Pro Max 430.
+  - Phones (landscape): 667, 740, 844, 932.
+  - Tablets: iPad mini 768, iPad Air 820, iPad Pro 1024, plus landscape 1180 and 1366.
+  - Small desktops: 1100, 1200, 1280.
+- **Automatic checks on every page and device:**
+  - horizontal scroll, and the element causing it;
+  - text clipped by its container, and overlapping text;
+  - buttons cut off;
+  - tap targets under 44px;
+  - inputs under 16px (iOS zooms the page on focus);
+  - stretched images;
+  - JavaScript errors.
+- **Separate tests:**
+  - **Menu** on all 20 devices: opens and closes by tap and Escape, the background doesn't scroll, every link is reachable and tappable, short landscape screens scroll inside the menu, and the scroll position is kept after closing.
+  - **Touch swipes** on every swipe rail and on the location reviews.
+  - **All 4 forms** in their error and success states at 320, 375, 412, 667 landscape and 768. Success used Cloudflare test keys for a few minutes; the real keys were restored and the 20 test entries deleted.
+  - **Dark mode** on 9 key pages at 6 devices.
+
+**Limitation:** this environment has Chromium only. Safari/WebKit could not be installed here, so iOS was checked with iPhone/iPad emulation in Chromium, not real Safari. The iOS-specific fixes (16px inputs, `svh`) follow Safari's documented behaviour, but were not run in Safari.
+
+All fixes are in `assets/css/responsive.css`, a new file loaded after the page designs, plus two touch additions in `site.js`. Each pair below shows the same page with and without that file.
+
+| # | Page | Width / device | Problem | Fix | Shot |
+|---|---|---|---|---|---|
+| 1 | All 28 doctor pages | iPhone SE (375×667) and other short phones | The hero heading and text ran under the "Accepting new Members" chip | Below 1100px the text column keeps room for the chip; tall screens are unchanged | [shot](68-responsive-01-doctor-hero-chip-iphone-se-375.jpg) |
+| 2 | Doctor pages with long names (Brahmbhatt, Bracamonte…) | 320–389 | The name pushed the text column wider than the card, so the paragraph was cut off at the right | Below the design's 390 phone, the name scales with the screen (same proportion as at 390), and the column can shrink | [shot](68-responsive-02-doctor-hero-name-320.jpg) |
+| 3 | Doctor pages, "He graduated from [pill]…" | 320–389 | Name pills can't wrap, so "George Washington" ran off the screen | The sentence scales below 390 (same proportion as at 390) | [shot](68-responsive-03-doctor-story-pills-320.jpg) |
+| 4 | Red Light Therapy, In The Press, other section heads with a side note | 320–430 | The note ("Free with vitamin infusion at Baker Health", "Recognized by top media outlets") was on one line and cut off at the right edge | The note wraps when it doesn't fit; unchanged where it fits | [shot](68-responsive-04-section-note-red-light-375.jpg), [shot](68-responsive-05-section-note-press-360.jpg) |
+| 5 | All 9 service pages, membership card | 320 | "Booked today." overflowed the card next to the fixed 196px week graphic | The week graphic shrinks first (minimum 120px) | [shot](68-responsive-06-service-booked-today-320.jpg) |
+| 6 | Events | 320 | The "Begin Your Complimentary Month" button stuck out of its card | The button can wrap to two lines on phones | [shot](68-responsive-07-events-cta-320.jpg) |
+| 7 | Privacy policy (Beaver Builder content) | 320 | Long URLs made the whole page scroll sideways | Long URLs in content text can break | [shot](68-responsive-08-privacy-long-urls-320.jpg) |
+| 8 | Contact Us, Workplace Wellness, Careers, In The Press | all phones and tablets (touch) | Inputs were 15.5px, so iOS zoomed the page when a field was tapped | 16px on touch screens only; desktop keeps the design's 15.5px, and the textarea keeps its 5-line height | – (0.5px change) |
+| 9 | Site-wide: footer legal links and columns, header logo and buttons, section links ("All services", "How we hire"), review dots, Get Directions, location service tabs, "View location", location and studio phone links, "See All Events", "nearby areas" links, "Show all" buttons, menu links (incl. "Baker Studio at …" in the tablet menu), social icons and phone link, form choice chips | all touch devices | Tap targets of 10–42px | An invisible 44×44px tap area centred on each one, on touch screens only; nothing visible changes (red = tap area) | [footer](68-responsive-09-tap-areas-footer-390.jpg), [review dots](68-responsive-10-tap-areas-review-dots-390.jpg), [form chips](68-responsive-11-tap-areas-form-chips-390.jpg), [section links](68-responsive-12-tap-areas-section-links-390.jpg) |
+| 10 | Location pages (8) | all touch devices | Reviews could only be changed with the small dots | Swipe left or right on the review for the next or previous one (`site.js`) | – (touch test: passes on phone and iPad) |
+| 11 | Homepage hero chips | phones | A swipe on the chip strip was undone by the 1.8s auto-rotation | Touching the strip pauses the rotation for 8s; tapping a chip works as before (`site.js`) | – (touch test: passes) |
+| 12 | Doctor hero, Careers video, page minimum height | iOS / Android with browser bars | `80vh` / `82vh` are measured with the toolbars hidden, so the hero was taller than the screen when the page opens | Uses `svh` (the visible screen height) where supported | – (no difference in Chromium emulation) |
+
+**Re-run after the fixes (same 67 pages × 20 devices):**
+- No horizontal scroll on any page or device.
+- No cut-off controls, clipped text or overlaps from real layout bugs.
+- No inputs under 16px on touch devices.
+- No JavaScript errors.
+- The menu passes on all 20 devices, every swipe test passes, and all 4 forms pass in error and success states.
+- Dark mode: same result.
+
+**Flagged by the checks but left as designed (verified against the design):**
+- Overlaps:
+  - the event date badges (tight "JAN / 10");
+  - the Our Story H1 line height;
+  - the layered homepage phone mock-up.
+- Text past an edge:
+  - the location map's "BROOKLYN" label at the map edge;
+  - Membership and Studio swipe rails, which peek at the screen edge on purpose and scroll by touch.
+- Desktop inputs stay at 15.5px (desktop browsers don't zoom on focus).
+- Footer column headings ("CARE", "LOCATIONS"…) at 768+ are 18px labels there; they are only buttons (accordion) on phones, where they are already tall enough.
+
+**Not changed (Beaver Builder content, which I don't edit):**
+- The legacy Beaver Builder pages (`/near-doctor-near-me-hoboken/`, `/services/annual-physical-exam/`) and the privacy policy still have small tap targets inside their content: slider items, accordion "Expand" icons, inline heading links, email links.
+- They have no horizontal scroll at any width. The one clipped-text flag there, the "Baker Health talks" heading, is a false positive: it renders in full.
