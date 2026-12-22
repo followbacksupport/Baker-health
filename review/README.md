@@ -414,3 +414,7 @@ The editor: [chat](69-bb-home-editor-1-chat.jpg), [one phone screen of the hero]
 ## 70 Beaver Builder editor, second round
 
 [Moving a section in the Outline](70-bb-1-move-in-outline.jpg), [a hidden section](70-bb-2-hidden-section.jpg), [the add panel](70-bb-3-add-panel.jpg).
+
+## 71 Beaver Builder editor, changing photos
+
+[Change photo and list thumbnails](71-bb-change-photo.jpg), [crop check with test pictures at 1440 and 390](71-bb-crop-check.jpg).
