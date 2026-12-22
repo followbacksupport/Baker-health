@@ -380,3 +380,18 @@ All fixes are in `assets/css/responsive.css`, a new file loaded after the page d
 **Not changed (Beaver Builder content, which I don't edit):**
 - The legacy Beaver Builder pages (`/near-doctor-near-me-hoboken/`, `/services/annual-physical-exam/`) and the privacy policy still have small tap targets inside their content: slider items, accordion "Expand" icons, inline heading links, email links.
 - They have no horizontal scroll at any width. The one clipped-text flag there, the "Baker Health talks" heading, is a false positive: it renders in full.
+
+### Visual review, section by section (68, part 2)
+
+Every page was viewed at 360, 375, 412, 430 and 768. Pages that share one template (31 doctors, 8 locations, 9 services) were viewed side by side at 360 and 768, with single pages of each template at all five widths. Theme commit `6d2c123`.
+
+| # | Page | Width | Problem | Fix | Before / after |
+|---|---|---|---|---|---|
+| 13 | Homepage, FAQ | all phones, 768 (up to 859) | 96px gap above the photo, and the photo covered the first question. At 768 the photo was also narrower than the column. The design file has the same fault at 390. | Photo sits in its place; full width from 560 | [shot](68-responsive-13-home-faq.jpg) |
+| 14 | Homepage, video card | phones | The play button sat on the title (slightly in the design at 390 too) | Button moved up into the free part of the photo | [shot](68-responsive-14-home-video.jpg) |
+| 15 | Events, Baker Studio, Studio Edgewater | 541-899 | The RSVP button dropped alone into the middle of the card (same in the design at 768) | One row from 700, full-width button below that | [shot](68-responsive-15-events-rsvp.jpg) |
+| 16 | Blog list, blog posts, search, 404 | all, desktop too | Footer links underlined, legal links dark blue on black; 404 button brown and underlined | Footer and button use their own colours | [shot](68-responsive-16-footer-links.jpg) |
+| 17 | Older Beaver Builder pages | all, desktop too | The fixed header covered the top of the content | Space added by the theme, content untouched | [shot](68-responsive-17-old-pages-top.jpg) |
+| 18 | Older Beaver Builder pages | all, desktop too | Footer in the wrong font; the privacy text ended right on the footer | Footer keeps Instrument Sans; space above it | [shot](68-responsive-18-old-pages-footer.jpg) |
+| 19 | Search results | all, desktop too | Large empty grey boxes for pages without a picture | No box when there is no picture | [shot](68-responsive-19-search-cards.jpg) |
+| 20 | Events | 360 | "Begin Your Complimentary Month" broke onto two lines | Slightly tighter below 375 | [shot](68-responsive-20-events-button-360.jpg) |
