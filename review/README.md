@@ -395,3 +395,18 @@ Every page was viewed at 360, 375, 412, 430 and 768. Pages that share one templa
 | 18 | Older Beaver Builder pages | all, desktop too | Footer in the wrong font; the privacy text ended right on the footer | Footer keeps Instrument Sans; space above it | [shot](68-responsive-18-old-pages-footer.jpg) |
 | 19 | Search results | all, desktop too | Large empty grey boxes for pages without a picture | No box when there is no picture | [shot](68-responsive-19-search-cards.jpg) |
 | 20 | Events | 360 | "Begin Your Complimentary Month" broke onto two lines | Slightly tighter below 375 | [shot](68-responsive-20-events-button-360.jpg) |
+
+## 69: Homepage rebuilt in Beaver Builder (private test page, staging)
+
+Left: current homepage. Right: Beaver Builder test page. Same frozen state on both (first phone screen, first chat, animations stopped).
+
+| View | Pixels that differ visibly | Shot |
+|---|---|---|
+| 1440 light | 8 | [shot](69-bb-home-compare-1440-light.jpg) |
+| 1440 dark | 5 | [shot](69-bb-home-compare-1440-dark.jpg) |
+| 768 light | 0 | [shot](69-bb-home-compare-768-light.jpg) |
+| 768 dark | 0 | [shot](69-bb-home-compare-768-dark.jpg) |
+| 390 light | 0 | [shot](69-bb-home-compare-390-light.jpg) |
+| 390 dark | 0 | [shot](69-bb-home-compare-390-dark.jpg) |
+
+The editor: [chat](69-bb-home-editor-1-chat.jpg), [one phone screen of the hero](69-bb-home-editor-2-hero-screen.jpg), [a list](69-bb-home-editor-3-list.jpg), [one item of a list](69-bb-home-editor-4-list-item.jpg), [an image field](69-bb-home-editor-5-image.jpg).
