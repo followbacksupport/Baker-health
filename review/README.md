@@ -410,3 +410,7 @@ Left: current homepage. Right: Beaver Builder test page. Same frozen state on bo
 | 390 dark | 0 | [shot](69-bb-home-compare-390-dark.jpg) |
 
 The editor: [chat](69-bb-home-editor-1-chat.jpg), [one phone screen of the hero](69-bb-home-editor-2-hero-screen.jpg), [a list](69-bb-home-editor-3-list.jpg), [one item of a list](69-bb-home-editor-4-list-item.jpg), [an image field](69-bb-home-editor-5-image.jpg).
+
+## 70 Beaver Builder editor, second round
+
+[Moving a section in the Outline](70-bb-1-move-in-outline.jpg), [a hidden section](70-bb-2-hidden-section.jpg), [the add panel](70-bb-3-add-panel.jpg).
