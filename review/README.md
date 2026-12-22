@@ -418,3 +418,7 @@ The editor: [chat](69-bb-home-editor-1-chat.jpg), [one phone screen of the hero]
 ## 71 Beaver Builder editor, changing photos
 
 [Change photo and list thumbnails](71-bb-change-photo.jpg), [crop check with test pictures at 1440 and 390](71-bb-crop-check.jpg).
+
+## 72 Beaver Builder settings, before and after
+
+[Hero, row value, button link, video card and doctor name](72-bb-settings-before-after.jpg).
