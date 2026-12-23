@@ -572,3 +572,117 @@ Taken on 2026-12-23, signed out, right after the switch to Beaver Builder. Each 
 - [Where each doctor and office is shown, with the Edit links](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/74-doctors-offices-list.jpg)
 
 The form pictures were taken just before one small change: the two entries "Hoboken, NJ" now also show their page address, so they can be told apart.
+
+## 75 Final review of staging
+
+Tested as an Editor (not an administrator) on the real pages, with a real browser. Every page was restored from Revisions and is exactly as before. "Review heading", "Review item ZZ" and "Review text" are test texts that existed only during the test.
+
+**A. Editor on the real pages**
+
+| Page | Step | Result | Picture |
+|---|---|---|---|
+| Home | Before | – | [before](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-home-1-before.jpg) |
+| Home | Editing: heading, photo and button link changed | Passed, preview updates | [editing](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-home-2-editing.jpg) |
+| Home | List: item added, moved, deleted | Passed | [list](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-home-3-list.jpg) |
+| Home | Published, seen signed out | Passed | [published](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-home-4-published.jpg) |
+| Home | Restored from Revisions, signed out | Passed, same as before | [revisions](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-home-5-revisions.jpg) · [restored](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-home-6-restored.jpg) |
+| Membership | Before | – | [before](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-membership-1-before.jpg) |
+| Membership | Editing: heading, photo and button link changed | Passed, preview updates | [editing](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-membership-2-editing.jpg) |
+| Membership | List: item added, moved, deleted | Passed | [list](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-membership-3-list.jpg) |
+| Membership | Published, seen signed out | Passed | [published](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-membership-4-published.jpg) |
+| Membership | Restored from Revisions, signed out | Passed, same as before | [revisions](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-membership-5-revisions.jpg) · [restored](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-membership-6-restored.jpg) |
+| Contact us | Before | – | [before](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-contact-us-1-before.jpg) |
+| Contact us | Editing: heading and button link changed; this page has no photo | Passed, preview updates | [editing](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-contact-us-2-editing.jpg) |
+| Contact us | List: item added, moved, deleted | Passed | [list](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-contact-us-3-list.jpg) |
+| Contact us | Published, seen signed out | Passed | [published](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-contact-us-4-published.jpg) |
+| Contact us | Restored from Revisions, signed out | Passed, same as before | [revisions](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-contact-us-5-revisions.jpg) · [restored](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-contact-us-6-restored.jpg) |
+| Baker Studio Edgewater | Before | – | [before](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-studio-edgewater-1-before.jpg) |
+| Baker Studio Edgewater | Editing: heading, photo and button link changed | Passed, preview updates | [editing](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-studio-edgewater-2-editing.jpg) |
+| Baker Studio Edgewater | List: item added, moved, deleted | Passed | [list](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-studio-edgewater-3-list.jpg) |
+| Baker Studio Edgewater | Published, seen signed out | Passed | [published](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-studio-edgewater-4-published.jpg) |
+| Baker Studio Edgewater | Restored from Revisions, signed out | Passed, same as before | [revisions](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-studio-edgewater-5-revisions.jpg) · [restored](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-studio-edgewater-6-restored.jpg) |
+| Doctor: Dr. Zeyad Baker | Before | – | [before](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-doctor-zeyad-baker-1-before.jpg) |
+| Doctor: Dr. Zeyad Baker | Editing: heading, photo and button link changed | Passed, preview updates | [editing](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-doctor-zeyad-baker-2-editing.jpg) |
+| Doctor: Dr. Zeyad Baker | List: item added, moved, deleted | Passed | [list](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-doctor-zeyad-baker-3-list.jpg) |
+| Doctor: Dr. Zeyad Baker | Published, seen signed out | Passed | [published](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-doctor-zeyad-baker-4-published.jpg) |
+| Doctor: Dr. Zeyad Baker | Restored from Revisions, signed out | Passed, same as before | [revisions](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-doctor-zeyad-baker-5-revisions.jpg) · [restored](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-doctor-zeyad-baker-6-restored.jpg) |
+| Location: Manhattan | Before | – | [before](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-location-manhattan-1-before.jpg) |
+| Location: Manhattan | Editing: heading, photo and button link changed | Passed, preview updates | [editing](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-location-manhattan-2-editing.jpg) |
+| Location: Manhattan | List: item added, moved, deleted | Passed | [list](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-location-manhattan-3-list.jpg) |
+| Location: Manhattan | Published, seen signed out | Passed | [published](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-location-manhattan-4-published.jpg) |
+| Location: Manhattan | Restored from Revisions, signed out | Passed, same as before | [revisions](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-location-manhattan-5-revisions.jpg) · [restored](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-location-manhattan-6-restored.jpg) |
+| Service: Primary Care | Before | – | [before](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-service-primary-care-1-before.jpg) |
+| Service: Primary Care | Editing: heading, photo and button link changed | Passed, preview updates | [editing](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-service-primary-care-2-editing.jpg) |
+| Service: Primary Care | List: item added, moved, deleted | Passed | [list](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-service-primary-care-3-list.jpg) |
+| Service: Primary Care | Published, seen signed out | Passed | [published](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-service-primary-care-4-published.jpg) |
+| Service: Primary Care | Restored from Revisions, signed out | Passed, same as before | [revisions](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-service-primary-care-5-revisions.jpg) · [restored](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-service-primary-care-6-restored.jpg) |
+| Events | Before | – | [before](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-events-1-before.jpg) |
+| Events | Editing: heading, photo and button link changed | Passed, preview updates | [editing](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-events-2-editing.jpg) |
+| Events | List: item added, moved, deleted | Passed | [list](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-events-3-list.jpg) |
+| Events | Published, seen signed out | Passed | [published](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-events-4-published.jpg) |
+| Events | Restored from Revisions, signed out | Passed, same as before | [revisions](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-events-5-revisions.jpg) · [restored](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-events-6-restored.jpg) |
+| Career | Before | – | [before](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-career-1-before.jpg) |
+| Career | Editing: heading, video cover photo and button link changed | Passed, preview updates | [editing](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-career-2-editing.jpg) |
+| Career | List: item added, moved, deleted | Passed | [list](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-career-3-list.jpg) |
+| Career | Published, seen signed out | Passed | [published](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-career-4-published.jpg) |
+| Career | Restored from Revisions, signed out | Passed, same as before | [revisions](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-career-5-revisions.jpg) · [restored](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-career-6-restored.jpg) |
+| About us | Before | – | [before](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-about-us-1-before.jpg) |
+| About us | Editing: heading, photo and button link changed | Passed, preview updates | [editing](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-about-us-2-editing.jpg) |
+| About us | List: item added, moved, deleted | Passed | [list](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-about-us-3-list.jpg) |
+| About us | Published, seen signed out | Passed | [published](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-about-us-4-published.jpg) |
+| About us | Restored from Revisions, signed out | Passed, same as before | [revisions](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-about-us-5-revisions.jpg) · [restored](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-about-us-6-restored.jpg) |
+| In The Press | Before | – | [before](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-in-the-press-1-before.jpg) |
+| In The Press | Editing: heading, photo and button link changed | Passed, preview updates | [editing](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-in-the-press-2-editing.jpg) |
+| In The Press | List: item added, moved, deleted | Passed | [list](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-in-the-press-3-list.jpg) |
+| In The Press | Published, seen signed out | Passed | [published](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-in-the-press-4-published.jpg) |
+| In The Press | Restored from Revisions, signed out | Passed, same as before | [revisions](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-in-the-press-5-revisions.jpg) · [restored](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-in-the-press-6-restored.jpg) |
+| Locations | Before | – | [before](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-locations-1-before.jpg) |
+| Locations | Editing: heading, photo and button link changed | Passed, preview updates | [editing](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-locations-2-editing.jpg) |
+| Locations | List: item added, moved, deleted | Passed | [list](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-locations-3-list.jpg) |
+| Locations | Published, seen signed out | Passed | [published](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-locations-4-published.jpg) |
+| Locations | Restored from Revisions, signed out | Passed, same as before | [revisions](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-locations-5-revisions.jpg) · [restored](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-locations-6-restored.jpg) |
+| Workplace Wellness | Before | – | [before](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-workplace-wellness-1-before.jpg) |
+| Workplace Wellness | Editing: heading, photo and button link changed | Passed, preview updates | [editing](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-workplace-wellness-2-editing.jpg) |
+| Workplace Wellness | List: item added, moved, deleted | Passed | [list](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-workplace-wellness-3-list.jpg) |
+| Workplace Wellness | Published, seen signed out | Passed | [published](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-workplace-wellness-4-published.jpg) |
+| Workplace Wellness | Restored from Revisions, signed out | Passed, same as before | [revisions](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-workplace-wellness-5-revisions.jpg) · [restored](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-workplace-wellness-6-restored.jpg) |
+| Baker Studio | Before | – | [before](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-baker-studio-1-before.jpg) |
+| Baker Studio | Editing: heading, photo and button link changed | Passed, preview updates | [editing](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-baker-studio-2-editing.jpg) |
+| Baker Studio | List: item added, moved, deleted | Passed | [list](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-baker-studio-3-list.jpg) |
+| Baker Studio | Published, seen signed out | Passed | [published](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-baker-studio-4-published.jpg) |
+| Baker Studio | Restored from Revisions, signed out | Passed, same as before | [revisions](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-baker-studio-5-revisions.jpg) · [restored](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-baker-studio-6-restored.jpg) |
+| Women's HRT | Before | – | [before](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-womens-hrt-1-before.jpg) |
+| Women's HRT | Editing: heading, photo and button link changed | Passed, preview updates | [editing](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-womens-hrt-2-editing.jpg) |
+| Women's HRT | List: item added, moved, deleted | Passed | [list](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-womens-hrt-3-list.jpg) |
+| Women's HRT | Published, seen signed out | Passed | [published](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-womens-hrt-4-published.jpg) |
+| Women's HRT | Restored from Revisions, signed out | Passed, same as before | [revisions](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-womens-hrt-5-revisions.jpg) · [restored](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-womens-hrt-6-restored.jpg) |
+
+**B. Doctors & Offices**
+
+| Page | Step | Result | Picture |
+|---|---|---|---|
+| Temporary doctor | Short form | Passed | [form](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-new-doctor-1-form.jpg) |
+| Temporary doctor | Filled in | Passed | [filling in](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-new-doctor-2-filling.jpg) |
+| Temporary doctor | Published at 1440, 768 and 390 | Passed | [light](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-new-doctor-3-light.jpg) · [dark](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-new-doctor-3-dark.jpg) |
+| Temporary location | Short form | Passed | [form](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-new-location-1-form.jpg) |
+| Temporary location | Filled in | Passed | [filling in](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-new-location-2-filling.jpg) |
+| Temporary location | Published at 1440, 768 and 390 | Passed | [light](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-new-location-3-light.jpg) · [dark](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-new-location-3-dark.jpg) |
+| Temporary service | Short form | Passed | [form](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-new-service-1-form.jpg) |
+| Temporary service | Filled in | Passed | [filling in](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-new-service-2-filling.jpg) |
+| Temporary service | Published at 1440, 768 and 390 | Passed | [light](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-new-service-3-light.jpg) · [dark](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-new-service-3-dark.jpg) |
+| Location: Manhattan | Temporary doctor added to the list, seen signed out, removed again | Passed: name, text and link | [list](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-doctor-in-manhattan-list.jpg) |
+| All three | Deleted at the end | Passed, addresses answer 404 | – |
+
+**Found and fixed**
+
+| Page | What was wrong | Result | Picture |
+|---|---|---|---|
+| Contact us | The card "Is my insurance accepted?" did nothing when clicked | Fixed: it goes to the form | [card and form](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-fixed-contact-card.jpg) |
+| Doctors & Offices | Hoboken was there twice in the office choices (an old "coming soon" page) | Fixed: once | [before](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-fixed-hoboken-before.jpg) · [after](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-fixed-hoboken-after.jpg) |
+| Locations (editor) | Items of the list were named by their address, or "Empty" | Fixed: by their name | [before](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-fixed-list-names-before.jpg) · [after](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-fixed-list-names-after.jpg) |
+| All pages (editor) | Moving on to the next field at once could put its text at the end of the field before (first card in the picture) | Fixed | [before](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-fixed-typing-before.jpg) |
+| All pages | The "Skip to content" link of the accessibility plugin had no target | Fixed | – |
+
+**C. Public pages**
+
+All 60 pages, signed out. WebKit is WebKitGTK at 390 × 844 on Linux, not a real iPhone: [WebKit pictures](https://github.com/followbacksupport/Baker-health/blob/review-screenshots/review/75-webkit-390.jpg).
